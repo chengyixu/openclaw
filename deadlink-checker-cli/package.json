@@ -1,0 +1,36 @@
+{
+  "name": "deadlink-checker-cli",
+  "version": "1.0.0",
+  "description": "Crawl a website or markdown files and find broken links. Fast, concurrent, zero-dependency dead link detector.",
+  "main": "index.js",
+  "bin": {
+    "deadlink": "index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": [
+    "links",
+    "checker",
+    "broken",
+    "markdown",
+    "cli",
+    "seo",
+    "dead-links",
+    "link-checker",
+    "404",
+    "crawl",
+    "website",
+    "developer-tools"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/deadlink-checker-cli.git"
+  },
+  "homepage": "https://github.com/chengyixu/deadlink-checker-cli#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

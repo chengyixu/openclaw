@@ -1,0 +1,44 @@
+{
+  "name": "@chengyixu/projinit-cli",
+  "version": "1.0.0",
+  "description": "The ultimate project initializer CLI — scaffold any project with templates, CI, linting, testing, and GitHub integration",
+  "main": "dist/index.js",
+  "bin": {
+    "projinit": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "project",
+    "initializer",
+    "scaffold",
+    "template",
+    "generator",
+    "typescript",
+    "boilerplate",
+    "starter",
+    "monorepo",
+    "fullstack"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,69 @@
+ARTICLE PITCH: Prisma ORM: Advanced Patterns for Production Applications
+
+Author: Wilson Xu
+Email: chengyixu@gmail.com
+GitHub: @chengyixu
+
+---
+
+PITCH SUMMARY
+
+Title: Prisma ORM: Advanced Patterns for Production Applications
+Word Count: ~2,800 words
+Target: Smashing Magazine / LogRocket / Honeybadger
+
+---
+
+ARTICLE OVERVIEW
+
+Most Prisma tutorials cover basic CRUD. This article covers what comes after:
+the patterns engineers need when Prisma moves into production.
+
+The article is fully written and ready to submit. It covers 10 advanced topics
+with complete, working TypeScript code examples throughout:
+
+1. Beyond basic CRUD — schema design for production (soft deletes, versioning, tenancy)
+2. Transactions — $transaction array form vs interactive transactions, isolation levels
+3. Middleware and extensions — soft deletes, audit logging, Prisma 5 extension API
+4. Raw queries — $queryRaw/$executeRaw, SQL injection prevention, BigInt gotchas
+5. Pagination — cursor vs offset tradeoffs, implementation patterns for both
+6. Connection pooling — PgBouncer config, Prisma Accelerate, serverless singleton pattern
+7. Optimistic concurrency — version fields, P2025 conflict detection, 409 responses
+8. Full-text search — native Prisma search vs PostgreSQL tsvector triggers
+9. Multi-tenancy — row-level (extension-enforced) vs schema-level isolation
+10. Testing — transaction rollback isolation, typed seed factories, CI patterns
+
+---
+
+WHY THIS FITS SMASHING MAGAZINE / LOGROCKET / HONEYBADGER
+
+- Prisma is the #1 TypeScript ORM by downloads (5M+ weekly on npm)
+- Intermediate-to-senior audience: developers who already use Prisma and want to go deeper
+- Every section has production-relevant code — not toy examples
+- Topics like connection pooling and multi-tenancy are underserved in existing Prisma content
+- Full TypeScript examples with type annotations throughout
+
+---
+
+AUTHOR BIO
+
+Wilson Xu is a full-stack engineer specializing in TypeScript, Node.js, and
+PostgreSQL. He has built production applications handling millions of requests
+and writes about engineering practices for working developers.
+
+---
+
+TARGETS AND RATES
+
+- Smashing Magazine: $200-250
+- LogRocket: $200-350
+- Honeybadger: $250
+
+Draft is complete and can be delivered immediately upon acceptance.
+
+---
+
+CONTACT
+
+Email: chengyixu@gmail.com
+GitHub: https://github.com/chengyixu

@@ -1,0 +1,71 @@
+TO: Smashing Magazine Editorial Team
+SUBJECT: Article Pitch — "The Temporal API: Modern Date and Time Handling in JavaScript"
+
+Hi Smashing Magazine Team,
+
+I'd like to pitch a technical deep-dive on the Temporal API — JavaScript's long-awaited replacement for the broken `Date` object, currently at TC39 Stage 3.
+
+---
+
+ARTICLE TITLE:
+The Temporal API: Modern Date and Time Handling in JavaScript
+
+WORD COUNT: ~2,700 words
+
+---
+
+WHY THIS ARTICLE, WHY NOW:
+
+The Temporal proposal has been at Stage 3 since 2021, and browser implementations are accelerating in 2024-2025. Firefox has a behind-flag implementation; Chrome is close. The polyfill is production-ready today. Smashing's audience of professional frontend and full-stack developers needs a comprehensive, practical guide before native support ships — this is exactly the right window to publish.
+
+Every JavaScript developer has been burned by `Date`. Temporal is the fix, but it has a large API surface. A well-structured Smashing article can be the canonical resource that thousands of developers bookmark.
+
+---
+
+WHAT THE ARTICLE COVERS:
+
+1. Why `Date` is broken — zero-indexed months, mutability, no timezone support, unreliable parsing, no Duration type (with code examples showing the bugs)
+
+2. The Temporal type system — PlainDate, PlainDateTime, ZonedDateTime, Instant, Duration — when to use each one
+
+3. Time zone handling — named zones vs. offsets, DST-aware arithmetic, converting between zones
+
+4. Calendar systems — Hebrew, Islamic, Japanese imperial calendars with practical examples
+
+5. Duration arithmetic — largestUnit, since/until, rounding, the edge cases that trip people up
+
+6. Migration from date-fns and Luxon — side-by-side code comparisons, key differences table
+
+7. Using the polyfill today — installation, global vs. local usage, TypeScript support, browser support table
+
+8. Real-world example: scheduling a recurring event across multiple timezones (complete runnable code)
+
+9. Best practices and common pitfalls
+
+---
+
+ARTICLE STATS:
+- 5 major code examples (60+ lines of runnable code total)
+- 1 migration comparison table
+- 2,700+ words
+- Technically reviewed against TC39 proposal spec and polyfill behavior
+
+---
+
+ABOUT ME:
+
+I'm a JavaScript developer and technical writer who has contributed articles to several developer publications. I cover web platform APIs, developer tooling, and frontend architecture. I'm comfortable writing for Smashing's audience of experienced practitioners — not beginner tutorials, but the kind of deep dives your readers bookmark and share.
+
+---
+
+ARTICLE IS COMPLETE AND READY TO SUBMIT:
+
+The article is fully written and ready for editorial review. I can provide it in Markdown immediately upon your interest. No wait time for drafting.
+
+---
+
+Thank you for considering this pitch. I believe this is a timely and high-value article for your readers as Temporal moves toward native browser support.
+
+Best regards,
+Wilson Xu
+GitHub: chengyixu

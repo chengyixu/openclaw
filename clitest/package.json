@@ -1,0 +1,43 @@
+{
+  "name": "@chengyixu/clitest-runner",
+  "version": "1.0.0",
+  "description": "A testing framework specifically designed for testing CLI tools. Define tests in YAML, run them with snapshots, parallel execution, and TAP output.",
+  "main": "dist/index.js",
+  "bin": {
+    "clitest": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "test",
+    "testing",
+    "framework",
+    "yaml",
+    "snapshot",
+    "tap",
+    "ci",
+    "command-line"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "glob": "^10.3.0",
+    "yaml": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/clitest-runner"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "pr-describe-cli",
+  "version": "1.0.0",
+  "description": "AI-generated PR descriptions from git diff using Claude API",
+  "main": "index.js",
+  "bin": {
+    "pr-describe": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"no tests\" && exit 0"
+  },
+  "keywords": ["pr", "pull-request", "ai", "claude", "git", "description", "cli", "developer-tools"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "commander": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/pr-describe-cli"
+  }
+}

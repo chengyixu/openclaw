@@ -1,0 +1,23 @@
+{
+  "name": "mockapi-runner",
+  "version": "1.0.0",
+  "description": "Spin up a mock REST API server from a JSON schema file in seconds",
+  "main": "index.js",
+  "bin": {
+    "mock-api": "index.js"
+  },
+  "keywords": [
+    "mock",
+    "api",
+    "rest",
+    "testing",
+    "cli",
+    "server",
+    "json"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}

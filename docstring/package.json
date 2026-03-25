@@ -1,0 +1,26 @@
+{
+  "name": "docstring-cli",
+  "version": "1.0.0",
+  "description": "Automatically add JSDoc comments to JS/TS functions using Claude AI",
+  "main": "index.js",
+  "bin": {
+    "docstring": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"no tests\" && exit 0"
+  },
+  "keywords": ["jsdoc", "documentation", "comments", "ai", "claude", "typescript", "cli", "developer-tools"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "commander": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/docstring-cli"
+  }
+}

@@ -1,0 +1,62 @@
+ARTICLE PITCH — Wilson Xu
+Email: chengyixu@gmail.com
+GitHub: chengyixu
+Date: 2026-03-22
+
+TITLE:
+WebSockets vs Server-Sent Events: Choosing the Right Real-Time Protocol
+
+TARGETS (in priority order):
+1. Smashing Magazine ($200-250)
+2. LogRocket Blog ($200-350)
+3. Honeybadger Developer Blog ($250)
+
+---
+
+PITCH SUMMARY:
+
+Real-time features are a baseline expectation in modern web applications — but most developers reach for WebSockets by default without understanding when Server-Sent Events would serve them better, or save them significant operational complexity.
+
+This article gives readers a ground-up understanding of both protocols: how WebSocket frames work, what SSE's event format looks like on the wire, and critically — a concrete decision framework backed by a head-to-head comparison table across latency, proxy compatibility, scaling behavior, and HTTP/2 interaction.
+
+---
+
+WHAT MAKES THIS DIFFERENT:
+
+- The comparison table covers 14 dimensions including the often-ignored proxy/firewall column that is decisive for B2B SaaS
+- The scaling section covers the sticky session problem for WebSockets and shows why SSE is stateless-friendly by default
+- The HTTP/2 multiplexing section explains why SSE's old "6-connection limit" concern is obsolete
+- The decision flowchart includes the underused hybrid pattern (SSE + REST POST) that eliminates WebSocket complexity for most notification-heavy apps
+- Both implementations are production-quality, not toy examples — heartbeat logic, reconnection backoff, Redis pub/sub for horizontal scaling
+
+---
+
+ARTICLE SPEC:
+
+- Word count: ~2,800 words
+- Code examples: Node.js (ws library, Express, http2 module) + vanilla browser JS
+- Draft status: Complete and ready to edit
+- Sections:
+  1. Real-time communication options overview
+  2. WebSocket deep dive: protocol, handshake, full-duplex
+  3. SSE deep dive: EventSource API, auto-reconnect, event types
+  4. Head-to-head comparison table (14 dimensions)
+  5. When to use WebSockets: chat, multiplayer games, collaborative editing
+  6. When to use SSE: live feeds, notifications, dashboards
+  7. WebSocket server implementation with ws library
+  8. SSE endpoint in Express
+  9. Scaling: sticky sessions, Redis pub/sub
+  10. HTTP/2 and the future of SSE
+  11. Decision framework flowchart
+
+---
+
+AUTHOR BIO:
+
+Wilson Xu is a software engineer specializing in real-time systems and Node.js infrastructure. He writes about backend architecture, distributed systems, and developer tooling.
+
+---
+
+SUBMISSION NOTE:
+
+Draft is complete and can be delivered immediately. Happy to revise for publication style, add diagrams, or expand any section per editorial guidance.

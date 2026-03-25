@@ -1,0 +1,39 @@
+{
+  "name": "@chengyixu/mdlint-cli",
+  "version": "1.0.0",
+  "description": "Lint and format markdown files from the terminal. Check, fix, score, and watch your markdown.",
+  "main": "dist/index.js",
+  "bin": {
+    "mdlint": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "markdown",
+    "lint",
+    "linter",
+    "format",
+    "formatter",
+    "cli",
+    "mdlint",
+    "md"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/mdlint-cli"
+  }
+}

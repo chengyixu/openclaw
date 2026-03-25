@@ -1,0 +1,47 @@
+{
+  "name": "repocard-cli",
+  "version": "1.0.0",
+  "description": "Generate beautiful terminal cards for GitHub repos",
+  "main": "dist/index.js",
+  "bin": {
+    "repocard": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "github",
+    "repo",
+    "card",
+    "terminal",
+    "cli",
+    "ascii",
+    "stats",
+    "repository",
+    "chalk",
+    "boxen"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/repocard-cli"
+  },
+  "dependencies": {
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/node-fetch": "^2.6.11",
+    "typescript": "^5.3.3"
+  }
+}

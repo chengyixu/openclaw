@@ -1,0 +1,45 @@
+{
+  "name": "dev-portscan",
+  "version": "1.0.0",
+  "description": "Fast developer port scanner - find what's running on localhost with process info, HTTP headers, and color-coded output",
+  "main": "dist/index.js",
+  "bin": {
+    "portscan": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "port",
+    "scanner",
+    "portscan",
+    "localhost",
+    "developer",
+    "devtools",
+    "network",
+    "cli",
+    "lsof",
+    "process",
+    "http",
+    "server"
+  ],
+  "author": "Chengyi Xu <chengyixu@github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/dev-portscan.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  }
+}

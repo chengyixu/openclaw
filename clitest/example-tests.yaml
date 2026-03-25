@@ -1,0 +1,36 @@
+name: "echo test suite"
+tests:
+  - name: "echo works"
+    command: "echo hello"
+    exit_code: 0
+    stdout_contains: "hello"
+
+  - name: "echo multiple words"
+    command: "echo hello world"
+    exit_code: 0
+    stdout_contains:
+      - "hello"
+      - "world"
+
+  - name: "cat non-existent file fails"
+    command: "cat /tmp/this-file-does-not-exist-xyz-12345"
+    exit_code: 1
+    stderr_contains: "No such file"
+
+  - name: "node outputs JSON"
+    command: "node -e \"console.log(JSON.stringify({name:'test',version:'1.0'}))\""
+    exit_code: 0
+    stdout_json:
+      type: object
+      has_keys:
+        - name
+        - version
+
+  - name: "skipped test"
+    command: "echo skip me"
+    skip: true
+
+  - name: "ls runs"
+    command: "ls /"
+    exit_code: 0
+    stdout_contains: "usr"

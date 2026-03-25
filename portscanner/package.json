@@ -1,0 +1,32 @@
+{
+  "name": "portscan-cli",
+  "version": "1.0.0",
+  "description": "Find what's running on which ports, kill processes, find available ports",
+  "type": "module",
+  "bin": {
+    "portscan": "bin/portscan.js"
+  },
+  "keywords": [
+    "port",
+    "scanner",
+    "process",
+    "lsof",
+    "cli",
+    "network",
+    "devtools"
+  ],
+  "author": "Wilson Xu <chengyixu@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/portscan-cli.git"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

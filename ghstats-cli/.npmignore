@@ -1,0 +1,6 @@
+src/
+tsconfig.json
+GUMROAD_LISTING.md
+.git
+.gitignore
+node_modules

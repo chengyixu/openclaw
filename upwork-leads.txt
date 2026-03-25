@@ -1,0 +1,50 @@
+UPWORK JOB LEADS — Updated 2026-03-22
+======================================
+
+NOTE: Upwork search blocked by Cloudflare (IP 38.175.103.98 flagged as datacenter).
+Browser automation cannot pass the Turnstile CAPTCHA for search pages.
+To search Upwork manually: open https://www.upwork.com/nx/search/jobs/?q=typescript+nodejs&sort=recency&amount=500- in your local browser.
+
+SESSION STATUS: Logged in (account active, Messages notification visible on previous session)
+CONNECTS REMAINING: 28 (from last pipeline sync)
+AVAILABLE BALANCE: $18
+LIFETIME EARNINGS: $90
+
+EXISTING UPWORK PROPOSALS IN PIPELINE:
+---------------------------------------
+1. MARITEND - Salmon Price Forecasting Platform
+   URL: https://www.upwork.com/jobs/~022033905148007109683
+   Status: proposal_submitted - NO RESPONSE
+   Value: $600 (net $540)
+   Submitted: 2026-03-19
+   Connects used: 9
+   Action needed: Follow up or find similar jobs
+
+TARGET JOB PROFILES (manual search recommended):
+-------------------------------------------------
+- TypeScript + Node.js ($500+ fixed or $50+/hr)
+  URL: https://www.upwork.com/nx/search/jobs/?q=typescript+nodejs&sort=recency&amount=500-
+  
+- CLI tool / npm tool builder ($500+ fixed)
+  URL: https://www.upwork.com/nx/search/jobs/?q=cli+tool+nodejs&sort=recency
+  
+- React + TypeScript frontend ($50+/hr)
+  URL: https://www.upwork.com/nx/search/jobs/?q=react+typescript&sort=recency&amount=500-
+
+- API integration developer ($500+ fixed)
+  URL: https://www.upwork.com/nx/search/jobs/?q=api+integration+nodejs&sort=recency&amount=500-
+
+SKILL MATCH ANALYSIS:
+---------------------
+Top skills to pitch: TypeScript, Node.js, CLI tools, React, npm packages, REST APIs
+Published npm packages (proof of work): 25+ packages on npm under @chengyixu
+GitHub: chengyixu
+Portfolio: npm profile + Gumroad chengyi3.gumroad.com
+
+CONNECTS STRATEGY:
+------------------
+28 connects remaining. Each proposal costs 6-16 connects.
+Recommended: target 3-4 high-value proposals ($500+ fixed or $50+/hr)
+Avoid: anything under $500 fixed or $40/hr
+
+LAST UPDATED: 2026-03-22

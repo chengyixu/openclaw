@@ -1,0 +1,44 @@
+{
+  "name": "@chengyixu/codestats-cli",
+  "version": "1.0.0",
+  "description": "Analyze codebase statistics from the terminal \u2014 language breakdown, complexity, duplicates, size, git history, branch diffs, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "codestats": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "code",
+    "statistics",
+    "codebase",
+    "analysis",
+    "complexity",
+    "duplicates",
+    "loc",
+    "lines-of-code",
+    "developer-tools"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/codestats-cli"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "glob": "^10.4.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

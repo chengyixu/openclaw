@@ -1,0 +1,51 @@
+{
+  "name": "urlmeta-cli",
+  "version": "1.0.0",
+  "description": "Extract metadata from any URL — titles, descriptions, Open Graph, Twitter Cards, favicons, and more. Perfect for link previews, SEO auditing, and content analysis.",
+  "main": "dist/index.js",
+  "bin": {
+    "urlmeta": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "url",
+    "metadata",
+    "seo",
+    "opengraph",
+    "twitter-card",
+    "link-preview",
+    "meta-tags",
+    "favicon",
+    "scraper",
+    "cli",
+    "web",
+    "content-analysis"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/urlmeta-cli"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cheerio": "^1.0.0",
+    "commander": "^12.1.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/node-fetch": "^2.6.11",
+    "typescript": "^5.3.3"
+  }
+}

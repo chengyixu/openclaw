@@ -1,0 +1,22 @@
+{
+  "name": "api-diff-cli",
+  "version": "1.0.0",
+  "description": "Compare API responses and detect changes - perfect for regression testing",
+  "bin": {
+    "api-diff": "cli.js"
+  },
+  "keywords": [
+    "api",
+    "diff",
+    "compare",
+    "testing",
+    "regression",
+    "cli",
+    "rest"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

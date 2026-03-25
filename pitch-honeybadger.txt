@@ -1,0 +1,59 @@
+HONEYBADGER ARTICLE PITCH - Wilson Xu
+Submitted: 2026-03-22
+Author email: wilsonxu101@gmail.com
+Bio: Wilson Xu is a full-stack developer specializing in Node.js, developer tooling, and production system reliability. He has built and published 34 npm packages, written technical tutorials read by thousands of developers, and contributed to open-source projects including AsyncAPI CLI.
+
+Honeybadger pays $250 per published article. Topics: error monitoring, DevOps, Ruby/Python/JS/Node.js, uptime, observability.
+
+---
+
+ARTICLE IDEA 1: Node.js Error Monitoring Without a SaaS: Building Your Own Error Pipeline
+
+Summary: A hands-on guide to capturing, enriching, and routing Node.js errors using built-in APIs and lightweight open-source tools — before (or alongside) adding a hosted error monitoring service.
+
+Key sections:
+- process.on('uncaughtException') and process.on('unhandledRejection'): what they catch and what they miss
+- Structuring error objects for observability: context, breadcrumbs, user info, release version
+- Async error propagation: why errors disappear in callbacks vs promises vs async/await
+- Express and Fastify error middleware: centralized handling patterns
+- Building a lightweight error forwarder: buffer locally, flush to HTTP endpoint on crash
+- Integrating with Honeybadger SDK: one-line setup vs custom wrappers
+- Testing your error pipeline: deliberately crashing in staging and verifying capture
+
+Why Honeybadger readers want this: This speaks directly to the core use case — developers setting up error monitoring for the first time or improving an existing setup. It demonstrates Honeybadger's value while providing standalone educational content.
+
+---
+
+ARTICLE IDEA 2: Zero-Downtime Deployments for Node.js Apps: Patterns That Actually Work
+
+Summary: Practical patterns for deploying Node.js applications without dropping requests, from PM2 cluster mode to Kubernetes rolling updates, with real failure modes and how to detect them.
+
+Key sections:
+- Why Node.js deployments are tricky: single-threaded runtime, in-flight requests, WebSocket connections
+- PM2 cluster mode with graceful reload: how it works and when it fails
+- SIGTERM handling in Express/Fastify: draining connections before exit
+- Docker health checks and readiness probes: Kubernetes and ECS patterns
+- Database migration during zero-downtime deploy: the expand/contract pattern
+- Using feature flags to decouple deploy from release
+- Canary deployments: routing 5% of traffic and monitoring error rates with Honeybadger
+- Rollback triggers: what error rate thresholds should fire an automatic rollback
+
+Why Honeybadger readers want this: DevOps and reliability topics are core to Honeybadger's audience. Mentions Honeybadger as the monitoring layer for canary deployments naturally.
+
+---
+
+ARTICLE IDEA 3: Debugging Memory Leaks in Node.js Production Applications
+
+Summary: A step-by-step guide to finding, reproducing, and fixing memory leaks in long-running Node.js services, using both built-in V8 tooling and production-safe profiling techniques.
+
+Key sections:
+- How Node.js memory works: heap, RSS, external, Buffer pool
+- Symptoms of a memory leak: gradual RSS growth, GC pressure, eventual OOM crash
+- Quick detection with process.memoryUsage() and --expose-gc
+- Heap snapshots with Chrome DevTools: finding retained objects across snapshots
+- clinic.js heapprofiler for production-safe flamegraph analysis
+- Common leak patterns: event listener accumulation, closure captures, caches without TTL, circular references
+- Fixing leaks: WeakRef, WeakMap, proper EventEmitter cleanup, stream lifecycle
+- Monitoring memory in production: custom metrics + Honeybadger uptime check integration
+
+Why Honeybadger readers want this: Memory leaks cause production outages. This is a high-value, practical topic. Honeybadger is naturally positioned as the monitoring tool that alerts on the OOM crash and RSS threshold alerts.

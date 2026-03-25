@@ -1,0 +1,25 @@
+uid=12_0 RootWebArea "Just a moment..." url="https://www.upwork.com/nx/search/jobs/?q=web+scraping+API+development&sort=recency&payment_verified=1&amount=200-"
+  uid=12_1 banner
+    uid=12_2 image "Upwork logo" url="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDIgMjgiIGFyaWEtaGlkZGVuPSJ0cnVlIiByb2xlPSJpbWciPjxwYXRoIGQ9Ik0yOC4xOCAxOS4wNkE2LjU0IDYuNTQgMCAwMTIzIDE2Yy42Ny01LjM0IDIuNjItNyA1LjItN3M0LjU0IDIgNC41NCA1LTIgNS00LjU0IDVtMC0xMy4zNGE3Ljc3IDcuNzcgMCAwMC03LjkgNi4wOCAyNiAyNiAwIDAxLTEuOTMtNS42MkgxMnY3LjljMCAyLjg3LTEuMyA1LTMuODUgNXMtNC0yLjEyLTQtNXYtNy45SC40OXY3LjlBOC42MSA4LjYxIDAgMDAyLjYgMjBhNy4yNyA3LjI3IDAgMDA1LjU0IDIuMzVjNC40MSAwIDcuNS0zLjM5IDcuNS04LjI0VjguNzdhMjUuODcgMjUuODcgMCAwMDMuNjYgOC4wNUwxNy4zNCAyOGgzLjcybDEuMjktNy45MmExMSAxMSAwIDAwMS4zNiAxIDguMzIgOC4zMiAwIDAwNC4xNCAxLjI4aC4zNEE4LjEgOC4xIDAgMDAzNi4zNyAxNGE4LjEyIDguMTIgMCAwMC04LjE5LTguMzFNODAuOCA3Ljg2VjYuMThoLTMuNnYxNS42M2gzLjY1di02LjEyYzAtMy43Ny4zNC02LjQ4IDUuNC02LjEzVjZjLTIuMzYtLjE4LTQuMi4zMS01LjQ1IDEuODciIGZpbGw9InZhcigtLWNvbG9yLWxvZ28sIGJsYWNrKSIvPjxwb2x5Z29uIHBvaW50cz0iNTUuNTEgNi4xNyA1Mi44NyAxNy4xMSA1MC4wNSA2LjE3IDQ1LjQxIDYuMTcgNDIuNTkgMTcuMTEgMzkuOTUgNi4xNyAzNi4yNiA2LjE3IDQwLjMxIDIxLjgyIDQ0LjY5IDIxLjgyIDQ3LjczIDEwLjcxIDUwLjc0IDIxLjgyIDU1LjEyIDIxLjgyIDU5LjQgNi4xNyA1NS41MSA2LjE3IiBmaWxsPSJ2YXIoLS1jb2xvci1sb2dvLCBibGFjaykiLz48cGF0aCBkPSJNNjcuNDIgMTkuMDdjLTIuNTkgMC00LjUzLTIuMDUtNC41My01czItNSA0LjUzLTVTNzIgMTEgNzIgMTRzLTIgNS00LjU0IDVtMC0xMy4zNUE4LjEgOC4xIDAgMDA1OS4yNSAxNGE4LjE4IDguMTggMCAxMDE2LjM1IDAgOC4xMSA4LjExIDAgMDAtOC4xOC04LjMxbTI0LjA1IDguNDRoLjg0bDUuMDkgNy42OWg0LjExbC01Ljg1LTguNTNhNy42NiA3LjY2IDAgMDA0Ljc0LTcuMTFoLTMuNjNjMCAzLjM3LTIuNjYgNC42NS01LjMgNC42NVYwaC0zLjY1djIxLjgyaDMuNjR6IiBmaWxsPSJ2YXIoLS1jb2xvci1sb2dvLCBibGFjaykiLz48L3N2Zz4="
+  uid=12_3 main
+    uid=12_4 main
+      uid=12_5 Iframe "Widget containing a Cloudflare security challenge"
+        uid=12_6 RootWebArea "Checking your Browser…" url="https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/vmc37/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto"
+          uid=12_7 generic atomic live="polite" relevant="additions text"
+            uid=12_8 alert atomic live="assertive" relevant="additions text"
+              uid=12_9 checkbox "Verify you are human"
+              uid=12_10 StaticText "Verify you are human"
+            uid=12_11 link "Cloudflare" url="https://www.cloudflare.com/products/turnstile/?utm_source=turnstile&utm_campaign=widget"
+              uid=12_12 image "Cloudflare"
+            uid=12_13 link "Privacy" url="https://www.cloudflare.com/privacypolicy/"
+              uid=12_14 StaticText "Privacy"
+            uid=12_15 StaticText "•"
+            uid=12_16 link "Help" url="https://challenges.cloudflare.com/cdn-cgi/challenge-platform/help"
+              uid=12_17 StaticText "Help"
+  uid=12_18 contentinfo
+    uid=12_19 StaticText "Cloudflare Ray ID: "
+    uid=12_20 StaticText "9df1e96a7cf708b1"
+    uid=12_21 StaticText "Your IP: 38.175.103.98"
+    uid=12_22 StaticText "© 2015 - "
+    uid=12_23 StaticText "2026"
+    uid=12_24 StaticText " Upwork® Global Inc."

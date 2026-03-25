@@ -1,0 +1,19 @@
+{
+  "name": "md-toc-gen",
+  "version": "1.0.0",
+  "description": "Generate table of contents for markdown files",
+  "main": "index.js",
+  "bin": {
+    "markdown-toc-cli": "./index.js",
+    "md-toc-gen": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": ["markdown", "toc", "table-of-contents", "cli", "documentation"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

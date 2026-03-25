@@ -1,0 +1,9 @@
+TITLE: devpitch - Pitch Developer Articles to 20+ Publications in Minutes
+PRICE: $9
+DESCRIPTION:
+devpitch automates the most tedious part of freelance technical writing: submitting pitches to publications. It maintains an up-to-date database of developer-focused publications that pay for articles — including Smashing Magazine, Draft.dev, Honeybadger, and more — along with their submission requirements, pay rates, and contact details.
+
+With a single command, devpitch generates a tailored pitch for your article idea, formatted to each publication's requirements. It tracks which pitches you have sent, when to follow up, and which publications are currently accepting submissions. No more googling "write for us" pages or losing track of pending pitches in your inbox.
+
+Freelance technical writers using devpitch report saving 2-3 hours per article pitch cycle. At $250-500 per accepted article, that time savings compounds quickly. Get your articles in front of the right editors, faster.
+TAGS: cli, npm, developer-tools, productivity, freelance, technical-writing, articles

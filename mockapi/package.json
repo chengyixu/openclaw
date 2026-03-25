@@ -1,0 +1,49 @@
+{
+  "name": "@chengyixu/mockapi",
+  "version": "1.0.0",
+  "description": "Instantly spin up a mock REST API from a JSON file. Zero-config CRUD endpoints, hot reload, request recording, and OpenAPI spec generation.",
+  "main": "dist/index.js",
+  "bin": {
+    "mockapi": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mock",
+    "api",
+    "rest",
+    "json",
+    "server",
+    "crud",
+    "cli",
+    "openapi",
+    "swagger",
+    "testing",
+    "development",
+    "proxy",
+    "record"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/mockapi.git"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}

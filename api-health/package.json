@@ -1,0 +1,51 @@
+{
+  "name": "@chengyixu/api-health",
+  "version": "1.0.0",
+  "description": "Monitor API endpoints from the command line. Check response times, status codes, SSL certificate expiry, and get a beautiful dashboard.",
+  "main": "dist/index.js",
+  "bin": {
+    "api-health": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "api",
+    "health",
+    "monitor",
+    "uptime",
+    "cli",
+    "dashboard",
+    "ssl",
+    "response-time",
+    "status-code",
+    "endpoint",
+    "ping",
+    "devops"
+  ],
+  "author": "Chengyi Xu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/api-health"
+  },
+  "homepage": "https://github.com/chengyixu/api-health",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "cli-table3": "^0.6.3",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.0"
+  }
+}

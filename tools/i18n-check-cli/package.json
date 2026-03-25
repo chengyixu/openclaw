@@ -1,0 +1,24 @@
+{
+  "name": "i18n-check-cli",
+  "version": "1.0.1",
+  "description": "Validate i18n translation files: find missing keys, empty strings, and interpolation mismatches across locales",
+  "main": "cli.js",
+  "bin": {
+    "i18n-check": "cli.js",
+    "i18ncheck": "cli.js"
+  },
+  "keywords": [
+    "i18n",
+    "internationalization",
+    "translation",
+    "localization",
+    "cli",
+    "json",
+    "missing-keys"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}

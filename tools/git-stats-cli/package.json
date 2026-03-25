@@ -1,0 +1,18 @@
+{
+  "name": "git-stats-cli",
+  "version": "1.0.0",
+  "description": "Show git repository statistics: commits per author, files changed, lines added/removed",
+  "main": "index.js",
+  "bin": {
+    "git-stats-cli": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": ["git", "stats", "statistics", "cli", "commits", "authors"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

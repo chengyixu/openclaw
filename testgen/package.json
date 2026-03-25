@@ -1,0 +1,26 @@
+{
+  "name": "testgen-cli",
+  "version": "1.0.0",
+  "description": "Generate Jest unit tests from JS/TS source files using Claude AI",
+  "main": "index.js",
+  "bin": {
+    "testgen": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"no tests\" && exit 0"
+  },
+  "keywords": ["testing", "jest", "unit-tests", "ai", "claude", "generator", "cli", "developer-tools", "typescript"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "commander": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/testgen-cli"
+  }
+}

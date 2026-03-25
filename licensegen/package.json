@@ -1,0 +1,45 @@
+{
+  "name": "licensegen-cli",
+  "version": "1.0.0",
+  "description": "Generate LICENSE files for your projects from the command line. Supports MIT, Apache-2.0, GPL-3.0, BSD, ISC, MPL-2.0, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "licensegen": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "license",
+    "generator",
+    "cli",
+    "mit",
+    "apache",
+    "gpl",
+    "bsd",
+    "isc",
+    "open-source",
+    "oss"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/licensegen-cli"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}

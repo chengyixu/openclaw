@@ -1,0 +1,9 @@
+{
+  "name": "@chengyixu/envcheck-cli",
+  "version": "1.0.1",
+  "description": "Validate required environment variables before app startup",
+  "bin": { "envcheck": "cli.js" },
+  "keywords": ["env", "environment", "validate", "cli", "dotenv", "startup", "12factor"],
+  "author": "Wilson Xu",
+  "license": "MIT"
+}

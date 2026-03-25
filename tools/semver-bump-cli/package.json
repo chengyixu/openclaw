@@ -1,0 +1,25 @@
+{
+  "name": "@chengyixu/semver-bump-cli",
+  "version": "1.0.1",
+  "description": "Bump npm package versions with git tags and conventional commit messages",
+  "main": "cli.js",
+  "bin": {
+    "semver-bump": "cli.js",
+    "sbump": "cli.js"
+  },
+  "keywords": [
+    "semver",
+    "version",
+    "bump",
+    "npm",
+    "release",
+    "git",
+    "tag",
+    "cli"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}

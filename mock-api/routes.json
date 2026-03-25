@@ -1,0 +1,106 @@
+[
+  {
+    "method": "GET",
+    "path": "/users",
+    "status": 200,
+    "response": [
+      {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice@example.com",
+        "role": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob@example.com",
+        "role": "user"
+      },
+      {
+        "id": 3,
+        "name": "Carol White",
+        "email": "carol@example.com",
+        "role": "user"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/users/:id",
+    "status": 200,
+    "response": {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "role": "admin"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/users",
+    "status": 201,
+    "response": {
+      "id": 4,
+      "name": "New User",
+      "email": "newuser@example.com",
+      "role": "user",
+      "created": true
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/users/:id",
+    "status": 200,
+    "response": {
+      "id": 1,
+      "name": "Alice Updated",
+      "email": "alice@example.com",
+      "role": "admin",
+      "updated": true
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/users/:id",
+    "status": 200,
+    "response": {
+      "deleted": true,
+      "message": "User deleted successfully"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/products",
+    "status": 200,
+    "response": [
+      {
+        "id": 1,
+        "name": "Widget A",
+        "price": 9.99,
+        "stock": 100
+      },
+      {
+        "id": 2,
+        "name": "Widget B",
+        "price": 19.99,
+        "stock": 50
+      },
+      {
+        "id": 3,
+        "name": "Widget C",
+        "price": 4.99,
+        "stock": 200
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "response": {
+      "status": "ok",
+      "uptime": 99.9,
+      "version": "1.0.0"
+    }
+  }
+]

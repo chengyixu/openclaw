@@ -1,0 +1,42 @@
+{
+  "name": "pkgjson-cli",
+  "version": "1.0.0",
+  "description": "Inspect and query package.json files from the command line",
+  "main": "dist/index.js",
+  "bin": {
+    "pkgjson": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node dist/index.js"
+  },
+  "keywords": [
+    "package.json",
+    "npm",
+    "cli",
+    "inspect",
+    "dependencies",
+    "scripts",
+    "outdated",
+    "registry"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "type": "commonjs",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.3",
+    "semver": "^7.7.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/semver": "^7.7.1",
+    "typescript": "^5.9.3"
+  }
+}

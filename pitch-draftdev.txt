@@ -1,0 +1,65 @@
+DRAFT.DEV ARTICLE PITCH - Wilson Xu
+Submitted: 2026-03-22
+Author email: wilsonxu101@gmail.com
+Bio: Wilson Xu is a full-stack developer with 5+ years building Node.js applications and CLI tools. He has published 34 npm packages, contributed to AsyncAPI and Cal.com, and written technical tutorials for Dev.to and Hashnode. He specializes in developer tooling, automation, and Node.js internals.
+
+---
+
+ARTICLE IDEA 1: Building Production-Grade CLI Tools in Node.js: Architecture, Testing, and Distribution
+
+Target audience: Senior Node.js developers building internal or open-source CLIs
+Pay tier: $350-500 (technical depth, 4,000+ words)
+
+Outline:
+1. Introduction: Why most CLI tools fail in production (poor error handling, no testing, hard to install)
+2. Project structure and TypeScript configuration for scalable CLIs
+3. Command parsing: when to use Commander vs Yargs vs Oclif vs parseArgs
+4. Error handling patterns: exit codes, stderr contract, graceful signal handling
+5. Interactive prompts with Clack and Ink (React in the terminal)
+6. Testing CLI tools: unit tests with Vitest, integration tests with spawn(), snapshot testing output
+7. Distribution strategies: npm, Homebrew tap, GitHub Releases, Node.js SEA binaries
+8. CI/CD pipeline: automated testing, semantic versioning, and npm publish on tag
+9. Observability: debug module, structured logging, crash reporting
+Conclusion: Checklist for production-ready CLI release
+
+Differentiator: Most CLI tutorials cover "hello world" with Commander.js. This article covers the full lifecycle from architecture to distribution, with real-world patterns from building 30+ production CLIs.
+
+---
+
+ARTICLE IDEA 2: Node.js Streams in 2026: The Async Iterator API You Should Be Using
+
+Target audience: Mid-to-senior Node.js developers working with data pipelines
+Pay tier: $315-400
+
+Outline:
+1. Why streams still matter: memory-efficient processing of large files and network data
+2. Streams 101 refresher: Readable, Writable, Transform, Duplex
+3. The async iterator API: `for await...of stream` — cleaner than event listeners
+4. stream.pipeline() vs stream.compose() vs manual piping
+5. Transform streams with backpressure: processing CSV/NDJSON at scale
+6. Web Streams API (WHATWG) in Node.js 18+: ReadableStream, WritableStream, TransformStream
+7. Practical example: building a real-time log processor with streams + async iterators
+8. Error handling in stream pipelines: why 'error' events are not enough
+9. Performance benchmarks: streams vs Buffer.concat vs readline for 1GB files
+
+Differentiator: Draft.dev's audience builds backend systems that process real data. This article bridges the gap between basic streams docs and production-grade stream architecture, with benchmarks and the newer async iterator and Web Streams APIs.
+
+---
+
+ARTICLE IDEA 3: Dependency Security Auditing for Node.js: Beyond npm audit
+
+Target audience: DevOps engineers and senior developers responsible for supply chain security
+Pay tier: $350-500
+
+Outline:
+1. The supply chain security problem: why npm audit alone is not enough
+2. What npm audit actually checks (and what it misses): CVEs vs behavioral analysis
+3. Socket.dev, Snyk, and OSV.dev: comparing third-party audit tools
+4. Detecting malicious packages: typosquatting, protestware, and suspicious postinstall scripts
+5. Automating audits in CI/CD: fail builds on high-severity CVEs, weekly scheduled scans
+6. Dependency pinning strategies: lockfiles, exact versions, Renovate bot configuration
+7. Software Bill of Materials (SBOM): generating and consuming CycloneDX/SPDX in Node.js projects
+8. Private registry security: npm Enterprise, Verdaccio, artifact signing with Sigstore
+9. Incident response: what to do when a dependency is compromised
+
+Differentiator: This topic is highly relevant to Draft.dev's enterprise-focused readership. It goes beyond "run npm audit" to cover the full supply chain security program, with actionable tooling recommendations and CI/CD integration examples.

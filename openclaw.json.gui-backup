@@ -1,0 +1,91 @@
+{
+  "approvals" : {
+    "exec" : {
+      "enabled" : true
+    }
+  },
+  "canvasHost" : {
+    "enabled" : true,
+    "liveReload" : true
+  },
+  "env" : {
+    "shellEnv" : {
+      "enabled" : true
+    }
+  },
+  "media" : {
+    "preserveFilenames" : true
+  },
+  "meta" : {
+    "lastTouchedAt" : "2026-02-18T15:36:44Z",
+    "lastTouchedVersion" : "2026.2.17"
+  },
+  "tools" : {
+    "agentToAgent" : {
+      "enabled" : true
+    },
+    "elevated" : {
+      "enabled" : true
+    },
+    "exec" : {
+      "notifyOnExit" : true
+    },
+    "links" : {
+      "enabled" : true
+    },
+    "media" : {
+      "audio" : {
+        "deepgram" : {
+          "detectLanguage" : true,
+          "punctuate" : true,
+          "smartFormat" : true
+        },
+        "enabled" : true
+      },
+      "image" : {
+        "deepgram" : {
+          "detectLanguage" : true,
+          "punctuate" : true,
+          "smartFormat" : true
+        },
+        "enabled" : true
+      },
+      "video" : {
+        "deepgram" : {
+          "detectLanguage" : true,
+          "punctuate" : true,
+          "smartFormat" : true
+        },
+        "enabled" : true
+      }
+    },
+    "message" : {
+      "allowCrossContextSend" : true,
+      "broadcast" : {
+        "enabled" : true
+      },
+      "crossContext" : {
+        "allowAcrossProviders" : true,
+        "allowWithinProvider" : true,
+        "marker" : {
+          "enabled" : true
+        }
+      }
+    },
+    "web" : {
+      "fetch" : {
+        "enabled" : true
+      },
+      "search" : {
+        "enabled" : true
+      }
+    }
+  },
+  "update" : {
+    "channel" : "dev",
+    "checkOnStart" : true
+  },
+  "web" : {
+    "enabled" : true
+  }
+}

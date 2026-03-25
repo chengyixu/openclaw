@@ -1,0 +1,33 @@
+{
+  "name": "jwt-inspect-cli",
+  "version": "1.0.0",
+  "description": "Decode and inspect JWT tokens — header, payload, expiry in human-readable form, expired token detection. Zero dependencies.",
+  "main": "index.js",
+  "bin": {
+    "jwt-inspect-cli": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": [
+    "jwt",
+    "json-web-token",
+    "decode",
+    "inspect",
+    "cli",
+    "token",
+    "auth",
+    "security",
+    "expiry"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/jwt-inspect-cli"
+  },
+  "homepage": "https://github.com/chengyixu/jwt-inspect-cli#readme",
+  "engines": {
+    "node": ">=14"
+  }
+}

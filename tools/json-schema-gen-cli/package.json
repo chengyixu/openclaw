@@ -1,0 +1,27 @@
+{
+  "name": "json-schema-gen-cli",
+  "version": "1.0.2",
+  "description": "Generate JSON Schema from sample JSON data automatically",
+  "bin": {
+    "json-schema-gen": "cli.js",
+    "jsg": "cli.js"
+  },
+  "keywords": [
+    "json",
+    "schema",
+    "generator",
+    "cli",
+    "validation",
+    "typescript"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "main": "./cli.js",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/json-schema-gen-cli.git"
+  }
+}

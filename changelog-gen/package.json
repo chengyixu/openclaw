@@ -1,0 +1,29 @@
+{
+  "name": "changelog-gen-cli",
+  "version": "1.0.1",
+  "description": "Auto-generate CHANGELOG.md from git commit history using conventional commits",
+  "main": "index.js",
+  "bin": {
+    "changelog-gen": "./index.js"
+  },
+  "keywords": [
+    "changelog",
+    "git",
+    "conventional-commits",
+    "release",
+    "cli"
+  ],
+  "author": "Wilson Xu <chengyixu@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/changelog-gen-cli.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ]
+}

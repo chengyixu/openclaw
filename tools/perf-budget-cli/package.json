@@ -1,0 +1,24 @@
+{
+  "name": "perf-budget-cli",
+  "version": "1.0.1",
+  "description": "Web performance budget checker - test TTFB, response time, and page size against configurable limits",
+  "main": "cli.js",
+  "bin": {
+    "perf-budget": "cli.js",
+    "perfbudget": "cli.js"
+  },
+  "keywords": [
+    "performance",
+    "budget",
+    "web",
+    "cli",
+    "ttfb",
+    "lighthouse",
+    "ci"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}

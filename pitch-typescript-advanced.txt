@@ -1,0 +1,58 @@
+PITCH: Advanced TypeScript Patterns You're Not Using Yet
+
+Publication: Smashing Magazine
+Category: TypeScript / JavaScript Engineering
+Word Count: ~2,700 words
+Author: Wilson Xu
+
+---
+
+SUMMARY
+
+Most TypeScript developers stop at basic type annotations. This article pushes into the type system's real power: six advanced patterns that catch entire categories of bugs at compile time, encode business rules directly into types, and make illegal states literally unrepresentable.
+
+---
+
+TOPICS COVERED
+
+1. Template Literal Types — generate string union types from domain vocabulary; build type-safe CSS utility classes and event handler maps automatically.
+
+2. The `infer` Keyword — extract and transform types from complex structures; recursive type-level programming with real examples (deep flatten, typed API clients).
+
+3. Discriminated Unions — model stateful domains (payment pipelines, async loading) so that impossible states cannot be expressed in the type system.
+
+4. Branded Types — distinguish structurally identical primitives (AccountId vs UserId, Amount vs plain number) to prevent argument-swapping bugs.
+
+5. Builder Pattern with Generics — accumulate type state through method chaining so incomplete builders are rejected by the compiler, not at runtime.
+
+6. The `satisfies` Operator (TS 4.9) — validate shape without widening; preserve literal types in configuration objects and route maps.
+
+The article closes with a production composite example combining all six patterns in a type-safe HTTP client.
+
+---
+
+AUDIENCE
+
+Mid-to-senior TypeScript engineers who are comfortable with generics and utility types but have not yet applied the type system as a domain modeling tool. The article has five-plus distinct code blocks (all runnable), uses real production scenarios (payment processing, API clients, design systems), and avoids toy examples.
+
+---
+
+ARTICLE EXCERPT (opening paragraphs)
+
+Most TypeScript developers reach a comfortable plateau. They annotate function parameters, define interfaces for API responses, maybe add a generic here and there. The code compiles, the editor stops complaining, and that feels like enough.
+
+But TypeScript's type system is a full programming language in itself — a purely functional, Turing-complete language that runs entirely at compile time. The patterns in this article exploit that power to catch entire categories of bugs before a single line executes, to encode business rules directly into the type system, and to make illegal states literally unrepresentable.
+
+---
+
+FULL ARTICLE
+
+Available at: /Users/wilsonxu/.openclaw/article-typescript-advanced.md
+
+---
+
+SUBMISSION NOTE
+
+I have reviewed Smashing Magazine's editorial guidelines and writer payment structure ($200–$250 for technical articles). This article is original, unpublished, and written exclusively for Smashing Magazine. I am available for editorial revisions within 48 hours of feedback.
+
+Contact: chengyixu (GitHub) | chengyi3.gumroad.com

@@ -1,0 +1,27 @@
+{
+  "name": "jsonpatch-cli",
+  "version": "1.0.0",
+  "description": "Apply RFC 6902 JSON Patch operations from the command line - add, remove, replace, move, copy, test",
+  "main": "bin/cli.js",
+  "bin": {
+    "jsonpatch-cli": "bin/cli.js"
+  },
+  "keywords": [
+    "json",
+    "patch",
+    "rfc6902",
+    "cli",
+    "transform",
+    "diff",
+    "merge"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

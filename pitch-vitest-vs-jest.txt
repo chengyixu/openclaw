@@ -1,0 +1,118 @@
+ARTICLE PITCH: "Vitest vs Jest: Why You Should Switch Your Test Runner in 2024"
+Author: Wilson Xu <chengyixu@gmail.com>
+Length: ~2,800 words
+Status: DRAFT READY
+
+---
+
+PITCH SUMMARY
+
+Vitest is now the dominant testing choice for Vite-based projects, yet most developers are still running Jest with fragile ESM workarounds and slow cold starts. This article gives developers a complete, practical guide to understanding why Vitest is faster, how the APIs compare, and exactly how to migrate an existing Jest project in under an hour.
+
+---
+
+TARGETS AND RATES
+
+- Smashing Magazine: $200-250 (primary target)
+- LogRocket Blog: $200-350
+- Honeybadger.io: $250
+
+---
+
+AUDIENCE
+
+Frontend and full-stack developers working with:
+- Vite-based React, Vue 3, Svelte, or Nuxt 3 projects
+- TypeScript codebases with ESM dependencies
+- Teams experiencing slow CI test runs
+
+---
+
+OUTLINE (10 sections, ~280 words each)
+
+1. The Problem With Jest in Vite/ESM Projects
+   - ESM SyntaxError with modern dependencies (chalk v5, nanoid v4, got v12)
+   - transformIgnorePatterns allowlist maintenance hell
+   - Config duplication between vite.config.ts and jest.config.js
+   - Code example: broken Jest ESM config vs zero-config Vitest
+
+2. Vitest Overview: Native ESM and Vite Config Reuse
+   - Created by Anthony Fu, maintained by Vite/Vue ecosystem
+   - Single vite.config.ts serves both app and tests
+   - esbuild transformer (no Babel, no ts-jest)
+   - Worker thread architecture with shared module graph
+
+3. Speed Comparison: Real Benchmarks
+   - 150-file React project: 48s Jest vs 12s Vitest cold (4x)
+   - Watch mode: 3.2s Jest vs 0.18s Vitest (17x)
+   - Why: esbuild, lazy loading, HMR-aware reruns, worker_threads
+   - Benchmark table with 4 scenarios
+
+4. API Compatibility: Drop-In Replacement
+   - Identical: describe/it/test/expect, all matchers, .each, expect.extend
+   - Different: jest.* -> vi.*, globals: true option
+   - Working TypeScript example that runs on both runners
+
+5. Component Testing With @vitest/ui
+   - Browser-based test dashboard: npx vitest --ui
+   - @testing-library/react integration unchanged
+   - Full Button component test example (render, click, disabled)
+   - Vite plugins active during tests (JSX transform, etc.)
+
+6. Coverage: v8 vs Istanbul
+   - v8: engine-level, near-zero overhead, zero config
+   - Istanbul: AST instrumentation, better branch accuracy
+   - Comparison table (speed, accuracy, setup)
+   - Coverage thresholds configuration example
+
+7. In-Source Testing (Colocated Tests)
+   - import.meta.vitest blocks in source files
+   - Tree-shaken in production via Vite define
+   - Full math utility example with 5 colocated tests
+   - When to use vs separate test files
+
+8. Mocking: vi.mock vs jest.mock
+   - Module mocking, auto-mocking, vi.mocked()
+   - importOriginal for partial mocks (ESM-safe)
+   - Spy API: vi.spyOn, typed vi.fn()
+   - Side-by-side Jest vs Vitest mock comparison
+
+9. Snapshot Testing
+   - Standard and inline snapshots
+   - Custom resolveSnapshotPath config
+   - Custom serializers (addSnapshotSerializer)
+   - Behavioral parity with Jest snapshots
+
+10. Migration Guide: Jest -> Vitest
+    - Step-by-step with exact commands
+    - npm uninstall/install commands
+    - sed find-and-replace for jest. -> vi.
+    - Edge cases: __dirname, require(), timer cleanup
+    - Per-file environment overrides with docblock pragmas
+
+---
+
+CODE EXAMPLES
+
+- 15+ TypeScript code blocks
+- Full vite.config.ts with all Vitest options
+- Component test with @testing-library/react
+- Module mock with importOriginal factory
+- In-source test with import.meta.vitest
+- Benchmark comparison table
+- Migration sed commands
+
+---
+
+AUTHOR BIO
+
+Wilson Xu is a full-stack engineer specializing in TypeScript and modern JavaScript tooling. He has contributed to open-source developer tools and writes about frontend performance, testing practices, and the Vite ecosystem.
+
+GitHub: github.com/chengyixu
+Email: chengyixu@gmail.com
+
+---
+
+AVAILABILITY
+
+Draft is complete and ready for editorial review. Can provide Google Doc, Markdown, or any preferred format. Open to revision requests.

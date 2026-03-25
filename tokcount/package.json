@@ -1,0 +1,41 @@
+{
+  "name": "@chengyixu/tokcount-cli",
+  "version": "1.0.0",
+  "description": "Count tokens for LLM API usage estimation. Supports GPT-4, Claude, Llama models with cost estimation.",
+  "main": "dist/index.js",
+  "bin": {
+    "tokcount": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "tokens",
+    "tokenizer",
+    "llm",
+    "gpt",
+    "claude",
+    "tiktoken",
+    "cost",
+    "api",
+    "openai",
+    "anthropic",
+    "cli"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/tokcount-cli"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "gpt-tokenizer": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

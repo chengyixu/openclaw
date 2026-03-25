@@ -1,0 +1,60 @@
+{
+  "name": "@chengyixu/gitpulse",
+  "version": "1.0.1",
+  "description": "Instant health check for any GitHub repository -- activity score, bus factor, response times, and a one-line verdict to evaluate open source project health",
+  "main": "dist/index.js",
+  "bin": {
+    "gitpulse": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "github",
+    "repository-health",
+    "bus-factor",
+    "activity-score",
+    "open-source",
+    "dependency-evaluation",
+    "repo-analysis",
+    "github-metrics",
+    "project-health",
+    "maintenance-score",
+    "contributor-analysis",
+    "cli",
+    "github-api",
+    "code-quality",
+    "devtools",
+    "oss-health"
+  ],
+  "author": "Chengyi Xu <chengyixu@outlook.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/gitpulse.git"
+  },
+  "homepage": "https://github.com/chengyixu/gitpulse#readme",
+  "bugs": {
+    "url": "https://github.com/chengyixu/gitpulse/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

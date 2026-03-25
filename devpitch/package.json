@@ -1,0 +1,38 @@
+{
+  "name": "devpitch",
+  "version": "1.0.0",
+  "description": "Generate a professional developer portfolio/pitch page as a single HTML file from your GitHub profile",
+  "main": "dist/index.js",
+  "bin": {
+    "devpitch": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "developer",
+    "portfolio",
+    "pitch",
+    "github",
+    "html",
+    "resume",
+    "profile",
+    "cli"
+  ],
+  "author": "devpitch",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

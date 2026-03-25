@@ -1,0 +1,9 @@
+TITLE: ghbounty - Find and Track GitHub Bounties from Your Terminal
+PRICE: $9
+DESCRIPTION:
+ghbounty is a CLI tool that scans GitHub for open-source bounty opportunities across Algora, IssueHunt, and Expensify. Instead of manually browsing dozens of repos and issue trackers, you get a curated, ranked list of bounties delivered straight to your terminal in seconds.
+
+Key features include automated scanning of popular bounty platforms, filtering by technology stack (Node.js, Python, TypeScript, Go), minimum payout thresholds, sorting by reward size or recency, and JSON output for scripting. Perfect for developers who want to monetize their open-source contributions without spending hours hunting for opportunities.
+
+Whether you are a freelance developer looking to supplement your income or an engineer who wants to contribute to meaningful projects and get paid, ghbounty removes the friction from bounty discovery. Install once, run daily, and never miss a high-value issue again.
+TAGS: cli, npm, developer-tools, productivity, github, bounty, open-source, freelance

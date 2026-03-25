@@ -1,0 +1,44 @@
+{
+  "name": "@chengyixu/depgraph-cli",
+  "version": "1.0.0",
+  "description": "Visualize npm package dependency trees in the terminal with colors, size info, license audit, circular detection, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "depgraph": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "npm",
+    "dependencies",
+    "dependency-tree",
+    "cli",
+    "visualization",
+    "audit",
+    "licenses",
+    "circular-dependencies",
+    "bundle-size",
+    "outdated"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/depgraph-cli"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "node-fetch": "^2.7.0",
+    "semver": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/node-fetch": "^2.6.11",
+    "@types/semver": "^7.5.8",
+    "typescript": "^5.3.3"
+  }
+}

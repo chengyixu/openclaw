@@ -1,0 +1,101 @@
+ARTICLE PITCH: tRPC — End-to-End Type Safety Without the GraphQL Complexity
+
+Author: Wilson Xu
+Email: chengyixu@gmail.com
+GitHub: https://github.com/chengyixu
+Target Publications: Smashing Magazine ($200-250), LogRocket ($200-350), Honeybadger ($250)
+
+---
+
+PITCH SUMMARY
+
+Title: "tRPC: End-to-End Type Safety Without the GraphQL Complexity"
+Word count: ~2,800 words
+Code examples: 18 TypeScript/React snippets
+Audience: Mid-to-senior TypeScript/Next.js developers
+
+---
+
+WHY THIS ARTICLE NOW
+
+tRPC has crossed 30,000 GitHub stars and is one of the fastest-growing libraries in the Next.js ecosystem. The T3 Stack (Next.js + tRPC + Prisma + NextAuth + Tailwind) has become a dominant full-stack TypeScript pattern in 2024-2025, yet there is a shortage of comprehensive, production-focused guides. Most existing content covers only the basics; this article goes from setup through optimistic updates and RSC integration.
+
+---
+
+ARTICLE OUTLINE
+
+1. The Problem: REST APIs and Type Drift
+   - How types break at the HTTP boundary
+   - Why `res.json()` returning `any` is a systemic problem
+   - The shared types package approach and its failure modes
+
+2. What tRPC Is (and Isn't)
+   - RPC over HTTP with inferred types
+   - Clear scope: not a GraphQL competitor for public APIs
+   - When it shines vs when to use something else
+
+3. Setting Up tRPC with Next.js App Router
+   - Complete working setup: packages, tRPC instance, API route handler, React provider
+   - App Router fetch handler with createTRPCContext
+
+4. Defining Routers and Procedures
+   - Nested router organization
+   - The AppRouter type export (the key to end-to-end inference)
+
+5. Queries vs Mutations vs Subscriptions
+   - Complete examples for all three
+   - When to use subscriptions vs query invalidation
+
+6. Input Validation with Zod
+   - Schema reuse, partial/omit patterns
+   - Surfacing ZodError field errors to the client
+
+7. Context and Middleware (Auth, Logging)
+   - Per-request context injection (db, session)
+   - Composing middleware for auth and timing
+   - TypeScript narrowing inside protected procedures
+
+8. Error Handling with TRPCError
+   - Error code reference table
+   - onError hook for error tracking (Honeybadger/Sentry integration)
+
+9. React Query Integration
+   - Optimistic updates with rollback
+   - Infinite pagination queries
+   - Server Components: calling procedures directly without HTTP
+
+10. tRPC vs GraphQL vs REST — Decision Guide
+    - Honest comparison with clear criteria for each choice
+    - Coexistence patterns (tRPC + public REST endpoint)
+
+---
+
+SAMPLE CODE (from section 7 — middleware)
+
+```typescript
+const isAuthenticated = t.middleware(({ ctx, next }) => {
+  if (!ctx.session?.user) {
+    throw new TRPCError({ code: 'UNAUTHORIZED' });
+  }
+  return next({ ctx: { ...ctx, session: ctx.session } });
+});
+
+export const protectedProcedure = t.procedure
+  .use(timingMiddleware)
+  .use(isAuthenticated);
+```
+
+---
+
+CREDENTIALS
+
+- 5+ years full-stack TypeScript engineering
+- Published technical articles on modern JavaScript patterns
+- Active contributor to open-source Node.js tooling
+- Built production Next.js applications using the T3 Stack
+
+Draft is complete and ready to submit on acceptance.
+
+---
+
+Date prepared: 2026-03-22

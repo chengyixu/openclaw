@@ -1,0 +1,34 @@
+{
+  "name": "@chengyixu/gitstash-cli",
+  "version": "1.0.0",
+  "description": "Better git stash management with names, search, favorites, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "gitstash": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git",
+    "stash",
+    "cli",
+    "named-stash",
+    "git-tools",
+    "developer-tools"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/gitstash-cli"
+  },
+  "files": [
+    "dist/"
+  ],
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}

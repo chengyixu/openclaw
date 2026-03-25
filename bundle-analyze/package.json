@@ -1,0 +1,16 @@
+{
+  "name": "bundle-analyze-cli",
+  "version": "1.0.0",
+  "description": "Analyze webpack/vite bundle stats JSON — shows top modules by size with tree view",
+  "bin": {
+    "bundle-analyze": "./bin/cli.js"
+  },
+  "main": "./bin/cli.js",
+  "keywords": ["bundle", "webpack", "vite", "stats", "size", "analyze", "cli", "performance", "frontend"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2"
+  }
+}

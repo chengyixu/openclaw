@@ -1,0 +1,28 @@
+{
+  "name": "mdlinks-checker",
+  "version": "1.0.0",
+  "description": "Check all links in Markdown files for broken URLs (404s, timeouts, redirects)",
+  "main": "bin/cli.js",
+  "bin": {
+    "mdlinks-checker": "bin/cli.js"
+  },
+  "keywords": [
+    "markdown",
+    "links",
+    "check",
+    "broken",
+    "404",
+    "cli",
+    "documentation",
+    "lint"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

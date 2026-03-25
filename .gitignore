@@ -1,0 +1,80 @@
+# Sensitive / credentials
+credentials/
+identity/
+devices/
+agents/
+
+*.bak
+
+# Logs & runtime
+*.log
+*.err.log
+logs/
+.playwright-mcp/
+infinite-loop*.log
+bounty-monitor.log
+
+# Caches & temp
+.DS_Store
+node_modules/
+.cache/
+*.tmp
+
+# IDE / editor
+.vscode/
+.cursor/
+.opencode/
+
+# Config with secrets
+openclaw.json
+openclaw.json.bak*
+.mcp.json
+
+# Session / state files
+subagents/
+cron/
+update-check.json
+.commit_*
+delivery-queue/
+*.jsonl
+
+# Revenue / bounty state (contains runtime data)
+revenue.json
+bounty-log.json
+bounty-monitor.log
+pipeline-summary.txt
+published-tools.txt
+
+# Screenshots & media (large binaries)
+screenshots/
+
+# Backup files
+*.bak
+*.bak.*
+
+# Nested git repos / cloned repos
+workspace/
+ghbounty/formbricks/
+ghbounty/hoppscotch/
+zam/
+
+# Claude config (may contain secrets)
+.claude/
+CLAUDE.md
+
+# Large binaries (>100MB GitHub limit)
+*.tar.gz
+*.tgz
+tools/node*/
+openclaw-cli-*.tar.gz
+
+# Browser data (sessions, cookies, tokens)
+browser/
+
+# Files with secrets/keys
+keys.txt
+keys*.txt
+*.npmrc
+persona
+settings/
+config/

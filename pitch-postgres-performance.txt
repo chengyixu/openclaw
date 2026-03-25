@@ -1,0 +1,82 @@
+ARTICLE PITCH: PostgreSQL Performance Tuning: A Practical Guide for Developers
+
+AUTHOR: Wilson Xu
+EMAIL: chengyixu@gmail.com
+GITHUB: https://github.com/chengyixu
+
+---
+
+PITCH SUMMARY
+
+Title: PostgreSQL Performance Tuning: A Practical Guide for Developers
+Word Count: ~2,900 words
+Format: Technical tutorial with full SQL examples throughout
+
+---
+
+ARTICLE OVERVIEW
+
+A comprehensive, hands-on guide to diagnosing and fixing PostgreSQL performance
+problems. Every section includes working SQL that developers can run immediately.
+
+Topics covered:
+1. Reading EXPLAIN ANALYZE output — cost estimates, actual times, buffer hits,
+   and the red flags that indicate a problem
+2. Index types compared — B-tree, Hash, GIN, GiST, BRIN — with the exact
+   scenarios where each one wins and concrete CREATE INDEX examples
+3. Composite indexes and covering indexes (INCLUDE clause) — index-only scans
+   and how to verify them
+4. Avoiding sequential scans — why the planner chooses them and how to fix each
+   root cause (stale stats, wrong cost constants, missing indexes, function
+   wrapping)
+5. Connection pooling with PgBouncer — full pgbouncer.ini configuration,
+   pool mode trade-offs, and how to monitor cl_waiting
+6. Key postgresql.conf settings — shared_buffers, work_mem, effective_cache_size,
+   checkpoint_completion_target, random_page_cost — with recommended values for
+   a dedicated SSD server
+7. Autovacuum tuning — per-table ALTER TABLE SET overrides, monitoring dead
+   tuple accumulation with pg_stat_user_tables
+8. Declarative partitioning — range and hash examples, partition pruning
+   verification, automated monthly partition creation with a plpgsql function
+9. Caching — pg_prewarm (post-restart warmup), materialized views with
+   CONCURRENTLY refresh, pg_buffercache inspection
+10. Monitoring — pg_stat_statements top-10 query, high-variance query detection,
+    slow query log setup, pgBadger, CSV log via file_fdw
+
+---
+
+WHY THIS ARTICLE
+
+PostgreSQL is the most popular open-source relational database, and performance
+tuning is consistently one of the top developer pain points. Most existing
+guides cover only indexes or only configuration — this article is the one-stop
+reference that connects diagnosis (EXPLAIN ANALYZE) through implementation
+(indexes, vacuuming, partitioning) to monitoring (pg_stat_statements).
+
+The article is written for intermediate-to-senior developers who already know
+SQL but have not had to tune a database under production load. It gives them
+a concrete checklist and copy-pasteable SQL, not vague theory.
+
+---
+
+DRAFT STATUS
+
+Full draft is complete (~2,900 words, 30+ SQL code blocks).
+Available immediately upon request.
+
+---
+
+TARGET PUBLICATIONS AND RATES
+
+- Smashing Magazine: $200-250 (technical deep-dives)
+- Honeybadger Developer Blog: $250 (backend/DevOps focus)
+- Draft.dev: $315-500 (developer-focused technical content)
+
+---
+
+AUTHOR BIO
+
+Wilson Xu is a backend engineer and technical writer. He has published
+developer tools on npm (websnap-reader, ghbounty, devpitch, pricemon,
+repo-readme-gen) and writes about PostgreSQL, Node.js, and CLI tooling.
+GitHub: https://github.com/chengyixu

@@ -1,0 +1,10 @@
+{
+  "name": "deadlink-checker-cli",
+  "version": "1.0.1",
+  "description": "Find broken links in websites and markdown files",
+  "bin": { "deadlink": "cli.js" },
+  "keywords": ["links", "broken", "checker", "cli", "seo", "markdown", "crawl"],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": { "node": ">=14.0.0" }
+}

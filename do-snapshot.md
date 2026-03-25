@@ -1,0 +1,279 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - link "Skip to main content" [ref=e4] [cursor=pointer]:
+      - /url: "#maincontent"
+    - link "CSS-Tricks" [ref=e6] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e7]: CSS-Tricks
+      - img
+      - img [ref=e8]
+    - generic [ref=e29]:
+      - navigation [ref=e30]:
+        - list [ref=e31]:
+          - listitem [ref=e32]:
+            - link "Articles" [ref=e33] [cursor=pointer]:
+              - /url: https://css-tricks.com/category/articles/
+              - generic [ref=e34]: Articles
+          - listitem [ref=e35]:
+            - link "Notes" [ref=e36] [cursor=pointer]:
+              - /url: https://css-tricks.com/category/notes/
+              - generic [ref=e37]: Notes
+          - listitem [ref=e38]:
+            - link "Links" [ref=e39] [cursor=pointer]:
+              - /url: https://css-tricks.com/category/links/
+              - generic [ref=e40]: Links
+          - listitem [ref=e41]:
+            - link "Guides" [ref=e42] [cursor=pointer]:
+              - /url: /guides
+              - generic [ref=e43]: Guides
+          - listitem [ref=e44]:
+            - link "Almanac" [ref=e45] [cursor=pointer]:
+              - /url: /almanac
+              - generic [ref=e46]: Almanac
+          - listitem [ref=e47]:
+            - link "Picks" [ref=e48] [cursor=pointer]:
+              - /url: https://css-tricks.com/picks/
+              - generic [ref=e49]: Picks
+          - listitem [ref=e50]:
+            - link "Shuffle" [ref=e51] [cursor=pointer]:
+              - /url: /random
+              - generic [ref=e52]: Shuffle
+      - link "Search" [ref=e54] [cursor=pointer]:
+        - /url: https://www.google.com/search?q=site:css-tricks.com%20layout
+        - generic [ref=e55]: Search
+        - img [ref=e56]
+  - main [ref=e60]:
+    - generic [ref=e61]:
+      - link "writing" [ref=e63] [cursor=pointer]:
+        - /url: https://css-tricks.com/tag/writing/
+      - heading "Write for CSS-Tricks!" [level=1] [ref=e64]
+    - generic [ref=e65]:
+      - article [ref=e66]:
+        - paragraph [ref=e67]: Hey, glad you’re here! If you’re interested in writing an article to publish on CSS-Tricks, you’re in the right spot. We put this little page together to give you everything you need to get started.
+        - heading "Why you should apply to be a guest writer" [level=3] [ref=e68]:
+          - link [ref=e69] [cursor=pointer]:
+            - /url: "#aa-why-you-should-apply-to-be-a-guest-writer"
+            - img [ref=e70]
+          - text: Why you should apply to be a guest writer
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - strong [ref=e74]: It’s a win for our readers.
+            - text: They get to learn from your experience. Nobody knows exactly what you know.
+          - listitem [ref=e75]:
+            - strong [ref=e76]: It’s a win for you, the writer.
+            - text: We have a budget to pay you for your work. And the exposure you get ain’t bad.
+          - listitem [ref=e77]:
+            - strong [ref=e78]: It’s a win for CSS-Tricks.
+            - text: The more valuable content we publish, the more often people drop by to visit.
+        - heading "What to keep in mind when guest writing" [level=3] [ref=e79]:
+          - link [ref=e80] [cursor=pointer]:
+            - /url: "#aa-what-to-keep-in-mind-when-guest-writing"
+            - img [ref=e81]
+          - text: What to keep in mind when guest writing
+        - list [ref=e83]:
+          - listitem [ref=e84]:
+            - text: Write the article you wish you found when you Googled for it. (Chris’
+            - link "tweet" [ref=e85] [cursor=pointer]:
+              - /url: https://twitter.com/chriscoyier/status/925081793576837120
+            - text: )
+          - listitem [ref=e86]:
+            - text: Deliver a sensation of lived experience and professional acumen. (
+            - link "Frank Chimero" [ref=e87] [cursor=pointer]:
+              - /url: https://css-tricks.com/the-popeye-moment/
+            - text: )
+        - paragraph [ref=e88]:
+          - text: Would
+          - emphasis [ref=e89]: you
+          - text: be happy to land on this article from a search? Are you speaking to me, developer-to-developer, from experience?
+        - heading "What you should write about" [level=3] [ref=e90]:
+          - link [ref=e91] [cursor=pointer]:
+            - /url: "#aa-what-you-should-write-about"
+            - img [ref=e92]
+          - text: What you should write about
+        - paragraph [ref=e94]:
+          - text: The best advice is something Chris Coyier
+          - link "wrote" [ref=e95] [cursor=pointer]:
+            - /url: https://twitter.com/chriscoyier/status/925081793576837120
+          - text: "a while back:"
+        - blockquote [ref=e96]:
+          - paragraph [ref=e97]: "\" Write the article you wish you found when you googled something."
+        - paragraph [ref=e98]: "There’s a Frank Chimero quote that’s equally relevant:"
+        - blockquote [ref=e99]:
+          - paragraph [ref=e100]: "\" Most design content has become poor quality, surface-level content marketing that does more damage than good, because it offers over-simplified, misinformed perspectives dressed up as guidance. One hardly gets the sensation of lived experience and professional acumen in the words."
+        - paragraph [ref=e101]: So, the bottom line is that we’re looking for something that is referential and instructional, but also based on real-life experiences that connect with readers. It can’t be documentation that the reader can get somewhere else, nor can it be a tutorial using the same example — modal, to-do list, meme generator, etc. — that is already well-covered in other tutorials. It’s a specific situation of a learning discovery you made that resonates with readers personally and gives them something new to bookmark and use later.
+        - heading "Audience, tone, and length" [level=3] [ref=e102]:
+          - link [ref=e103] [cursor=pointer]:
+            - /url: "#aa-audience-tone-and-length"
+            - img [ref=e104]
+          - text: Audience, tone, and length
+        - paragraph [ref=e106]: It probably goes without saying that front-end web designers and developers are our main audience. What might be less obvious is that they are coming from different points in their careers. Some are seasoned veterans from the table layout era, others may be getting into HTML & CSS for the first, while the rest are somewhere in between.
+        - heading "Audience" [level=4] [ref=e107]:
+          - link [ref=e108] [cursor=pointer]:
+            - /url: "#aa-audience"
+            - img [ref=e109]
+          - text: Audience
+        - paragraph [ref=e111]:
+          - text: The other thing to note is that “web design” and “web development” mean so many different things. One of the funny things we laugh about around here is that we’re called CSS-Tricks but tend to write about the larger field of front-end development. And that field is long and wide with
+          - link "many, many specializations" [ref=e112] [cursor=pointer]:
+            - /url: https://css-tricks.com/ever-evolving-spectrum-web/
+          - text: . We cater to all of them, whether we’re talking about code, design systems, accessibility, performance, typography, copywriting, semantics… and so on.
+        - heading "Tone" [level=4] [ref=e113]:
+          - link [ref=e114] [cursor=pointer]:
+            - /url: "#aa-tone"
+            - img [ref=e115]
+          - text: Tone
+        - paragraph [ref=e117]: We’re all friends around here! We like to keep the tone of our articles pretty chill. Some will be more technical than others. Some will be a little more opinionated than others. The best articles are those that explore ideas from multiple angles with an open mind that there’s usually more than one way to do something and the “best” way could depend on who is reading and what they’re working on.
+        - paragraph [ref=e118]: You can generally assume readers have basic knowledge of HTML, CSS, and JavaScript, except when covering those basics adds to the clarity of your article.
+        - paragraph [ref=e119]: "The tone should be:"
+        - list [ref=e120]:
+          - listitem [ref=e121]: Comprehensive and written for all experience levels
+          - listitem [ref=e122]: Technically detailed and correct
+          - listitem [ref=e123]: Practical, useful, and self-contained
+          - listitem [ref=e124]: Friendly but formal
+        - paragraph [ref=e125]: So, the best advice is to be yourself and write like we’re all gathered around a campfire talking shop.
+        - heading "Length" [level=4] [ref=e126]:
+          - link [ref=e127] [cursor=pointer]:
+            - /url: "#aa-length"
+            - img [ref=e128]
+          - text: Length
+        - paragraph [ref=e130]:
+          - text: We’re all about substance over quantity! The sweet spot for any article is somewhere in the range of
+          - strong [ref=e131]: 600-1,500 words
+          - text: . Articles can be short and sweet if they’re clear and useful. Similarly, articles can be longer if we’re dealing with a nitty-gritty topic with nuance and technical details.
+        - paragraph [ref=e132]:
+          - text: But again,
+          - emphasis [ref=e133]: clarity is the goal
+          - text: .
+        - paragraph [ref=e134]: "Speaking of which, the following things are great to help improve the clarity of your article:"
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - strong [ref=e137]: Relevant images and videos.
+            - text: Visual aides are strongly encouraged. Be sure that images have proper
+            - code [ref=e138]: alt
+            - text: text and captions (if needed). No memes, please.
+          - listitem [ref=e139]:
+            - strong [ref=e140]: Blocks of code.
+            - text: They help demonstrate concepts. But focus on just the most relevant parts of the code rather than plopping an entire file on the page.
+          - listitem [ref=e141]:
+            - strong [ref=e142]: Demos.
+            - link "CodePen" [ref=e143] [cursor=pointer]:
+              - /url: https://codepen.io/
+            - text: ", if possible; other interactive code embeds, if needed. Demos are perfect for demonstrating a proof of concept or finished work."
+        - heading "Payments" [level=3] [ref=e144]:
+          - link [ref=e145] [cursor=pointer]:
+            - /url: "#aa-payments"
+            - img [ref=e146]
+          - text: Payments
+        - paragraph [ref=e148]: We do indeed pay you for any of your work that we publish. You put in the work, after all!
+        - paragraph [ref=e149]:
+          - text: We pay
+          - strong [ref=e150]: $250 USD
+          - text: for the vast majority of articles, which is paid either via PayPal or in the form of DigitalOcean credit. Please be sure that PayPal is supported in your country, otherwise we’ll go the DigitalOcean credit route.
+        - heading "Guest writing application" [level=3] [ref=e151]:
+          - link [ref=e152] [cursor=pointer]:
+            - /url: "#aa-guest-writing-application"
+            - img [ref=e153]
+          - text: Guest writing application
+        - paragraph [ref=e155]: We ask everyone to fill out this form to guest post on CSS-Tricks, whether you have written for us before or are a new writer. We will never share your private information without your express permission.
+        - paragraph [ref=e156]:
+          - text: You’ll be asked to attach a rough draft of your idea to give us a sense of your writing style and professional experience. It doesn’t have to be perfect. There
+          - emphasis [ref=e157]: will be
+          - text: an editing process to clean things up. And if you don’t have the time to write a draft, you’re welcome to submit a brief outline of the key points instead — but you will write a draft at some point in the process if your application is accepted. 😉
+        - paragraph [ref=e158]:
+          - text: "One final note: We review applications weekly and"
+          - emphasis [ref=e159]: we get a lot of them
+          - text: . Every application is looked at and, even though we try our best to follow up on all of them, we prioritize responding to accepted applications.
+        - group [ref=e160]:
+          - generic "Open Application" [ref=e161] [cursor=pointer]
+      - generic [ref=e229]:
+        - generic [ref=e230]:
+          - link "Ad for Squarespace" [ref=e232] [cursor=pointer]:
+            - /url: https://srv.buysellads.com/ads/click/x/GTND427UCKAD527JCWBLYKQUCA7ICK7JCAAIEZ3JCASICKJECTYIVKQKC67IKKQMCASIVK7JCWSIL27IC6ADC5QMHEYI527IF6YDTK3ECTNCYBZ52K
+            - img "Ad for Squarespace" [ref=e233]
+          - link "With Squarespace, you can book projects, send documents, and get paid—all in one place." [ref=e235] [cursor=pointer]:
+            - /url: https://srv.buysellads.com/ads/click/x/GTND427UCKAD527JCWBLYKQUCA7ICK7JCAAIEZ3JCASICKJECTYIVKQKC67IKKQMCASIVK7JCWSIL27IC6ADC5QMHEYI527IF6YDTK3ECTNCYBZ52K
+        - generic [ref=e236]:
+          - link "Ad for Northwestern University" [ref=e238] [cursor=pointer]:
+            - /url: https://srv.buysellads.com/ads/click/x/GTND427UCKADK27LCYBLYKQUCA7ICKQ7CWBITZ3JCASICKQ7F6SDP53KC6SDTKQYCE7IE23NCASDLKQICWSDP23IHEYI527IF6YDTK3ECTNCYBZ52K
+            - img "Ad for Northwestern University" [ref=e239]
+          - generic [ref=e240]:
+            - text: Sponsored
+            - link "Choose specialization and move your career forward! Apply and start in any quarter." [ref=e241] [cursor=pointer]:
+              - /url: https://srv.buysellads.com/ads/click/x/GTND427UCKADK27LCYBLYKQUCA7ICKQ7CWBITZ3JCASICKQ7F6SDP53KC6SDTKQYCE7IE23NCASDLKQICWSDP23IHEYI527IF6YDTK3ECTNCYBZ52K
+        - generic [ref=e244]:
+          - generic [ref=e245]:
+            - link "ads via Carbon" [ref=e246] [cursor=pointer]:
+              - /url: https://srv.carbonads.net/ads/click/x/GTND427UCKADE27WCAYLYKQUCA7I627UCESDEZ3JCASICKQWCAYDCK7KC6SICKJYCASI6KQLCW7IP2J7C6SIC2QEHEYI527IF6YDTK3ECTNCYBZ52K
+              - img "ads via Carbon" [ref=e247]
+            - link "Deploy anywhere. Total control. The only AuthN + AuthZ built for any architecture. Start free." [ref=e248] [cursor=pointer]:
+              - /url: https://srv.carbonads.net/ads/click/x/GTND427UCKADE27WCAYLYKQUCA7I627UCESDEZ3JCASICKQWCAYDCK7KC6SICKJYCASI6KQLCW7IP2J7C6SIC2QEHEYI527IF6YDTK3ECTNCYBZ52K
+          - link "ads via Carbon" [ref=e249] [cursor=pointer]:
+            - /url: http://carbonads.net/?utm_source=css-trickscom&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+  - contentinfo [ref=e164]:
+    - img [ref=e165]
+    - generic [ref=e167]:
+      - generic [ref=e168]:
+        - paragraph [ref=e169]:
+          - text: CSS-Tricks is powered by
+          - link "DigitalOcean" [ref=e170] [cursor=pointer]:
+            - /url: https://www.digitalocean.com/?utm_source=css-tricks.com&utm_medium=cta&utm_campaign=website_link
+          - text: .
+        - generic [ref=e171]:
+          - heading "Keep up to date on web dev" [level=4] [ref=e172]
+          - paragraph [ref=e173]: with our hand-crafted newsletter
+          - generic [ref=e176]:
+            - generic [ref=e179]:
+              - generic [ref=e180]: Email
+              - textbox "Email" [ref=e182]:
+                - /placeholder: email@example.com
+            - button "Subscribe" [ref=e184] [cursor=pointer]
+      - generic [ref=e185]:
+        - generic [ref=e187]:
+          - heading "DigitalOcean" [level=5] [ref=e188]
+          - navigation [ref=e189]:
+            - list [ref=e190]:
+              - listitem [ref=e191]:
+                - link "About DO" [ref=e192] [cursor=pointer]:
+                  - /url: https://www.digitalocean.com/about?utm_source=css-tricks.com&utm_medium=cta&utm_campaign=website_link
+              - listitem [ref=e193]:
+                - link "Cloudways" [ref=e194] [cursor=pointer]:
+                  - /url: https://www.cloudways.com/en/wordpress-hosting.php?id=1223312
+              - listitem [ref=e195]:
+                - link "Legal stuff" [ref=e196] [cursor=pointer]:
+                  - /url: https://www.digitalocean.com/legal?utm_source=css-tricks.com&utm_medium=cta&utm_campaign=website_link
+              - listitem [ref=e197]:
+                - link "Get free credit!" [ref=e198] [cursor=pointer]:
+                  - /url: https://try.digitalocean.com/css-tricks/?utm_source=wordpress-1242695-4567563.cloudwaysapps.com&utm_medium=cta&utm_campaign=website_link
+        - generic [ref=e200]:
+          - heading "CSS-Tricks" [level=5] [ref=e201]
+          - navigation [ref=e202]:
+            - list [ref=e203]:
+              - listitem [ref=e204]:
+                - link "Contact" [ref=e205] [cursor=pointer]:
+                  - /url: https://css-tricks.com/contact/
+              - listitem [ref=e206]:
+                - link "Write for CSS-Tricks!" [ref=e207] [cursor=pointer]:
+                  - /url: https://css-tricks.com/guest-writing/
+              - listitem [ref=e208]:
+                - link "Advertise with us" [ref=e209] [cursor=pointer]:
+                  - /url: https://css-tricks.com/advertising/
+        - generic [ref=e211]:
+          - heading "Social" [level=5] [ref=e212]
+          - navigation [ref=e213]:
+            - list [ref=e214]:
+              - listitem [ref=e215]:
+                - link "RSS Feeds" [ref=e216] [cursor=pointer]:
+                  - /url: https://css-tricks.com/rss-feeds/
+              - listitem [ref=e217]:
+                - link "CodePen" [ref=e218] [cursor=pointer]:
+                  - /url: https://codepen.io/team/css-tricks
+              - listitem [ref=e219]:
+                - link "Mastodon" [ref=e220] [cursor=pointer]:
+                  - /url: https://mastodon.social/@csstricks
+              - listitem [ref=e221]:
+                - link "Bluesky" [ref=e222] [cursor=pointer]:
+                  - /url: https://bsky.app/profile/css-tricks.com
+    - complementary "Open Cookie Preferences Modal" [ref=e223]:
+      - link "Cookie Preferences, opens a dedicated popup modal window":
+        - img [ref=e224] [cursor=pointer]
+  - img [ref=e225]

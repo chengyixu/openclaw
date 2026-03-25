@@ -1,0 +1,37 @@
+{
+  "name": "secrets-scan-cli",
+  "version": "1.0.0",
+  "description": "Scan your codebase for accidentally committed secrets \u2014 API keys, tokens, passwords, and more",
+  "keywords": [
+    "security",
+    "secrets",
+    "api-keys",
+    "scan",
+    "cli",
+    "git",
+    "credentials",
+    "developer-tools"
+  ],
+  "bin": {
+    "secrets-scan": "./bin/cli.js"
+  },
+  "main": "./bin/cli.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/secrets-scan-cli"
+  },
+  "homepage": "https://github.com/chengyixu/secrets-scan-cli#readme"
+}

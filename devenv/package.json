@@ -1,0 +1,39 @@
+{
+  "name": "@chengyixu/devenv-info-cli",
+  "version": "1.0.0",
+  "description": "Print complete development environment info for bug reports",
+  "main": "dist/index.js",
+  "bin": {
+    "devenv": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "devenv",
+    "environment",
+    "debug",
+    "bug-report",
+    "system-info",
+    "cli",
+    "developer-tools",
+    "diagnostics"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/devenv-info-cli"
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.4.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

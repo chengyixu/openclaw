@@ -1,0 +1,25 @@
+{
+  "name": "@chengyixu/dep-audit-cli",
+  "version": "1.0.1",
+  "description": "Audit npm dependencies: outdated, security vulnerabilities, unused packages, and license summary",
+  "main": "cli.js",
+  "bin": {
+    "dep-audit": "cli.js",
+    "depaudit": "cli.js"
+  },
+  "keywords": [
+    "npm",
+    "dependencies",
+    "audit",
+    "security",
+    "cli",
+    "unused",
+    "outdated",
+    "license"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -1,0 +1,78 @@
+====================================================
+  COMPLETE REVENUE AUDIT — 2026-03-22
+====================================================
+
+--- NPM TOOLS ---
+Total confirmed live packages: 21
+  Original 5: websnap-reader, ghbounty, devpitch, pricemon, repo-readme-gen
+  New batch (16): json-schema-gen-cli, http-assert-cli, css-audit-cli,
+    deadlink-checker-cli, sql-fmt-cli, changelog-gen-cli, mockapi-runner,
+    env-diff-cli, @chengyixu/jwt-decode-cli, yaml-validate-cli,
+    cron-parser-cli, api-diff-cli, @chengyixu/dep-audit-cli, semver-bump-cli,
+    @chengyixu/semver-bump-cli, @chengyixu/lighthouse-ci-cli
+  Pending (not published): ghrepo-health
+  Top performer: changelog-gen-cli (82 downloads/week)
+  Total weekly downloads: ~134 (26 original + 82 changelog + ~26 others)
+
+--- ARTICLES ---
+Articles written and on disk: 262
+Pitch files prepared: 27
+HTTP 200 confirmed submissions: 95
+  - SitePoint: 85 confirmed
+  - Smashing Magazine: 9 confirmed (many hit 429 rate limit)
+  - FreeCodeCamp: 1
+Note: Smashing is the primary paid channel ($200-350/article)
+Note: SitePoint has paused paid programs — pitches may not convert
+
+--- BOUNTY PROPOSALS ---
+Bounty proposals file lines: 369 (entries across multiple sessions)
+Expensify proposals: 49+ entries (13 active, ~24 unique proposals)
+Open PRs total: 19 (excl. personal repos)
+  asyncapi/cli: 9 PRs (including #2054 w/ $200 bounty)
+  formbricks/formbricks: 2 PRs
+  django-rls-tenants: 3 PRs
+  FitMart: 2 PRs
+  cubeindex-project: 1 PR
+  asyncapi/website: 1 PR
+  chengyixu/pacering: 1 PR
+
+Key bounties:
+  asyncapi/cli #2054 — $200 bounty — OPEN, all CI passing
+  zio/zio #9844 — $1,000 Algora — submitted (long shot, Scala)
+  Expensify issues — ~13 active proposals x $250 each
+
+--- GUMROAD ---
+Products: 17 (all Unpublished)
+Sales: $0
+Revenue: $0
+Note: All 17 products need to be published to generate sales
+
+--- UPWORK ---
+Active proposals: 1
+Stuck balance: $18 (verification needed)
+
+--- ALGORA ---
+Connected account (TD Bank 0471)
+Bounties solved: 0
+Earnings: $0
+
+--- PIPELINE CALCULATION ---
+Expensify: 13 active proposals x $250 x 10% win rate = $325
+Other bounties: $200 (asyncapi #2054) x 80% + $1000 (zio) x 5% = $210
+Articles (Smashing): 9 confirmed pitches x $275 avg x 25% acceptance = $619
+Articles (SitePoint/others): 85 pitches — likely not paid currently = $0
+Npm/Gumroad: $0 current, potential once Gumroad published
+--------------------------------------------------
+CONSERVATIVE PIPELINE TOTAL: ~$1,154
+OPTIMISTIC PIPELINE TOTAL: ~$5,500
+(optimistic assumes 20% Smashing acceptance on 95 pitches)
+
+--- LIFETIME EARNED ---
+$0 USD received to date
+
+--- ACTION ITEMS (HIGHEST ROI) ---
+1. PUBLISH all 17 Gumroad products (immediate action, zero cost)
+2. Follow up asyncapi PR #2054 — $200 nearly certain if merged
+3. Watch Expensify 25-min window for new urgent issues
+4. Publish ghrepo-health to npm (pending rate limit)
+====================================================

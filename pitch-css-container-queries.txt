@@ -1,0 +1,8 @@
+---
+Title: CSS Container Queries: The Layout Revolution You've Been Waiting For
+Author: Wilson Xu
+Word Count: ~2800
+Summary: A deep-dive into CSS Container Queries covering size queries, style queries, and container query units — with practical patterns for cards, sidebars, navigation, and responsive typography. The article walks through real migration strategies from media queries and addresses performance considerations, making it immediately actionable for working front-end developers.
+Why Smashing: Smashing Magazine's audience builds production UIs at scale, and container queries directly solve the design-system and component-reuse problems they face daily — this is exactly the kind of practical, implementation-focused piece your readers bookmark and share.
+Expertise: I'm a front-end engineer who has shipped container queries in production since Chrome 105, including a complete design system migration from viewport breakpoints to a container-first architecture. My writing focuses on bridging spec-level understanding with the practical decisions engineers actually face at work.
+---

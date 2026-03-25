@@ -1,0 +1,40 @@
+{
+  "name": "@chengyixu/tsgen-cli",
+  "version": "1.0.0",
+  "description": "Generate TypeScript types from JSON data — from files, URLs, or stdin",
+  "main": "dist/index.js",
+  "bin": {
+    "tsgen": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "typescript",
+    "json",
+    "types",
+    "generator",
+    "cli",
+    "interface",
+    "codegen"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/tsgen-cli"
+  }
+}

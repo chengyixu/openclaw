@@ -1,0 +1,35 @@
+# Article Outline: Building a React State Machine with XState and TypeScript
+
+## Introduction
+- The problem: React state management devolves into spaghetti useState/useEffect chains
+- XState v5 brings formal state machine semantics to React with full TypeScript support
+
+## Key Points
+
+1. **What is XState and why formal state machines?**
+   - Finite state machines vs ad-hoc state management
+   - TypeScript-first approach in v5
+   - Modeling UI states explicitly
+
+2. **Setting up XState with React**
+   - Installing XState v5 and @xstate/react
+   - Defining machines with TypeScript types
+   - The useMachine and useActor hooks
+
+3. **Modeling Real-World UI States**
+   - Async workflows (loading, success, error states)
+   - Concurrent states (parallel states)
+   - Guards and transitions
+   - Context and actions
+
+4. **Integrating with React Suspense**
+   - Machine-driven loading states
+   - Error boundaries tied to machine states
+
+5. **Testing State Machines**
+   - Unit testing machine logic independently of React
+   - Snapshot testing with visual regression tools
+
+## Conclusion
+- Formal state machines make complex UI predictable and testable
+- XState v5 + TypeScript = type-safe, maintainable state management

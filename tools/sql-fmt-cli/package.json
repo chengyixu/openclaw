@@ -1,0 +1,23 @@
+{
+  "name": "sql-fmt-cli",
+  "version": "1.2.0",
+  "description": "Format and prettify SQL queries from the command line",
+  "bin": {
+    "sqlfmt": "cli.js"
+  },
+  "keywords": [
+    "sql",
+    "format",
+    "prettify",
+    "cli",
+    "database",
+    "postgres",
+    "mysql"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "main": "./cli.js",
+  "engines": {
+    "node": ">=14"
+  }
+}

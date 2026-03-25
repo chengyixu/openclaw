@@ -1,0 +1,1 @@
+{"version":3,"file":"count.js","sourceRoot":"","sources":["../../src/commands/count.ts"],"names":[],"mappings":";;AAEA,oCAGC;AALD,sCAAsC;AAE/B,KAAK,UAAU,YAAY,CAAC,IAAwB;IACzD,MAAM,IAAI,GAAG,MAAM,IAAA,kBAAS,EAAC,IAAI,CAAC,CAAC;IACnC,OAAO,CAAC,GAAG,CAAC,IAAI,CAAC,IAAI,CAAC,MAAM,CAAC,CAAC;AAChC,CAAC"}

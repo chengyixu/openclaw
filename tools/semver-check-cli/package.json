@@ -1,0 +1,32 @@
+{
+  "name": "semver-check-cli",
+  "version": "1.0.0",
+  "description": "Check if a version string satisfies a semver range. Also check npm package latest version against a range.",
+  "main": "index.js",
+  "bin": {
+    "semver-check-cli": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": [
+    "semver",
+    "version",
+    "cli",
+    "range",
+    "check",
+    "npm",
+    "package",
+    "semantic-versioning"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/semver-check-cli"
+  },
+  "homepage": "https://github.com/chengyixu/semver-check-cli#readme",
+  "engines": {
+    "node": ">=14"
+  }
+}

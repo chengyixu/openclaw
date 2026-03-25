@@ -1,0 +1,37 @@
+{
+  "name": "@chengyixu/jwt-decode-cli",
+  "version": "1.0.0",
+  "description": "Decode and inspect JWT tokens from the terminal. View header, payload, expiry, and more.",
+  "main": "index.js",
+  "bin": {
+    "jwt-decode": "index.js"
+  },
+  "scripts": {
+    "test": "node index.js eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+  },
+  "keywords": [
+    "jwt",
+    "token",
+    "decode",
+    "auth",
+    "cli",
+    "security",
+    "json-web-token",
+    "inspect",
+    "debug",
+    "authentication"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/jwt-decode-cli.git"
+  },
+  "homepage": "https://github.com/chengyixu/jwt-decode-cli#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}

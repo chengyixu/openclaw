@@ -1,0 +1,29 @@
+{
+  "name": "repo-readme-gen",
+  "version": "1.0.0",
+  "description": "Auto-generate professional README.md files for any GitHub repo",
+  "main": "dist/index.js",
+  "bin": {
+    "readme-gen": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "readme",
+    "generator",
+    "github",
+    "documentation",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}

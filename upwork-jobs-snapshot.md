@@ -1,0 +1,240 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+    - generic [ref=e4]: Skip to main content
+  - generic [ref=e6]:
+    - generic:
+      - banner [ref=e9]:
+        - navigation [ref=e10]:
+          - link "Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - img [ref=e16]
+          - generic [ref=e30]:
+            - img [ref=e32]
+            - generic [ref=e34]:
+              - img [ref=e36]
+              - generic [ref=e38]: r/node
+              - img [ref=e40]
+            - textbox "Search in r/node" [ref=e43]
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - link "Advertise on Reddit" [ref=e51] [cursor=pointer]:
+                - /url: https://ads.reddit.com/register?utm_source=web3x_consumer&utm_name=nav_cta
+                - img [ref=e54]
+                - generic [ref=e56]:
+                  - generic: Advertise on Reddit
+              - button "Open chat" [ref=e64] [cursor=pointer]:
+                - img [ref=e67]
+                - generic [ref=e69]:
+                  - generic: Open chat
+              - link "Create post" [ref=e74] [cursor=pointer]:
+                - /url: /r/node/submit/
+                - img [ref=e77]
+                - generic [ref=e79]:
+                  - generic: Create post
+              - link "Open inbox" [ref=e85] [cursor=pointer]:
+                - /url: /notifications
+                - img [ref=e88]
+                - generic [ref=e90]:
+                  - generic: Open inbox
+            - button "Expand user menu" [ref=e95] [cursor=pointer]:
+              - generic [ref=e102]:
+                - generic: Expand user menu
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - region "Community actions" [ref=e108]:
+            - generic [ref=e109]:
+              - heading "r/node" [level=1] [ref=e115]
+              - link "Create Post" [ref=e120] [cursor=pointer]:
+                - /url: /r/node/submit
+                - generic [ref=e121]:
+                  - img [ref=e123]
+                  - generic [ref=e125]: Create Post
+          - generic [ref=e128]:
+            - main [ref=e129]:
+              - generic [ref=e135]:
+                - generic "Node.js"
+                - separator [ref=e136]
+                - generic [ref=e137]:
+                  - article "Bun is Fast. Your Event Loop is Not." [ref=e138]:
+                    - generic [ref=e139] [cursor=pointer]:
+                      - link "Bun is Fast. Your Event Loop is Not." [ref=e140]:
+                        - /url: /r/node/comments/1rye6du/bun_is_fast_your_event_loop_is_not/
+                        - generic [ref=e141]:
+                          - generic: Bun is Fast. Your Event Loop is Not.
+                      - generic [ref=e142]:
+                        - generic [ref=e145]:
+                          - 'link "Author: u/Itchy-Warthog8260" [ref=e150]':
+                            - /url: /user/Itchy-Warthog8260/
+                            - generic [ref=e151]:
+                              - img "u/Itchy-Warthog8260 avatar" [ref=e154]
+                              - generic [ref=e155]: u/Itchy-Warthog8260
+                          - generic [ref=e156]: •
+                        - generic [ref=e159]:
+                          - link "Bun is Fast. Your Event Loop is Not." [ref=e161]:
+                            - /url: /r/node/comments/1rye6du/bun_is_fast_your_event_loop_is_not/
+                            - text: Bun is Fast. Your Event Loop is Not.
+                          - link "https://howtocenterdiv.com/beyond-the-div/bun-is-fast-your-event-loop-is-not" [ref=e164]:
+                            - /url: https://howtocenterdiv.com/beyond-the-div/bun-is-fast-your-event-loop-is-not
+                        - generic [ref=e166]:
+                          - link "r/node - Bun is Fast. Your Event Loop is Not." [ref=e167]:
+                            - /url: https://howtocenterdiv.com/beyond-the-div/bun-is-fast-your-event-loop-is-not
+                            - img "r/node - Bun is Fast. Your Event Loop is Not." [ref=e168]
+                          - generic:
+                            - generic:
+                              - img
+                  - separator [ref=e169]
+                  - generic [ref=e170]:
+                    - 'generic "Advertisement: Take the work out of building campaigns, flows, and forms. K:AI Marketing Agent does it all in minutes—no prompts required. Always on-brand and ready to launch. Try for free." [ref=e171]'
+                    - generic [ref=e173]:
+                      - link "u/Official_Klaviyo avatar u/Official_Klaviyo" [ref=e176] [cursor=pointer]:
+                        - /url: /user/Official_Klaviyo/
+                        - img "u/Official_Klaviyo avatar" [ref=e181]
+                        - generic [ref=e182]: u/Official_Klaviyo
+                      - generic [ref=e183]: •
+                      - link "Promoted" [ref=e185] [cursor=pointer]:
+                        - /url: /user/Official_Klaviyo/
+                        - generic [ref=e186]: Promoted
+                    - generic [ref=e189]: Take the work out of building campaigns, flows, and forms. K:AI Marketing Agent does it all in minutes—no prompts required. Always on-brand and ready to launch. Try for free.
+                    - generic [ref=e190]:
+                      - img "Take the work out of building campaigns, flows, and forms. K:AI Marketing Agent does it all in minutes—no prompts required. Always on-brand and ready to launch. Try for free." [ref=e195]
+                      - separator [ref=e196]
+                      - generic [ref=e199]:
+                        - generic [ref=e201]: klaviyo.com
+                        - generic [ref=e202]: Sign Up
+                  - separator [ref=e203]
+                  - article "Relax json" [ref=e204]:
+                    - generic [ref=e205] [cursor=pointer]:
+                      - link "Relax json" [ref=e206]:
+                        - /url: /r/node/comments/1ryddws/relax_json/
+                        - generic [ref=e207]:
+                          - generic: Relax json
+                      - generic [ref=e209]:
+                        - 'link "Author: u/ethlmao" [ref=e214]':
+                          - /url: /user/ethlmao/
+                          - generic [ref=e215]:
+                            - img [ref=e220]
+                            - generic [ref=e222]: u/ethlmao
+                        - generic [ref=e223]: •
+                      - link "Relax json" [ref=e226]:
+                        - /url: /r/node/comments/1ryddws/relax_json/
+                      - generic [ref=e227]:
+                        - 'link "Hey 👋 Got tired of JSON.parse() crashing apps on invalid input, so I made a tiny utility: relax-json. It safely parses JSON and returns a fallback instead of throwing. import { relaxjson } from \"relax-json\"; const data = relaxjson(''invalid json'', {}); // {} github - https://github.com/yetanotheraryan/relax-json npm - https://www.npmjs.com/package/relax-json"':
+                          - /url: /r/node/comments/1ryddws/relax_json/
+                          - generic:
+                            - generic:
+                              - paragraph: Hey 👋
+                              - paragraph: "Got tired of JSON.parse() crashing apps on invalid input, so I made a tiny utility: relax-json."
+                              - paragraph: It safely parses JSON and returns a fallback instead of throwing.
+                              - paragraph: "import { relaxjson } from \"relax-json\";"
+                              - paragraph: "const data = relaxjson('invalid json', {});"
+                              - paragraph: "// {}"
+                              - paragraph:
+                                - text: github -
+                                - link "https://github.com/yetanotheraryan/relax-json":
+                                  - /url: https://github.com/yetanotheraryan/relax-json
+                              - paragraph:
+                                - text: npm -
+                                - link "https://www.npmjs.com/package/relax-json":
+                                  - /url: https://www.npmjs.com/package/relax-json
+                  - separator [ref=e228]
+                  - article "I built a TypeScript library to simplify SEPA (EPC) QR payments in Europe + live demo" [ref=e229]:
+                    - generic [ref=e230] [cursor=pointer]:
+                      - link "I built a TypeScript library to simplify SEPA (EPC) QR payments in Europe + live demo" [ref=e231]:
+                        - /url: /r/node/comments/1rycvde/i_built_a_typescript_library_to_simplify_sepa_epc/
+                        - generic [ref=e232]:
+                          - generic: I built a TypeScript library to simplify SEPA (EPC) QR payments in Europe + live demo
+                      - generic [ref=e234]:
+                        - 'link "Author: u/MMGAbdelhay" [ref=e239]':
+                          - /url: /user/MMGAbdelhay/
+                          - generic [ref=e240]:
+                            - img "u/MMGAbdelhay avatar" [ref=e243]
+                            - generic [ref=e244]: u/MMGAbdelhay
+                        - generic [ref=e245]: •
+                      - link "I built a TypeScript library to simplify SEPA (EPC) QR payments in Europe + live demo" [ref=e248]:
+                        - /url: /r/node/comments/1rycvde/i_built_a_typescript_library_to_simplify_sepa_epc/
+                      - generic [ref=e249]:
+                        - generic [ref=e250]:
+                          - generic [ref=e251]:
+                            - link "r/javascript" [ref=e252]:
+                              - /url: /r/javascript/
+                            - generic [ref=e253]: •
+                            - generic:
+                              - time
+                          - generic [ref=e254]: I built a TypeScript library to simplify SEPA (EPC) QR payments in Europe + live demo
+                          - generic [ref=e255]:
+                            - generic [ref=e256]: upvote
+                            - text: •
+                            - link "comment" [ref=e258]:
+                              - /url: /r/javascript/comments/1rwjmf7/i_built_a_typescript_library_to_simplify_sepa_epc/
+                              - text: comment
+                        - generic [ref=e260]:
+                          - link "r/node - I built a TypeScript library to simplify SEPA (EPC) QR payments in Europe + live demo" [ref=e261]:
+                            - /url: https://github.com/MMGAbdelhay/eu-payment-qr
+                            - img "r/node - I built a TypeScript library to simplify SEPA (EPC) QR payments in Europe + live demo" [ref=e262]
+                          - generic:
+                            - img
+                  - separator [ref=e263]
+            - generic [ref=e264]:
+              - complementary "Community information" [ref=e268]:
+                - generic [ref=e269]:
+                  - generic [ref=e270]:
+                    - generic [ref=e290]: 97K
+                    - generic [ref=e291]: "984"
+                  - separator [ref=e292]
+                  - generic [ref=e293]:
+                    - heading "Moderators" [level=2] [ref=e295]:
+                      - generic [ref=e296]: Moderators
+                    - link "Message Mods" [ref=e298] [cursor=pointer]:
+                      - /url: https://www.reddit.com/message/compose?to=r/node
+                      - generic [ref=e299]:
+                        - img [ref=e301]
+                        - generic [ref=e303]: Message Mods
+                    - generic [ref=e305]:
+                      - generic [ref=e309]:
+                        - img [ref=e311]
+                        - img [ref=e315]
+                        - img [ref=e318]
+                      - link "u/bittered" [ref=e323] [cursor=pointer]:
+                        - /url: /user/bittered/
+                    - generic [ref=e325]:
+                      - img [ref=e332]
+                      - link "u/s5fs" [ref=e337] [cursor=pointer]:
+                        - /url: /user/s5fs/
+                    - generic [ref=e339]:
+                      - img [ref=e346]
+                      - link "u/kahwee" [ref=e351] [cursor=pointer]:
+                        - /url: /user/kahwee/
+                    - generic [ref=e353]:
+                      - img "u/AutoModerator avatar" [ref=e358]
+                      - link "u/AutoModerator" [ref=e362] [cursor=pointer]:
+                        - /url: /user/AutoModerator/
+                    - generic [ref=e364]:
+                      - generic [ref=e368]:
+                        - img [ref=e370]
+                        - img [ref=e374]
+                        - img [ref=e377]
+                      - generic [ref=e379]:
+                        - link "u/CherryJimbo" [ref=e382] [cursor=pointer]:
+                          - /url: /user/CherryJimbo/
+                        - generic [ref=e384]: James Ross
+                    - link "View all moderators" [ref=e385] [cursor=pointer]:
+                      - /url: /mod/node/moderators/
+                      - generic [ref=e387]: View all moderators
+              - generic [ref=e389]:
+                - link "Reddit Rules" [ref=e392] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/content-policy
+                - link "Privacy Policy" [ref=e395] [cursor=pointer]:
+                  - /url: https://www.reddit.com/policies/privacy-policy
+                - link "User Agreement" [ref=e398] [cursor=pointer]:
+                  - /url: https://www.redditinc.com/policies/user-agreement
+                - link "Your Privacy Choices" [ref=e401] [cursor=pointer]:
+                  - /url: https://support.reddithelp.com/hc/articles/43980704794004
+                - link "Accessibility" [ref=e404] [cursor=pointer]:
+                  - /url: https://support.reddithelp.com/hc/sections/38303584022676-Accessibility
+                - link "Reddit, Inc. © 2026. All rights reserved." [ref=e406] [cursor=pointer]:
+                  - /url: https://redditinc.com
+        - button "Collapse Navigation" [ref=e411] [cursor=pointer]:
+          - img [ref=e414]
+          - generic [ref=e416]:
+            - generic: Collapse Navigation

@@ -1,0 +1,42 @@
+{
+  "name": "quickserver-cli",
+  "version": "1.0.0",
+  "description": "Instant static file server from any directory with SPA mode, CORS, HTTPS, gzip, and directory listing",
+  "main": "dist/index.js",
+  "bin": {
+    "quickserver": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "static",
+    "server",
+    "file-server",
+    "http",
+    "https",
+    "spa",
+    "cors",
+    "gzip",
+    "directory-listing",
+    "dev-server",
+    "cli"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/quickserver-cli"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "@chengyixu/nodeinfo-cli",
+  "version": "1.0.0",
+  "description": "Comprehensive Node.js environment info in one command — versions, packages, memory, V8, project details, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "nodeinfo": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "node",
+    "info",
+    "environment",
+    "system",
+    "cli",
+    "diagnostic",
+    "v8",
+    "npm",
+    "yarn",
+    "pnpm",
+    "typescript",
+    "version",
+    "memory",
+    "nodeinfo"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/nodeinfo-cli"
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.4.0"
+  }
+}

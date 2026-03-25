@@ -1,0 +1,42 @@
+{
+  "name": "@chengyixu/npmaudit-cli",
+  "version": "1.0.0",
+  "description": "Enhanced npm audit with actionable output, severity colors, fix suggestions, ignore lists, markdown reports, diff tracking, CI mode, and history",
+  "main": "dist/index.js",
+  "bin": {
+    "npmaudit": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "npm",
+    "audit",
+    "security",
+    "vulnerability",
+    "cli",
+    "report",
+    "ci",
+    "devops"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "cli-table3": "^0.6.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/npmaudit-cli"
+  }
+}

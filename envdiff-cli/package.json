@@ -1,0 +1,26 @@
+{
+  "name": "envdiff-cli",
+  "version": "1.0.0",
+  "description": "Compare .env files across environments, highlight missing keys and value differences",
+  "main": "bin/cli.js",
+  "bin": {
+    "envdiff-cli": "bin/cli.js"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "diff",
+    "cli",
+    "environment",
+    "compare"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "@chengyixu/csvutil-cli",
+  "version": "1.0.0",
+  "description": "Swiss Army knife for CSV files in the terminal — view, filter, sort, stats, convert, join, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "csvutil": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "csv",
+    "cli",
+    "terminal",
+    "table",
+    "filter",
+    "sort",
+    "stats",
+    "convert",
+    "json",
+    "tsv",
+    "markdown",
+    "data",
+    "utility"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/csvutil-cli"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "commander": "^12.1.0",
+    "csv-parse": "^5.6.0",
+    "csv-stringify": "^6.5.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}

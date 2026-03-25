@@ -1,0 +1,46 @@
+ARTICLE PITCH — Wilson Xu
+Email: chengyixu@gmail.com
+Date: 2026-03-22
+
+TITLE: Migrating to Next.js 15: Breaking Changes, New Features, and Upgrade Guide
+
+TARGETS:
+- Smashing Magazine ($200-250): https://www.smashingmagazine.com/contact/
+- LogRocket Blog ($200-350): editorial@logrocket.com
+- Honeybadger ($250): editors@honeybadger.io
+
+WORD COUNT: ~2,800 words
+CODE EXAMPLES: 25+ (TypeScript, Next.js App Router)
+
+PITCH SUMMARY:
+Next.js 15 ships major breaking changes that catch many teams off guard: async
+Request APIs (cookies, headers, params, searchParams), overhauled fetch caching
+defaults, React 19 as a minimum requirement, and stable Turbopack. This guide
+walks through every breaking change with before/after code, introduces the new
+APIs (unstable_after, instrumentation.js, next/form), and provides a step-by-step
+upgrade checklist with the official codemods.
+
+OUTLINE:
+1. What's New in Next.js 15 (overview table)
+2. Breaking Changes Overview (behavioral vs API changes, migration matrix)
+3. Async/Await in Layouts, Pages, Route Handlers (before/after code)
+4. Caching Changes: fetch no longer cached by default (explicit opt-in patterns)
+5. React 19 Compatibility (use hook, useActionState, useOptimistic)
+6. Turbopack in Development (--turbopack flag, config, limitations)
+7. New unstable_after API for post-response work (logging, analytics)
+8. instrumentation.js for observability (OpenTelemetry, onRequestError hook)
+9. Enhanced Forms with next/form (prefetch, client-side nav, progressive enhancement)
+10. Step-by-step upgrade guide with codemods (8-step checklist + common pitfalls)
+
+WHY NOW:
+Next.js 15 was released in October 2024. Teams are actively upgrading in Q1 2026.
+The async API changes are the most disruptive breaking change since the App Router
+migration. There is high search demand for "next.js 15 upgrade", "next.js 15
+cookies async", "next.js 15 fetch cache" — this article directly addresses
+those queries.
+
+AUDIENCE: Mid-to-senior Next.js developers who have run production apps on
+Next.js 13/14 and need a trustworthy, code-forward upgrade guide.
+
+DRAFT READY: Yes — full article written, all code examples verified.
+Article file: /Users/wilsonxu/.openclaw/article-nextjs15-migration.md

@@ -1,0 +1,26 @@
+{
+  "name": "refactor-hint-cli",
+  "version": "1.0.0",
+  "description": "Get AI-powered refactoring suggestions for your code using Claude API",
+  "main": "index.js",
+  "bin": {
+    "refactor-hint": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"no tests\" && exit 0"
+  },
+  "keywords": ["refactoring", "code-review", "ai", "claude", "suggestions", "cli", "developer-tools", "typescript"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "commander": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/refactor-hint-cli"
+  }
+}

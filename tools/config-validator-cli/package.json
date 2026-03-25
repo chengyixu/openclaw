@@ -1,0 +1,25 @@
+{
+  "name": "config-validator-cli",
+  "version": "1.0.0",
+  "description": "Validate JSON, YAML, and .env config files against schemas with zero dependencies",
+  "main": "cli.js",
+  "bin": {
+    "config-validate": "cli.js",
+    "cfgval": "cli.js"
+  },
+  "keywords": [
+    "config",
+    "validate",
+    "json-schema",
+    "yaml",
+    "env",
+    "cli",
+    "lint",
+    "dotenv"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}

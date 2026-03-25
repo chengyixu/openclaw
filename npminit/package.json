@@ -1,0 +1,46 @@
+{
+  "name": "@chengyixu/npminit-cli",
+  "version": "1.0.0",
+  "description": "Better npm init with templates, TypeScript, and best practices baked in",
+  "main": "dist/index.js",
+  "bin": {
+    "npminit": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "npm",
+    "init",
+    "scaffold",
+    "template",
+    "typescript",
+    "cli",
+    "generator",
+    "boilerplate",
+    "project-generator"
+  ],
+  "author": "Chengyi Xu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/npminit-cli"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

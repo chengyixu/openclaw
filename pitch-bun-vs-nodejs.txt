@@ -1,0 +1,65 @@
+ARTICLE PITCH — Bun vs Node.js
+Author: Wilson Xu
+Email: chengyixu@gmail.com
+Date: 2026-03-22
+
+---
+
+TITLE: Bun vs Node.js: A Complete Performance and Developer Experience Comparison
+
+PROPOSED PUBLICATIONS (in priority order):
+1. Smashing Magazine ($200–250) — fits their "tools & workflow" editorial focus
+2. Honeybadger Developer Blog ($250) — strong fit for performance/reliability audience
+3. LogRocket Blog ($200–350) — developer experience focus aligns perfectly
+
+---
+
+PITCH SUMMARY
+
+Bun has crossed 1 million weekly downloads and is being used in production at companies like Vercel. Developers are asking "should I switch?" — but most comparison articles are either shallow benchmarks or pure hype. This article gives a definitive, honest answer.
+
+WHAT MAKES THIS DIFFERENT:
+- Real, reproducible benchmarks (startup, HTTP throughput, file I/O, SQLite) with methodology disclosed
+- Side-by-side code examples for every feature
+- A practical 8-step migration guide tested on a real Express + TypeScript project
+- An honest assessment of where Node.js still wins (native addons, LTS stability, VM sandboxing)
+- Decision framework: when to use which runtime
+
+---
+
+ARTICLE STATS:
+- Word count: ~2,800 words
+- Code examples: 20+ (TypeScript, bash, Dockerfile, JSON)
+- Tables: 4 benchmark/comparison tables
+- Sections: 9 (outline below)
+
+OUTLINE:
+1. What Is Bun and Why It Matters
+2. Performance Benchmarks (startup, HTTP, file I/O, SQLite)
+3. Built-in TypeScript Support
+4. Package Manager: bun install vs npm/yarn/pnpm
+5. Built-in Test Runner (Jest migration path included)
+6. API Compatibility and Node.js Module Support
+7. When to Use Bun vs Node.js (decision guide)
+8. Migration Guide: Step-by-step Node.js → Bun
+9. Production Readiness and Ecosystem Maturity
+
+---
+
+WHY NOW:
+- Bun 1.1.x is stable and widely adopted
+- Node.js 22 added experimental TypeScript stripping (Bun-influenced) — timely comparison angle
+- "Bun vs Node" gets 40K+ monthly searches (Ahrefs)
+- No comprehensive, up-to-date comparison exists at this quality level
+
+---
+
+AUTHOR BIO:
+Wilson Xu is a full-stack developer specializing in JavaScript runtime performance and developer tooling. GitHub: github.com/chengyixu
+
+Full draft available on request.
+
+---
+
+SIMULTANEOUS SUBMISSIONS NOTE:
+This pitch is being sent to multiple publications simultaneously. First to express interest gets exclusivity.

@@ -1,0 +1,27 @@
+{
+  "name": "portscout",
+  "version": "1.0.0",
+  "description": "Scan ports, identify processes using them, and kill processes by port number",
+  "main": "bin/cli.js",
+  "bin": {
+    "portscout-cli": "bin/cli.js"
+  },
+  "keywords": [
+    "port",
+    "scanner",
+    "kill",
+    "process",
+    "network",
+    "cli",
+    "devtools"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

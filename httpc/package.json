@@ -1,0 +1,41 @@
+{
+  "name": "httpc-cli",
+  "version": "1.0.0",
+  "description": "Lightweight terminal HTTP client that reads .http files (VS Code REST Client format)",
+  "main": "dist/index.js",
+  "bin": {
+    "httpc": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "http",
+    "rest",
+    "client",
+    "cli",
+    "http-file",
+    "rest-client",
+    "api",
+    "curl",
+    "terminal"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/httpc-cli.git"
+  },
+  "files": [
+    "dist/"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}

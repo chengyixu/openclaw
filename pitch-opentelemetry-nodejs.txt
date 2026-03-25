@@ -1,0 +1,103 @@
+ARTICLE PITCH: OpenTelemetry in Node.js: Distributed Tracing, Metrics, and Logs
+Author: Wilson Xu <chengyixu@gmail.com>
+Date: 2026-03-22
+
+---
+
+PITCH SUMMARY
+
+Title: "OpenTelemetry in Node.js: Distributed Tracing, Metrics, and Logs"
+Word count: ~2,900 words
+Target audience: Backend developers, Node.js engineers, DevOps/platform engineers
+Technical level: Intermediate to advanced
+
+---
+
+DESCRIPTION
+
+OpenTelemetry has become the industry standard for instrumentation, but most Node.js guides cover
+only tracing basics. This article is a complete production reference covering all three observability
+pillars — traces, metrics, and logs — with a focus on real-world patterns.
+
+Readers will walk away with a production-ready observability setup: auto-instrumented Express/Postgres/
+Redis, custom business spans with semantic attributes, histograms for latency measurement, log/trace
+correlation, OTel Collector configuration, smart sampling strategies (including tail-based sampling for
+error traces), and a full Grafana Tempo visualization stack.
+
+All code is runnable Node.js (CommonJS and ESM-compatible). Docker Compose configs for Jaeger,
+Tempo, Prometheus, and the OTel Collector are included.
+
+---
+
+OUTLINE
+
+1. Why Observability Matters: The Three Pillars
+   — traces, metrics, logs; what each answers; why you need all three connected
+
+2. OpenTelemetry vs. Commercial APM (Datadog/New Relic)
+   — vendor lock-in comparison table; when to use OTel vs. commercial tools
+
+3. Setting Up the OTel SDK in Node.js/Express
+   — npm install, tracing.js entrypoint, Resource attributes, SDK configuration
+
+4. Auto-Instrumentation for HTTP, DB, Redis
+   — getNodeAutoInstrumentations(); what you get for free; disabling noisy instrumentations
+
+5. Custom Spans and Attributes
+   — tracer.startActiveSpan(); span.setAttributes(); span.recordException(); nested spans; span events
+
+6. Metrics: Counters, Histograms, and Gauges
+   — createCounter, createHistogram, createObservableGauge; per-route latency middleware
+
+7. Log Correlation with Trace IDs
+   — getActiveSpan(); structured JSON logging; traceId/spanId injection; Grafana log/trace linking
+
+8. Exporting to Jaeger (Local Dev) and OTLP (Production)
+   — Docker Compose Jaeger setup; OTel Collector config; tail_sampling processor
+
+9. Sampling Strategies
+   — TraceIdRatioBasedSampler; ParentBasedSampler; tail-based error/latency policies
+
+10. Visualizing Traces in Grafana Tempo
+    — Full Docker Compose stack; Service Map; TraceQL queries; RED dashboard
+
+---
+
+TARGET PUBLICATIONS AND RATES
+
+1. Smashing Magazine — $200-250
+   Submission: https://www.smashingmagazine.com/contact/
+
+2. Honeybadger — $250
+   Submission: https://www.honeybadger.io/blog/write-for-us/
+   Email: editors@honeybadger.io
+
+3. Draft.dev — $315-500
+   Submission: https://draft.dev/write
+
+---
+
+WHY THIS ARTICLE NOW
+
+- OpenTelemetry reached "stable" status for traces in 2021, metrics in 2023, logs in 2024.
+  The ecosystem is now mature enough for a comprehensive production guide.
+- Google Trends shows "OpenTelemetry" searches tripling since 2022.
+- Most existing articles cover only tracing basics with Jaeger. None combine all three pillars
+  with sampling, collector config, and Grafana Tempo in a single Node.js guide.
+- Self-hosted OTel stacks are becoming a cost-cutting alternative to $1,000+/month APM bills —
+  a timely angle for engineering teams under budget pressure.
+
+---
+
+AUTHOR BIO
+
+Wilson Xu is a backend engineer specializing in distributed systems, Node.js, and cloud-native
+infrastructure. He has published technical articles on observability, database performance, and
+developer tooling. GitHub: chengyixu.
+
+---
+
+FULL DRAFT AVAILABLE
+
+The complete article (~2,900 words, 15+ code examples) is ready for editorial review.
+Please reply to request the draft or for any questions.

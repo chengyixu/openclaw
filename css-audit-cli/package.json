@@ -1,0 +1,31 @@
+{
+  "name": "css-audit-cli",
+  "version": "1.0.0",
+  "description": "Audit CSS files for complexity, specificity issues, unused variables, duplicates, and more.",
+  "main": "index.js",
+  "bin": {
+    "css-audit": "index.js"
+  },
+  "keywords": [
+    "css",
+    "audit",
+    "lint",
+    "complexity",
+    "cli",
+    "specificity",
+    "duplicates",
+    "variables",
+    "important",
+    "analysis"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/css-audit-cli.git"
+  },
+  "homepage": "https://github.com/chengyixu/css-audit-cli#readme"
+}

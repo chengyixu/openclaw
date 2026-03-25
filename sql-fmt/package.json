@@ -1,0 +1,35 @@
+{
+  "name": "sql-fmt-cli",
+  "version": "1.0.0",
+  "description": "Format SQL queries from stdin or file — uppercase keywords, one clause per line, indent subqueries",
+  "main": "index.js",
+  "bin": {
+    "sqlfmt": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"select id,name from users where active=1 order by name\" | node index.js"
+  },
+  "keywords": [
+    "sql",
+    "format",
+    "prettier",
+    "cli",
+    "database",
+    "formatter",
+    "sql-formatter",
+    "query",
+    "mysql",
+    "postgres",
+    "sqlite"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/sql-fmt-cli.git"
+  },
+  "homepage": "https://github.com/chengyixu/sql-fmt-cli#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}

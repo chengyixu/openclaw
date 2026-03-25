@@ -1,0 +1,33 @@
+{
+  "name": "ghbounty",
+  "version": "1.0.0",
+  "description": "GitHub bounty aggregator CLI — find and track bounties across GitHub",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ghbounty": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "github",
+    "bounty",
+    "bug-bounty",
+    "cli",
+    "open-source",
+    "rewards"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

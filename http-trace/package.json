@@ -1,0 +1,38 @@
+{
+  "name": "http-trace-cli",
+  "version": "1.0.0",
+  "description": "Trace HTTP redirects and show the full chain with timing, headers, and status codes",
+  "main": "bin/cli.js",
+  "bin": {
+    "http-trace": "bin/cli.js",
+    "http-trace-cli": "bin/cli.js"
+  },
+  "keywords": [
+    "http",
+    "redirect",
+    "trace",
+    "headers",
+    "timing",
+    "curl",
+    "cli",
+    "debugging",
+    "network"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/http-trace-cli"
+  },
+  "homepage": "https://github.com/chengyixu/http-trace-cli#readme",
+  "files": [
+    "bin"
+  ]
+}

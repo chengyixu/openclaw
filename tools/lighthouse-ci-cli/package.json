@@ -1,0 +1,25 @@
+{
+  "name": "@chengyixu/lighthouse-ci-cli",
+  "version": "1.0.1",
+  "description": "Fast web performance and accessibility pre-flight checks for CI pipelines - no Chrome needed",
+  "main": "cli.js",
+  "bin": {
+    "lighthouse-ci": "cli.js",
+    "lhci": "cli.js"
+  },
+  "keywords": [
+    "lighthouse",
+    "performance",
+    "accessibility",
+    "cli",
+    "ci",
+    "web",
+    "audit",
+    "seo"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}

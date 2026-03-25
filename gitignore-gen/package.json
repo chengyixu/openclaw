@@ -1,0 +1,49 @@
+{
+  "name": "@chengyixu/gitignore-gen",
+  "version": "1.0.0",
+  "description": "Generate .gitignore files from GitHub templates. Supports multiple languages, auto-detection, and local caching.",
+  "main": "dist/index.js",
+  "bin": {
+    "gitignore-gen": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "gitignore",
+    "generator",
+    "cli",
+    "templates",
+    "node",
+    "python",
+    "react",
+    "git",
+    "ignore",
+    "scaffold",
+    "project-setup",
+    "developer-tools"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/gitignore-gen"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.0"
+  }
+}

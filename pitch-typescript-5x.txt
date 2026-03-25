@@ -1,0 +1,56 @@
+ARTICLE PITCH: TypeScript 5.x: Every New Feature You Need to Know
+
+TARGETS (in priority order):
+1. Honeybadger ($250) — https://www.honeybadger.io/blog/write-for-us/
+2. Smashing Magazine ($200-250) — https://www.smashingmagazine.com/write-for-us/
+3. LogRocket ($200-350) — https://blog.logrocket.com/become-a-logrocket-author/
+
+---
+
+PITCH:
+
+Hi,
+
+I'd like to pitch a comprehensive guide to TypeScript 5.x's new features for your publication.
+
+Title: "TypeScript 5.x: Every New Feature You Need to Know"
+Length: ~2,800 words
+Draft status: COMPLETE and ready to share
+
+---
+
+WHAT IT COVERS:
+
+TypeScript 5.0–5.5 delivered the most developer-experience-focused improvements in the language's history. This article covers all of them in depth:
+
+1. TypeScript 5.0 — ECMAScript-standard decorators (context objects, addInitializer, migrating from legacy)
+2. TypeScript 5.0 — const type parameters (preserving literal types in generics)
+3. TypeScript 5.1 — Unrelated getter/setter types (common DOM pattern now supported)
+4. TypeScript 5.2 — using and await using (Explicit Resource Management with Symbol.dispose)
+5. TypeScript 5.3 — Import attributes (with syntax), switch(true) narrowing
+6. TypeScript 5.4 — NoInfer<T> utility type, preserved narrowing in closures
+7. TypeScript 5.5 — Inferred type predicates (.filter() finally works correctly), regex syntax checking
+8. Migration guide — tsconfig recommendations, incremental adoption table
+9. Real-world patterns — typed event emitter, disposable logger, filter pipeline
+
+---
+
+CODE EXAMPLES:
+Every feature includes a real-world code example, not just a toy snippet. The using/dispose examples show database connection pooling and file handle cleanup. The const type parameter section builds a type-safe route system.
+
+---
+
+AUDIENCE:
+Mid-to-senior TypeScript developers who are comfortable with generics but haven't had time to track every release. This gives them everything in one place.
+
+---
+
+AUTHOR:
+Wilson Xu — full-stack engineer, 5+ years TypeScript. Maintainer of several npm CLI tools (websnap-reader, ghbounty, devpitch, pricemon, repo-readme-gen). Previously published on Hashnode and submitted to multiple technical publications.
+Email: chengyixu@gmail.com
+GitHub: https://github.com/chengyixu
+
+Draft available immediately on request.
+
+Thank you for your consideration,
+Wilson Xu

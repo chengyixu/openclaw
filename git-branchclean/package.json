@@ -1,0 +1,37 @@
+{
+  "name": "branchsweep-cli",
+  "version": "1.0.0",
+  "description": "Interactive cleanup of merged and stale git branches with dry-run support",
+  "main": "bin/cli.js",
+  "bin": {
+    "git-branchclean": "bin/cli.js"
+  },
+  "keywords": [
+    "git",
+    "branches",
+    "cleanup",
+    "merged",
+    "stale",
+    "cli",
+    "interactive",
+    "devtools"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "inquirer": "^8.2.7"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/git-branchclean"
+  },
+  "homepage": "https://github.com/chengyixu/git-branchclean#readme",
+  "files": [
+    "bin"
+  ]
+}

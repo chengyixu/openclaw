@@ -1,0 +1,41 @@
+{
+  "name": "@chengyixu/dockerutil-dev",
+  "version": "1.0.0",
+  "description": "Docker helper utilities for developers \u2014 cleanup, size, logs, inspect, ports, stats, export, and quick run",
+  "main": "dist/index.js",
+  "bin": {
+    "dockerutil": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "docker",
+    "cli",
+    "devtools",
+    "containers",
+    "cleanup",
+    "docker-compose",
+    "utility"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/dockerutil-cli"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.10.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

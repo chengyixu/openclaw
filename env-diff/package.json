@@ -1,0 +1,37 @@
+{
+  "name": "env-diff-cli",
+  "version": "1.0.1",
+  "description": "Compare .env files across environments to find missing or mismatched variables",
+  "main": "index.js",
+  "bin": {
+    "env-diff": "index.js"
+  },
+  "scripts": {
+    "test": "node index.js /tmp/a.env /tmp/b.env"
+  },
+  "keywords": [
+    "env",
+    "diff",
+    "environment",
+    "config",
+    "cli",
+    "devops",
+    "dotenv",
+    "compare",
+    "deployment",
+    "variables"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/env-diff-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chengyixu/env-diff-cli/issues"
+  },
+  "homepage": "https://github.com/chengyixu/env-diff-cli#readme"
+}

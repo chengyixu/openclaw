@@ -1,0 +1,51 @@
+ARTICLE PITCH: Docker Multi-Stage Builds: Shrink Your Images from 1GB to 50MB
+Author: Wilson Xu <chengyixu@gmail.com>
+Date: 2026-03-22
+
+=== PITCH ===
+
+Hi,
+
+I'd like to pitch a practical technical article:
+
+"Docker Multi-Stage Builds: Shrink Your Images from 1GB to 50MB"
+~2,800 words | Full Dockerfiles included | Suitable for intermediate-to-senior developers
+
+=== WHAT IT COVERS ===
+
+1. Why single-stage Docker builds bloat to 1+ GB (and why layer cleanup doesn't help)
+2. Multi-stage build syntax, named stages, and --target
+3. Node.js: TypeScript app from 1.2 GB to 80 MB (3-stage builder/deps/runner pattern)
+4. Go: HTTP service from 800 MB to 15 MB (CGO_ENABLED=0 + FROM scratch)
+5. Python: FastAPI + C extensions using pre-compiled wheels (no gcc in production)
+6. Build cache optimization: always copy manifests before source
+7. .dockerignore best practices with production-ready example
+8. Distroless vs. Alpine comparison with size benchmarks
+9. BuildKit --mount=type=cache and --mount=type=secret (no leaked credentials)
+10. GitHub Actions layer caching with type=gha and type=registry
+
+Every section includes a complete, copy-pasteable Dockerfile. The article closes with a
+10-point production checklist and a size comparison table (Node: 1.2GB→80MB, Go: 800MB→15MB,
+Python: 600MB→160MB).
+
+=== WHY NOW ===
+
+Docker multi-stage builds have been stable since 17.05 but adoption in application teams
+lags far behind DevOps teams. With BuildKit now the default (Docker 23+), the --mount
+features that make builds fast AND secure are available everywhere — but almost no
+tutorials cover them together with multi-stage patterns. This article closes that gap.
+
+=== ABOUT ME ===
+
+Software engineer focused on DevOps tooling and container infrastructure. Published
+technical articles on developer productivity and platform engineering. GitHub: chengyixu.
+
+=== TARGETS ===
+
+Primary:   Draft.dev ($315-500)
+Secondary: Honeybadger ($250)
+Tertiary:  Smashing Magazine ($200-250)
+
+=== DRAFT STATUS ===
+
+Complete draft ready. Available for immediate review and editing.

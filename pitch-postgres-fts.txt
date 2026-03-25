@@ -1,0 +1,64 @@
+PITCH: PostgreSQL Full-Text Search: From Basic to Advanced with Real Examples
+TO: Smashing Magazine editorial team
+FROM: Wilson Xu (chengyixu / chengyi3.gumroad.com)
+
+---
+
+SUBJECT: Article Pitch — PostgreSQL Full-Text Search: From Basic to Advanced with Real Examples
+
+Hi Smashing Magazine team,
+
+I'd like to pitch a deep-dive technical article on PostgreSQL's built-in full-text search system — a capability that's widely underestimated and frequently replaced by Elasticsearch unnecessarily.
+
+WORKING TITLE:
+"PostgreSQL Full-Text Search: From Basic to Advanced with Real Examples"
+
+WORD COUNT: ~2,700 words
+
+TARGET AUDIENCE:
+Backend developers, full-stack engineers, and database administrators who use PostgreSQL and are either evaluating search options or currently running Elasticsearch for workloads that PostgreSQL could handle directly.
+
+ARTICLE SUMMARY:
+The article walks through PostgreSQL's full-text search system from first principles to production patterns. Readers will learn how tsvector/tsquery work, how to build and maintain GIN indexes, how to rank results with ts_rank and ts_rank_cd, how to handle typos with pg_trgm, how to support multilingual content, and when PostgreSQL FTS is the right choice versus Elasticsearch.
+
+KEY TOPICS COVERED:
+1. tsvector and tsquery fundamentals — how documents are tokenized, stemmed, and indexed
+2. Setting up a real posts table with auto-updating search_vec via trigger
+3. GIN indexes — why they matter and when to use GIST instead
+4. Ranking with ts_rank and ts_rank_cd, including document-length normalization
+5. Generating highlighted snippets with ts_headline
+6. Fuzzy matching with pg_trgm for typo-tolerant search
+7. Multilingual full-text search with per-row language configuration
+8. Prefix search and autocomplete with ts_stat
+9. PostgreSQL FTS vs Elasticsearch — honest comparison
+10. A complete production-grade paginated search function
+
+CODE EXAMPLES (5+):
+- tsvector/tsquery creation and matching
+- Trigger-based search_vec maintenance with setweight
+- GIN index creation for tsvector and trigrams
+- ts_rank with length normalization and recency blending
+- Combined FTS + fuzzy fallback query using CTEs
+- Full search_posts() function with snippet generation and pagination
+
+WHY THIS FOR SMASHING:
+Smashing publishes strong, example-heavy technical articles for working developers. PostgreSQL FTS is a high-value topic — it saves teams from spinning up Elasticsearch clusters they don't need. The article avoids being a reference dump; every concept is grounded in concrete, working SQL that readers can drop into their own schemas.
+
+ABOUT ME:
+I'm a backend developer and technical writer with experience in PostgreSQL, Node.js, and distributed systems. My writing focuses on practical depth over surface-level overviews.
+
+The article is complete and ready for review. I'm happy to provide the full draft or answer any questions.
+
+Thank you for your time.
+
+Wilson Xu
+
+---
+
+SUBMISSION METHOD: Smashing Magazine contact form
+URL: https://www.smashingmagazine.com/contact/
+CURL COMMAND (Netlify Forms):
+
+curl -X POST https://www.smashingmagazine.com/contact/ \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -d "form-name=contact&name=Wilson+Xu&email=chengyixu@gmail.com&subject=Article+Pitch:+PostgreSQL+Full-Text+Search&message=Hi+Smashing+team,+I+have+a+complete+2700-word+article+ready+for+review:+PostgreSQL+Full-Text+Search:+From+Basic+to+Advanced+with+Real+Examples.+Covers+tsvector%2Ftsquery%2C+GIN+indexes%2C+ts_rank%2C+pg_trgm+fuzzy+matching%2C+multilingual+search%2C+and+comparison+with+Elasticsearch.+5+working+SQL+examples.+Please+let+me+know+if+you+would+like+the+full+draft."

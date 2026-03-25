@@ -1,0 +1,38 @@
+{
+  "name": "codesize-cli",
+  "version": "1.0.0",
+  "description": "Analyze codebase size by language and directory with tree view and percentage breakdown",
+  "main": "bin/cli.js",
+  "bin": {
+    "codesize": "bin/cli.js",
+    "codesize-cli": "bin/cli.js"
+  },
+  "keywords": [
+    "codebase",
+    "analysis",
+    "lines-of-code",
+    "loc",
+    "statistics",
+    "cli",
+    "javascript",
+    "typescript",
+    "devtools"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/codesize-cli"
+  },
+  "homepage": "https://github.com/chengyixu/codesize-cli#readme",
+  "files": [
+    "bin"
+  ]
+}

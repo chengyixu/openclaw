@@ -1,0 +1,47 @@
+{
+  "name": "commitviz-cli",
+  "version": "1.0.0",
+  "description": "Beautiful git commit activity visualizer for the terminal - GitHub-style heatmaps, contributor stats, file churn analysis, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "commitviz": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git",
+    "commit",
+    "visualizer",
+    "heatmap",
+    "terminal",
+    "cli",
+    "contribution",
+    "statistics",
+    "activity",
+    "churn",
+    "authors",
+    "analytics"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/commitviz-cli.git"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "dist/**/*"
+  ]
+}

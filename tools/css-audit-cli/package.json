@@ -1,0 +1,9 @@
+{
+  "name": "css-audit-cli",
+  "version": "1.0.1",
+  "description": "Audit CSS files for issues: duplicates, high specificity, unused variables",
+  "bin": { "css-audit": "cli.js" },
+  "keywords": ["css", "audit", "lint", "specificity", "cli", "frontend", "style"],
+  "author": "Wilson Xu",
+  "license": "MIT"
+}

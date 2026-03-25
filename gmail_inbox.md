@@ -1,0 +1,904 @@
+- main [ref=e2]:
+  - generic [ref=e803]:
+    - paragraph [ref=e804]:
+      - text: By continuing to use this site you agree to our
+      - link "Cookie Policy" [ref=e805] [cursor=pointer]:
+        - /url: https://www.toptal.com/cookie-policy
+      - text: .
+    - button "Got it" [ref=e806] [cursor=pointer]
+  - navigation "Main" [ref=e3]:
+    - generic [ref=e4]:
+      - link "Toptal" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e808]
+        - img [ref=e811]
+        - generic [ref=e813]: ®
+      - generic [ref=e15]:
+        - link "Top 3%" [ref=e16] [cursor=pointer]:
+          - /url: /top-3-percent
+        - link "Clients" [ref=e17] [cursor=pointer]:
+          - /url: /clients
+        - button "Talent Hub" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: Talent Hub
+          - img [ref=e20]
+        - link "Blog" [ref=e22] [cursor=pointer]:
+          - /url: /blog
+        - link "About Us" [ref=e23] [cursor=pointer]:
+          - /url: /about
+      - list [ref=e814]:
+        - listitem [ref=e815]:
+          - link "Hire Top Talent" [ref=e816] [cursor=pointer]:
+            - /url: /hire
+        - listitem [ref=e817]:
+          - link "Apply as a Freelancer" [ref=e818] [cursor=pointer]:
+            - /url: "#apply"
+        - listitem [ref=e819]:
+          - link "Log In" [ref=e820] [cursor=pointer]:
+            - /url: /users/login
+  - generic [ref=e25]:
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - heading "Remote Freelance Jobs With Top Global Clients" [level=1] [ref=e30]:
+          - text: Remote
+          - strong [ref=e31]: Freelance Jobs
+          - text: With Top Global Clients
+        - paragraph [ref=e32]: Design your full-time freelance career with Toptal! Enjoy the flexibility of remote work with the stability of a full-time role and the freedom to choose innovative and challenging jobs with top companies.
+        - generic [ref=e33]:
+          - link "Apply to Join" [ref=e35] [cursor=pointer]:
+            - /url: "#apply"
+          - generic [ref=e36]:
+            - paragraph [ref=e37]: Looking for on-demand talent?
+            - link "Hire top talent" [ref=e38] [cursor=pointer]:
+              - /url: /hire
+              - text: Hire top talent
+              - img [ref=e39]
+      - generic [ref=e42]:
+        - img "A freelancer" [ref=e44]
+        - paragraph [ref=e45]: Hear from freelancers working with Toptal
+        - button "Watch the video" [ref=e46] [cursor=pointer]
+    - generic [ref=e50]:
+      - paragraph [ref=e51]: Work with world-class clients
+      - generic [ref=e53]:
+        - figure "Kraft Heinz" [ref=e54]
+        - link "Watch the case study" [ref=e55] [cursor=pointer]:
+          - /url: https://player.vimeo.com/video/1157681634?autoplay=true&playsinline=false
+          - paragraph [ref=e56]: Watch the case study
+        - figure "Duolingo" [ref=e57]
+        - link "Watch the case study" [ref=e58] [cursor=pointer]:
+          - /url: https://player.vimeo.com/video/1134423871?autoplay=true&playsinline=false
+          - paragraph [ref=e59]: Watch the case study
+        - figure "Shopify" [ref=e60]
+        - link "Watch the case study" [ref=e61] [cursor=pointer]:
+          - /url: https://player.vimeo.com/video/1134422745?autoplay=true&playsinline=false
+          - paragraph [ref=e62]: Watch the case study
+  - generic [ref=e65]:
+    - generic [ref=e67]:
+      - heading "World-Class Talent" [level=2] [ref=e68]
+      - paragraph [ref=e69]: When you’re good at what you do, it’s worth it to find others at your level. At Toptal, we represent the top 3% of freelance talent in business, design, and technology.
+    - button "View Developers Jobs" [ref=e71] [cursor=pointer]:
+      - paragraph [ref=e72]: Developers
+      - paragraph [ref=e73]: We connect full-stack engineers, DevOps experts, data scientists, and in-demand software developers with top Silicon Valley startups.
+    - button "View Designers Jobs" [ref=e75] [cursor=pointer]:
+      - paragraph [ref=e76]: Designers
+      - paragraph [ref=e77]: Join a network of expert UX, UI, interaction, and graphic designers as well as animators, illustrators, digital product designers, and more.
+    - button "View Management Consultants Jobs" [ref=e79] [cursor=pointer]:
+      - paragraph [ref=e80]: Management Consultants
+      - paragraph [ref=e81]: Seasoned financial analysts, interim CFOs, and strategic consultants join Toptal to work on market sizing, startup funding, and valuations.
+    - button "View Project Managers Jobs" [ref=e83] [cursor=pointer]:
+      - paragraph [ref=e84]: Project Managers
+      - paragraph [ref=e85]: Digital and technical project managers, scrum masters, and agile coaches flex their skills across numerous tools, frameworks, and styles.
+    - button "View Product Managers Jobs" [ref=e87] [cursor=pointer]:
+      - paragraph [ref=e88]: Product Managers
+      - paragraph [ref=e89]: Digital PMs and scrum product owners join Toptal to build their careers in industries including healthcare, tech, and banking.
+  - generic [ref=e91]:
+    - paragraph [ref=e92]: Join the world’s largest fully remote company.
+    - link "Apply Today" [ref=e94] [cursor=pointer]:
+      - /url: "#apply"
+  - generic [ref=e98]:
+    - heading "Why Freelancers Choose Toptal" [level=2] [ref=e99]
+    - region "Why Freelancers Choose Toptal" [ref=e100]:
+      - generic [ref=e102]:
+        - tabpanel "1 of 4" [ref=e103]:
+          - generic [ref=e105]:
+            - heading "Jobs Come to You" [level=3] [ref=e108]
+            - generic [ref=e109]:
+              - paragraph [ref=e111]: Jobs Come to You
+              - paragraph [ref=e112]: We vet each client opportunity and match you with the job postings that suit your preferences and skills, but you’ll always have the freedom to choose.
+        - tabpanel "2 of 4" [ref=e113]:
+          - generic [ref=e115]:
+            - heading "Work from Anywhere" [level=3] [ref=e118]
+            - generic [ref=e119]:
+              - paragraph [ref=e121]: Work from Anywhere
+              - paragraph [ref=e122]: With Toptal, you set your own hours, and as long as you have a laptop and some wifi, you’ll enjoy the flexibility to work remotely wherever, and on your own terms.
+        - tabpanel "3 of 4" [ref=e123]:
+          - generic [ref=e125]:
+            - heading "Get Paid On Time" [level=3] [ref=e128]
+            - generic [ref=e129]:
+              - paragraph [ref=e131]: Get Paid On Time
+              - paragraph [ref=e132]: Set the rate you want and enjoy a steady stream of income without the overhead. We handle all billing and invoicing directly with clients, so you can focus on your remote work engagements.
+        - tabpanel "4 of 4" [ref=e133]:
+          - generic [ref=e135]:
+            - heading "Top Clients" [level=3] [ref=e138]
+            - generic [ref=e139]:
+              - paragraph [ref=e141]: Top Clients
+              - paragraph [ref=e142]: Pick from the most interesting engagements offered by top companies, from the Fortune 500 to Silicon Valley startups, and unlock access to industry leaders with part-time or full-time positions.
+      - tablist "Slides" [ref=e144]:
+        - tab "Slide 1" [selected] [ref=e145] [cursor=pointer]
+        - tab "Slide 2" [ref=e147] [cursor=pointer]
+        - tab "Slide 3" [ref=e149] [cursor=pointer]
+        - tab "Slide 4" [ref=e151] [cursor=pointer]
+  - generic [ref=e156]:
+    - generic [ref=e157]:
+      - heading "What Sets Toptal Apart?" [level=2] [ref=e158]
+      - generic [ref=e159]: Finding work as a freelancer usually means scouring job postings, multiple interviews, and constant prospecting, all at once. When you join Toptal, you pick your own path.
+    - generic [ref=e160]:
+      - combobox "Select work type" [ref=e163]:
+        - option "Traditional Freelancing"
+        - option "Traditional Employment" [selected]
+      - generic [ref=e166]:
+        - img [ref=e168]
+        - img [ref=e171]
+        - generic [ref=e173]: ®
+    - generic [ref=e176]:
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - heading "1. Apply to Numerous Jobs" [level=3] [ref=e179]
+          - paragraph [ref=e180]: Search job boards, career websites, and tap into your network to find available positions within your skill set.
+        - generic [ref=e181]:
+          - heading "1. Submit Your Application" [level=3] [ref=e182]
+          - paragraph [ref=e183]: Once you’ve applied, you’ll see every step of the process, with a point of contact who can answer all your questions and keep you updated on your status.
+      - generic [ref=e184]:
+        - generic [ref=e185]:
+          - heading "2. Wait to Hear Back" [level=3] [ref=e186]
+          - paragraph [ref=e187]: Once your applications are submitted, wait for HR personnel to reach out or automated emails to understand whether you might be a fit.
+        - generic [ref=e188]:
+          - heading "2. Screening Process" [level=3] [ref=e189]
+          - paragraph [ref=e190]: You’ll demonstrate expertise in your field through a portfolio or online test, take part in a live problem-solving session, and complete a project.
+      - generic [ref=e191]:
+        - generic [ref=e192]:
+          - heading "3. Multiple Application Assignments" [level=3] [ref=e193]
+          - paragraph [ref=e194]: Many companies require assignments to further narrow down the scope of candidates for a role, usually to be completed unpaid and under tight deadlines.
+        - generic [ref=e195]:
+          - heading "3. Work with Top Clients" [level=3] [ref=e196]
+          - paragraph [ref=e197]: Congratulations! As the newest member of the Toptal Network, our team will help set up billing and payments, and start connecting you to exciting projects with top global clients.
+      - generic [ref=e199]:
+        - heading "4. Continuous Interviews" [level=3] [ref=e200]
+        - paragraph [ref=e201]: Each company requires several rounds of interviews to test your communication skills, technical expertise, and whether you’d be a good fit for the team.
+      - generic [ref=e203]:
+        - heading "5. Wait for Offers" [level=3] [ref=e204]
+        - paragraph [ref=e205]: After completing your interviews, it could take several weeks to hear back from companies about your candidature.
+      - generic [ref=e207]:
+        - heading "6. Negotiate" [level=3] [ref=e208]
+        - paragraph [ref=e209]: Your offers are usually open to negotiating everything from base salary and bonus, to vacation days and the flexibility to work remotely.
+      - generic [ref=e211]:
+        - heading "7. Sign Offer" [level=3] [ref=e212]
+        - paragraph [ref=e213]: Accept the offer and agree on a start date. At this stage, companies may also conduct background checks.
+      - generic [ref=e215]:
+        - heading "8. Start New Role" [level=3] [ref=e216]
+        - paragraph [ref=e217]: You will meet the team, complete onboarding, receive software permissions and relevant hardware, and begin your first project with your new company.
+  - generic [ref=e219]:
+    - generic [ref=e220]:
+      - heading "Top Freelancers Like You Are in High Demand" [level=2] [ref=e221]
+      - generic [ref=e222]:
+        - paragraph [ref=e223]: Toptal connects freelancers with thousands of global clients for their remote freelance jobs.
+        - paragraph [ref=e224]: These are the skills most in demand right now.
+    - generic [ref=e225]:
+      - link "Artificial Intelligence image Artificial Intelligence" [ref=e226] [cursor=pointer]:
+        - /url: https://www.toptal.com/freelance-jobs/developers/artificial-intelligence
+        - img "Artificial Intelligence image" [ref=e228]
+        - paragraph [ref=e229]: Artificial Intelligence
+      - link "Kotlin image Kotlin" [ref=e230] [cursor=pointer]:
+        - /url: https://www.toptal.com/freelance-jobs/developers/kotlin
+        - img "Kotlin image" [ref=e232]
+        - paragraph [ref=e233]: Kotlin
+      - link "React.js image React.js" [ref=e234] [cursor=pointer]:
+        - /url: https://www.toptal.com/freelance-jobs/developers/react
+        - img "React.js image" [ref=e236]
+        - paragraph [ref=e237]: React.js
+      - link "Python image Python" [ref=e238] [cursor=pointer]:
+        - /url: https://www.toptal.com/freelance-jobs/developers/python
+        - img "Python image" [ref=e240]
+        - paragraph [ref=e241]: Python
+      - link "JavaScript image JavaScript" [ref=e242] [cursor=pointer]:
+        - /url: https://www.toptal.com/freelance-jobs/developers/javascript
+        - img "JavaScript image" [ref=e244]
+        - paragraph [ref=e245]: JavaScript
+  - generic [ref=e255]:
+    - heading "1-Minute Talent Quiz" [level=2] [ref=e256]
+    - button "Start Now" [ref=e258] [cursor=pointer]
+    - paragraph [ref=e259]:
+      - text: Find out if you may be qualified to join our exclusive talent network with just
+      - strong [ref=e260]: 5 questions
+      - text: .
+  - generic [ref=e264]:
+    - generic [ref=e265]:
+      - paragraph [ref=e266]: Live offers
+      - heading "Real-Time Jobs on Our Network" [level=2] [ref=e267]
+      - text: At Toptal, you can see and apply to any project from thousands of leading global organizations.
+      - button "Customize the search" [ref=e268] [cursor=pointer]:
+        - text: Customize the search
+        - img [ref=e269]
+    - list [ref=e271]:
+      - listitem [ref=e272]:
+        - link "iOS Developer for a Tech Giant Developer (Full-time) iOS, Swift, SwiftUI Apply for this job" [ref=e273] [cursor=pointer]:
+          - /url: "#apply"
+          - heading "iOS Developer for a Tech Giant" [level=4] [ref=e274]
+          - paragraph [ref=e275]: Developer (Full-time)
+          - paragraph [ref=e276]: iOS, Swift, SwiftUI
+          - paragraph [ref=e277]:
+            - text: Apply for this job
+            - img [ref=e278]
+      - listitem [ref=e281]:
+        - link "Android Developer for a Tech Giant Developer (Full-time) Android, Kotlin, Jetpack Compose, Coroutines Apply for this job" [ref=e282] [cursor=pointer]:
+          - /url: "#apply"
+          - heading "Android Developer for a Tech Giant" [level=4] [ref=e283]
+          - paragraph [ref=e284]: Developer (Full-time)
+          - paragraph [ref=e285]: Android, Kotlin, Jetpack Compose, Coroutines
+          - paragraph [ref=e286]:
+            - text: Apply for this job
+            - img [ref=e287]
+      - listitem [ref=e290]:
+        - link "Backend Java Developer for Modernizing Mail Platform of a Tech Giant Developer (Full-time) Java, Microservices, SQL, REST APIs, Docker, Amazon Web Services (AWS), Google Cloud Platform (GCP), Distributed Systems, Spring Boot Apply for this job" [ref=e291] [cursor=pointer]:
+          - /url: "#apply"
+          - heading "Backend Java Developer for Modernizing Mail Platform of a Tech Giant" [level=4] [ref=e292]
+          - paragraph [ref=e293]: Developer (Full-time)
+          - paragraph [ref=e294]: Java, Microservices, SQL, REST APIs, Docker, Amazon Web Services (AWS), Google Cloud Platform (GCP), Distributed Systems, Spring Boot
+          - paragraph [ref=e295]:
+            - text: Apply for this job
+            - img [ref=e296]
+    - button "Load more" [ref=e299] [cursor=pointer]
+  - generic [ref=e301]:
+    - paragraph [ref=e302]: Join our global network.
+    - link "Apply Today" [ref=e304] [cursor=pointer]:
+      - /url: "#apply"
+  - generic [ref=e308]:
+    - heading "Frequently Asked Questions" [level=2] [ref=e309]
+    - generic [ref=e310]:
+      - generic [ref=e311]:
+        - heading "Overview" [level=3] [ref=e312]
+        - button "What is Toptal?" [ref=e314] [cursor=pointer]:
+          - heading "What is Toptal?" [level=4] [ref=e315]
+        - button "What sets Toptal apart from other freelance networks?" [ref=e317] [cursor=pointer]:
+          - heading "What sets Toptal apart from other freelance networks?" [level=4] [ref=e318]
+        - button "What are the benefits of joining the Toptal network?" [ref=e320] [cursor=pointer]:
+          - heading "What are the benefits of joining the Toptal network?" [level=4] [ref=e321]
+      - generic [ref=e322]:
+        - heading "Clients and Jobs" [level=3] [ref=e323]
+        - button "How much will I get paid?" [ref=e325] [cursor=pointer]:
+          - heading "How much will I get paid?" [level=4] [ref=e326]
+        - button "Can I work on more than one Toptal job at a time?" [ref=e328] [cursor=pointer]:
+          - heading "Can I work on more than one Toptal job at a time?" [level=4] [ref=e329]
+        - button "Are all Toptal job opportunities remote?" [ref=e331] [cursor=pointer]:
+          - heading "Are all Toptal job opportunities remote?" [level=4] [ref=e332]
+      - generic [ref=e333]:
+        - heading "Requirements For Joining" [level=3] [ref=e334]
+        - button "How do I become a successful Toptal freelancer?" [ref=e336] [cursor=pointer]:
+          - heading "How do I become a successful Toptal freelancer?" [level=4] [ref=e337]
+        - button "What should I expect from the screening process?" [ref=e339] [cursor=pointer]:
+          - heading "What should I expect from the screening process?" [level=4] [ref=e340]
+        - button "Can I start the screening process while I am working on other projects?" [ref=e342] [cursor=pointer]:
+          - heading "Can I start the screening process while I am working on other projects?" [level=4] [ref=e343]
+    - generic [ref=e344]:
+      - generic [ref=e345]: Do you have more questions about the Toptal Network?
+      - link "Go to Talent FAQ" [ref=e346] [cursor=pointer]:
+        - /url: /freelance-jobs/faq
+  - generic [ref=e348]:
+    - generic [ref=e349]:
+      - heading "Looking for engineering jobs?" [level=2] [ref=e351]
+      - list [ref=e352]:
+        - listitem [ref=e353]:
+          - link ".NET Developer Jobs" [ref=e354] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/dot-net
+        - listitem [ref=e355]:
+          - link "AWS Developer Jobs" [ref=e356] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/aws
+        - listitem [ref=e357]:
+          - link "Adobe Experience Manager (Adobe) Developer Jobs" [ref=e358] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/adobe
+        - listitem [ref=e359]:
+          - link "Android Developer Jobs" [ref=e360] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/android
+        - listitem [ref=e361]:
+          - link "Angular Developer Jobs" [ref=e362] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/angular
+        - listitem [ref=e363]:
+          - link "Ansible Developer Jobs" [ref=e364] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/ansible
+        - listitem [ref=e365]:
+          - link "AI Engineer Jobs" [ref=e366] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/artificial-intelligence
+        - listitem [ref=e367]:
+          - link "Azure Developer Jobs" [ref=e368] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/azure
+        - listitem [ref=e369]:
+          - link "BigQuery Developer Jobs" [ref=e370] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/bigquery
+        - listitem [ref=e371]:
+          - link "Blockchain Developer Jobs" [ref=e372] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/blockchain
+        - listitem [ref=e373]:
+          - link "Bluetooth Developer Jobs" [ref=e374] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/bluetooth
+        - listitem [ref=e375]:
+          - link "C Developer Jobs" [ref=e376] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/c
+        - listitem [ref=e377]:
+          - link "C# Developer Jobs" [ref=e378] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/c-sharp
+        - listitem [ref=e379]:
+          - link "C++ Developer Jobs" [ref=e380] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/c-plus-plus
+        - listitem [ref=e381]:
+          - link "CSS Developer Jobs" [ref=e382] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/css
+        - listitem [ref=e383]:
+          - link "Clojure Developer Jobs" [ref=e384] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/clojure
+        - listitem [ref=e385]:
+          - link "CodeIgniter Developer Jobs" [ref=e386] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/codeigniter
+        - listitem [ref=e387]:
+          - link "Dart Developer Jobs" [ref=e388] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/dart
+        - listitem [ref=e389]:
+          - link "DevOps Engineer Jobs" [ref=e390] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/devops
+        - listitem [ref=e391]:
+          - link "Django Developer Jobs" [ref=e392] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/django
+        - listitem [ref=e393]:
+          - link "Docker Developer Jobs" [ref=e394] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/docker
+        - listitem [ref=e395]:
+          - link "Drupal Developer Jobs" [ref=e396] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/drupal
+        - listitem [ref=e397]:
+          - link "ETL Developer Jobs" [ref=e398] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/etl
+        - listitem [ref=e399]:
+          - link "Elasticsearch Developer Jobs" [ref=e400] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/elasticsearch
+        - listitem [ref=e401]:
+          - link "Elixir Developer Jobs" [ref=e402] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/elixir
+        - listitem [ref=e403]:
+          - link "Ember.js Developer Jobs" [ref=e404] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/emberjs
+        - listitem [ref=e405]:
+          - link "Ethereum Developer Jobs" [ref=e406] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/ethereum
+        - listitem [ref=e407]:
+          - link "Excel Developer Jobs" [ref=e408] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/excel
+        - listitem [ref=e409]:
+          - link "Firebase Developer Jobs" [ref=e410] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/firebase
+        - listitem [ref=e411]:
+          - link "Flutter Developer Jobs" [ref=e412] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/flutter
+        - listitem [ref=e413]:
+          - link "Full-Stack Developer Jobs" [ref=e414] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/full-stack
+        - listitem [ref=e415]:
+          - link "GIS Developer Jobs" [ref=e416] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/gis
+        - listitem [ref=e417]:
+          - link "Golang Engineer Jobs" [ref=e418] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/golang
+        - listitem [ref=e419]:
+          - link "Google API Developer Jobs" [ref=e420] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/google-api
+        - listitem [ref=e421]:
+          - link "Google Cloud Developer Jobs" [ref=e422] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/google-cloud
+        - listitem [ref=e423]:
+          - link "GraphQL Developer Jobs" [ref=e424] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/graphql
+        - listitem [ref=e425]:
+          - link "HTML5 Developer Jobs" [ref=e426] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/html5
+        - listitem [ref=e427]:
+          - link "Hadoop Developer Jobs" [ref=e428] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/hadoop
+        - listitem [ref=e429]:
+          - link "Ionic Developer Jobs" [ref=e430] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/ionic
+        - listitem [ref=e431]:
+          - link "Java Developer Jobs" [ref=e432] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/java
+        - listitem [ref=e433]:
+          - link "JavaScript Developer Jobs" [ref=e434] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/javascript
+        - listitem [ref=e435]:
+          - link "Jenkins Developer Jobs" [ref=e436] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/jenkins
+        - listitem [ref=e437]:
+          - link "Kotlin Developer Jobs" [ref=e438] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/kotlin
+        - listitem [ref=e439]:
+          - link "Kubernetes Expert Jobs" [ref=e440] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/kubernetes
+        - listitem [ref=e441]:
+          - link "LAMP Developer Jobs" [ref=e442] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/lamp
+        - listitem [ref=e443]:
+          - link "Laravel Developer Jobs" [ref=e444] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/laravel
+        - listitem [ref=e445]:
+          - link "Linux Developer Jobs" [ref=e446] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/linux
+        - listitem [ref=e447]:
+          - link "MacOS Developer Jobs" [ref=e448] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/mac-os
+        - listitem [ref=e449]:
+          - link "Magento Developer Jobs" [ref=e450] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/magento
+        - listitem [ref=e451]:
+          - link "Meteor Developer Jobs" [ref=e452] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/meteor
+        - listitem [ref=e453]:
+          - link "Microsoft Access Developer Jobs" [ref=e454] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/microsoft-access
+        - listitem [ref=e455]:
+          - link "Microsoft Dynamics CRM Developer Jobs" [ref=e456] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/microsoft-dynamics-crm
+        - listitem [ref=e457]:
+          - link "MongoDB Developer Jobs" [ref=e458] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/mongodb
+        - listitem [ref=e459]:
+          - link "Moodle Developer Jobs" [ref=e460] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/moodle
+        - listitem [ref=e461]:
+          - link "NLP Developer Jobs" [ref=e462] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/natural-language-processing
+        - listitem [ref=e463]:
+          - link "NoSQL Developer Jobs" [ref=e464] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/nosql
+        - listitem [ref=e465]:
+          - link "Node.js Developer Jobs" [ref=e466] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/nodejs
+        - listitem [ref=e467]:
+          - link "OpenGL Developer Jobs" [ref=e468] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/opengl
+        - listitem [ref=e469]:
+          - link "PHP Developer Jobs" [ref=e470] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/php
+        - listitem [ref=e471]:
+          - link "Perl Developer Jobs" [ref=e472] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/perl
+        - listitem [ref=e473]:
+          - link "Python Developer Jobs" [ref=e474] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/python
+        - listitem [ref=e475]:
+          - link "QA Engineer Jobs" [ref=e476] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/qa
+        - listitem [ref=e477]:
+          - link "R Developer Jobs" [ref=e478] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/r
+        - listitem [ref=e479]:
+          - link "React Native Developer Jobs" [ref=e480] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/react-native
+        - listitem [ref=e481]:
+          - link "React.js Developer Jobs" [ref=e482] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/react
+        - listitem [ref=e483]:
+          - link "Ruby Developer Jobs" [ref=e484] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/ruby
+        - listitem [ref=e485]:
+          - link "Ruby on Rails Developer Jobs" [ref=e486] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/ruby-on-rails
+        - listitem [ref=e487]:
+          - link "Rust Developer Jobs" [ref=e488] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/rust
+        - listitem [ref=e489]:
+          - link "SQL Developer Jobs" [ref=e490] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/sql
+        - listitem [ref=e491]:
+          - link "Salesforce Developer Jobs" [ref=e492] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/salesforce
+        - listitem [ref=e493]:
+          - link "Salesforce Commerce Cloud Developer Jobs" [ref=e494] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/salesforce-commerce-cloud
+        - listitem [ref=e495]:
+          - link "Scala Developer Jobs" [ref=e496] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/scala
+        - listitem [ref=e497]:
+          - link "Shopify Developer Jobs" [ref=e498] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/shopify
+        - listitem [ref=e499]:
+          - link "Software Developer Jobs" [ref=e500] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/software
+        - listitem [ref=e501]:
+          - link "Solidity Developer Jobs" [ref=e502] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/solidity
+        - listitem [ref=e503]:
+          - link "Swift Developer Jobs" [ref=e504] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/swift
+        - listitem [ref=e505]:
+          - link "Symfony Developer Jobs" [ref=e506] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/symfony
+        - listitem [ref=e507]:
+          - link "Sys Admin Jobs" [ref=e508] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/sys-admin
+        - listitem [ref=e509]:
+          - link "Tableau Developer Jobs" [ref=e510] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/tableau
+        - listitem [ref=e511]:
+          - link "TensorFlow Developer Jobs" [ref=e512] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/tensorflow
+        - listitem [ref=e513]:
+          - link "Terraform Developer Jobs" [ref=e514] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/terraform
+        - listitem [ref=e515]:
+          - link "Unity or Unity3D Developer Jobs" [ref=e516] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/unity
+        - listitem [ref=e517]:
+          - link "Unreal Engine Developer Jobs" [ref=e518] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/unreal-engine
+        - listitem [ref=e519]:
+          - link "Visual Basic Developer Jobs" [ref=e520] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/visual-basic
+        - listitem [ref=e521]:
+          - link "Vue.js Developer Jobs" [ref=e522] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/vue-js
+        - listitem [ref=e523]:
+          - link "Web Developer Jobs" [ref=e524] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/web
+        - listitem [ref=e525]:
+          - link "WebSphere Developer Jobs" [ref=e526] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/websphere
+        - listitem [ref=e527]:
+          - link "WordPress Developer Jobs" [ref=e528] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/wordpress
+        - listitem [ref=e529]:
+          - link "Xamarin Developer Jobs" [ref=e530] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/xamarin
+        - listitem [ref=e531]:
+          - link "Xero Developer Jobs" [ref=e532] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/xero
+        - listitem [ref=e533]:
+          - link "Algorithm Developer Jobs" [ref=e534] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/algorithms
+        - listitem [ref=e535]:
+          - link "Back-End Developer Jobs" [ref=e536] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/back-end
+        - listitem [ref=e537]:
+          - link "Big Data Architect Jobs" [ref=e538] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/big-data
+        - listitem [ref=e539]:
+          - link "Business Intelligence Developer Jobs" [ref=e540] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/business-intelligence
+        - listitem [ref=e541]:
+          - link "Cloud Engineer Jobs" [ref=e542] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/cloud
+        - listitem [ref=e543]:
+          - link "Computer Vision Developer Jobs" [ref=e544] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/computer-vision
+        - listitem [ref=e545]:
+          - link "Data Analyst Jobs" [ref=e546] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/data-analysis
+        - listitem [ref=e547]:
+          - link "Data Engineering Jobs" [ref=e548] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/data-engineers
+        - listitem [ref=e549]:
+          - link "Data Scientist Jobs" [ref=e550] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/data-science
+        - listitem [ref=e551]:
+          - link "eCommerce Developer Jobs" [ref=e552] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/ecommerce
+        - listitem [ref=e553]:
+          - link "Front-End Developer Jobs" [ref=e554] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/front-end
+        - listitem [ref=e555]:
+          - link "iOS Developer Jobs" [ref=e556] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/ios
+        - listitem [ref=e557]:
+          - link "Machine Learning Engineer Jobs" [ref=e558] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/machine-learning
+        - listitem [ref=e559]:
+          - link "Mobile App Developer Jobs" [ref=e560] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/app
+        - listitem [ref=e561]:
+          - link "QA Tester Jobs" [ref=e562] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/qa-testers
+        - listitem [ref=e563]:
+          - link "Site Reliability Engineering Jobs" [ref=e564] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/site-reliability
+        - listitem [ref=e565]:
+          - link "Software Architect Jobs" [ref=e566] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/software-architects
+        - listitem [ref=e567]:
+          - link "System Security Developer Jobs" [ref=e568] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/developers/security
+    - generic [ref=e569]:
+      - heading "Looking for design jobs?" [level=2] [ref=e571]
+      - list [ref=e572]:
+        - listitem [ref=e573]:
+          - link "Animation Designer Jobs" [ref=e574] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/animators
+        - listitem [ref=e575]:
+          - link "B2B Designer Jobs" [ref=e576] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/b2b
+        - listitem [ref=e577]:
+          - link "Brand Designer Jobs" [ref=e578] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/brand
+        - listitem [ref=e579]:
+          - link "Chatbot Designer Jobs" [ref=e580] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/chatbot
+        - listitem [ref=e581]:
+          - link "Dashboard Designer Jobs" [ref=e582] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/dashboard-design
+        - listitem [ref=e583]:
+          - link "Data Visualization Designer Jobs" [ref=e584] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/data-visualization
+        - listitem [ref=e585]:
+          - link "Illustrator Jobs" [ref=e586] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/illustration
+        - listitem [ref=e587]:
+          - link "Information Architecture Expert Jobs" [ref=e588] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/ia
+        - listitem [ref=e589]:
+          - link "Landing Page Designer Jobs" [ref=e590] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/landing-page
+        - listitem [ref=e591]:
+          - link "Mobile App Designer Jobs" [ref=e592] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/mobile
+        - listitem [ref=e593]:
+          - link "Mobile UX Designer Jobs" [ref=e594] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/mobile-ux
+        - listitem [ref=e595]:
+          - link "Presentation Designer Jobs" [ref=e596] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/presentation-design
+        - listitem [ref=e597]:
+          - link "Product Designer Jobs" [ref=e598] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/product-design
+        - listitem [ref=e599]:
+          - link "Shopify Designer Jobs" [ref=e600] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/shopify
+        - listitem [ref=e601]:
+          - link "Tableau Designer Jobs" [ref=e602] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/tableau
+        - listitem [ref=e603]:
+          - link "Typography Specialist Jobs" [ref=e604] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/typography
+        - listitem [ref=e605]:
+          - link "UI Designer Jobs" [ref=e606] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/ui
+        - listitem [ref=e607]:
+          - link "UX Designer Jobs" [ref=e608] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/ux
+        - listitem [ref=e609]:
+          - link "Virtual Reality Designer Jobs" [ref=e610] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/virtual-reality
+        - listitem [ref=e611]:
+          - link "Web Designer Jobs" [ref=e612] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/web
+        - listitem [ref=e613]:
+          - link "Web Application Designer Jobs" [ref=e614] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/web-application-design
+        - listitem [ref=e615]:
+          - link "E-Commerce Website Designer Jobs" [ref=e616] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/e-commerce
+        - listitem [ref=e617]:
+          - link "Prototyping Expert Jobs" [ref=e618] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/designers/prototype
+    - generic [ref=e619]:
+      - heading "Looking for project management jobs?" [level=2] [ref=e621]
+      - list [ref=e622]:
+        - listitem [ref=e623]:
+          - link "Agile Project Manager Jobs" [ref=e624] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/project-managers/agile
+        - listitem [ref=e625]:
+          - link "Scrum Master Jobs" [ref=e626] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/project-managers/scrum-master
+        - listitem [ref=e627]:
+          - link "Blockchain Project Manager Jobs" [ref=e628] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/project-managers/blockchain
+        - listitem [ref=e629]:
+          - link "Digital Project Manager Jobs" [ref=e630] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/project-managers/digital
+        - listitem [ref=e631]:
+          - link "Program Manager Jobs" [ref=e632] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/project-managers/program-manager
+    - generic [ref=e633]:
+      - heading "Looking for product management jobs?" [level=2] [ref=e635]
+      - list [ref=e636]:
+        - listitem [ref=e637]:
+          - link "Agile Product Manager Jobs" [ref=e638] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/product-managers/agile
+        - listitem [ref=e639]:
+          - link "eCommerce Product Manager Jobs" [ref=e640] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/product-managers/ecommerce
+        - listitem [ref=e641]:
+          - link "Product Owner Jobs" [ref=e642] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/product-managers/product-owner
+    - generic [ref=e643]:
+      - heading "Looking for other jobs?" [level=2] [ref=e645]
+      - list [ref=e646]:
+        - listitem [ref=e647]:
+          - link "Interim CFO Jobs" [ref=e648] [cursor=pointer]:
+            - /url: https://www.toptal.com/freelance-jobs/management-consultants/interim-cfos
+  - generic [ref=e650]:
+    - paragraph [ref=e651]: Join the Toptal Community
+    - link "Apply Here" [ref=e653] [cursor=pointer]:
+      - /url: "#apply"
+  - generic [ref=e656]:
+    - generic [ref=e657]:
+      - generic [ref=e659]:
+        - paragraph [ref=e660]: Hire Talent
+        - list [ref=e661]:
+          - listitem [ref=e662]:
+            - link "Hire Freelance Developers" [ref=e663] [cursor=pointer]:
+              - /url: /developers
+          - listitem [ref=e664]:
+            - link "Hire Freelance Designers" [ref=e665] [cursor=pointer]:
+              - /url: /designers
+          - listitem [ref=e666]:
+            - link "Hire Freelance Marketers" [ref=e667] [cursor=pointer]:
+              - /url: /marketing
+          - listitem [ref=e668]:
+            - link "Hire Freelance Product Managers" [ref=e669] [cursor=pointer]:
+              - /url: /product-managers
+          - listitem [ref=e670]:
+            - link "Hire Freelance Project Managers" [ref=e671] [cursor=pointer]:
+              - /url: /project-managers
+          - listitem [ref=e672]:
+            - link "Hire Freelance Management Consultants" [ref=e673] [cursor=pointer]:
+              - /url: /management-consultants
+      - generic [ref=e675]:
+        - paragraph [ref=e676]: Featured Skills
+        - list [ref=e677]:
+          - listitem [ref=e678]:
+            - link "Software Developers" [ref=e679] [cursor=pointer]:
+              - /url: /developers/software
+          - listitem [ref=e680]:
+            - link "Web Developers" [ref=e681] [cursor=pointer]:
+              - /url: /developers/web
+          - listitem [ref=e682]:
+            - link "Mobile App Developers" [ref=e683] [cursor=pointer]:
+              - /url: /developers/app
+          - listitem [ref=e684]:
+            - link "iOS Developers" [ref=e685] [cursor=pointer]:
+              - /url: /developers/ios
+          - listitem [ref=e686]:
+            - link "AI Engineers" [ref=e687] [cursor=pointer]:
+              - /url: /developers/artificial-intelligence
+          - listitem [ref=e688]:
+            - link "Node.js Developers" [ref=e689] [cursor=pointer]:
+              - /url: /developers/nodejs
+          - listitem [ref=e690]:
+            - link "PHP Developers" [ref=e691] [cursor=pointer]:
+              - /url: /developers/php
+          - listitem [ref=e692]:
+            - link "React.js Developers" [ref=e693] [cursor=pointer]:
+              - /url: /developers/react
+          - listitem [ref=e694]:
+            - link "AngularJS Developers" [ref=e695] [cursor=pointer]:
+              - /url: /developers/angular-js
+          - listitem [ref=e696]:
+            - link "Python Developers" [ref=e697] [cursor=pointer]:
+              - /url: /developers/python
+          - listitem [ref=e698]:
+            - link "Full-stack Developers" [ref=e699] [cursor=pointer]:
+              - /url: /developers/full-stack
+          - listitem [ref=e700]:
+            - link "Front-end Developers" [ref=e701] [cursor=pointer]:
+              - /url: /developers/front-end
+          - listitem [ref=e702]:
+            - link "UX Designers" [ref=e703] [cursor=pointer]:
+              - /url: /designers/ux
+          - listitem [ref=e704]:
+            - link "UI Designers" [ref=e705] [cursor=pointer]:
+              - /url: /designers/ui
+          - listitem [ref=e706]:
+            - link "Web Designers" [ref=e707] [cursor=pointer]:
+              - /url: /designers/web
+          - listitem [ref=e708]:
+            - link "Mobile App Designers" [ref=e709] [cursor=pointer]:
+              - /url: /designers/mobile
+          - listitem [ref=e710]:
+            - link "Graphic Designers" [ref=e711] [cursor=pointer]:
+              - /url: /designers/graphic
+          - listitem [ref=e712]:
+            - link "Brand Designers" [ref=e713] [cursor=pointer]:
+              - /url: /designers/brand
+          - listitem [ref=e714]:
+            - link "SEO Experts" [ref=e715] [cursor=pointer]:
+              - /url: /marketing/seo
+          - listitem [ref=e716]:
+            - link "Social Media Content Creators" [ref=e717] [cursor=pointer]:
+              - /url: /marketing/social-media-content-creators
+          - listitem [ref=e718]:
+            - link "Fractional CMOs" [ref=e719] [cursor=pointer]:
+              - /url: /marketing/fractional-cmos
+          - listitem [ref=e720]:
+            - link "Product Management Consultants" [ref=e721] [cursor=pointer]:
+              - /url: /product-managers/product-management-consultant
+          - listitem [ref=e722]:
+            - link "Digital Product Managers" [ref=e723] [cursor=pointer]:
+              - /url: /product-managers/digital
+          - listitem [ref=e724]:
+            - link "Product Consultants" [ref=e725] [cursor=pointer]:
+              - /url: /product-managers/product-consultant
+          - listitem [ref=e726]:
+            - link "Web Project Managers" [ref=e727] [cursor=pointer]:
+              - /url: /project-managers/web
+          - listitem [ref=e728]:
+            - link "Mobile Project Managers" [ref=e729] [cursor=pointer]:
+              - /url: /project-managers/mobile
+          - listitem [ref=e730]:
+            - link "Finance Experts" [ref=e731] [cursor=pointer]:
+              - /url: /management-consultants/finance
+          - listitem [ref=e732]:
+            - link "Interim CFOs" [ref=e733] [cursor=pointer]:
+              - /url: /management-consultants/interim-cfos
+          - listitem [ref=e734]:
+            - link "Startup Funding Consultants" [ref=e735] [cursor=pointer]:
+              - /url: /management-consultants/startup-funding-consultants
+          - listitem [ref=e736]:
+            - link "M&A Consultants" [ref=e737] [cursor=pointer]:
+              - /url: /management-consultants/mergers-and-acquisitions
+      - generic [ref=e739]:
+        - paragraph [ref=e740]: About
+        - list [ref=e741]:
+          - listitem [ref=e742]:
+            - link "Why Toptal" [ref=e743] [cursor=pointer]:
+              - /url: /why
+          - listitem [ref=e744]:
+            - link "Contact Us" [ref=e745] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=e746]:
+            - link "Press Center" [ref=e747] [cursor=pointer]:
+              - /url: /press-center
+          - listitem [ref=e748]:
+            - link "Careers" [ref=e749] [cursor=pointer]:
+              - /url: /careers
+          - listitem [ref=e750]:
+            - link "Toptal Talent Assessment" [ref=e751] [cursor=pointer]:
+              - /url: /freelance-jobs/talent-assessment
+          - listitem [ref=e752]:
+            - link "Ultimate Freelancing Guide" [ref=e753] [cursor=pointer]:
+              - /url: /ultimate-freelancing-guide
+          - listitem [ref=e754]:
+            - link "Community" [ref=e755] [cursor=pointer]:
+              - /url: /community
+          - listitem [ref=e756]:
+            - link "About Us" [ref=e757] [cursor=pointer]:
+              - /url: /about
+    - generic [ref=e758]:
+      - generic [ref=e760]:
+        - link "Toptal Home Page" [ref=e761] [cursor=pointer]:
+          - /url: /
+          - img [ref=e763]
+          - img [ref=e766]
+          - generic [ref=e768]: ®
+        - generic [ref=e773]: The World’s Top Talent, On Demand®
+      - list [ref=e775]:
+        - listitem [ref=e776]:
+          - link "Visit Toptal’s LinkedIn page" [ref=e777] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/toptal
+            - img [ref=e778]
+        - listitem [ref=e780]:
+          - link "Visit Toptal’s Twitter page" [ref=e781] [cursor=pointer]:
+            - /url: https://twitter.com/toptal
+            - img [ref=e782]
+        - listitem [ref=e784]:
+          - link "Visit Toptal’s Facebook page" [ref=e785] [cursor=pointer]:
+            - /url: https://www.facebook.com/toptal
+            - img [ref=e786]
+        - listitem [ref=e788]:
+          - link "Visit Toptal’s Instagram page" [ref=e789] [cursor=pointer]:
+            - /url: https://www.instagram.com/toptal/
+            - img [ref=e790]
+    - generic [ref=e794]:
+      - paragraph [ref=e795]: Copyright 2010 - 2026 Toptal, LLC
+      - list [ref=e796]:
+        - listitem [ref=e797]:
+          - link "Privacy Policy" [ref=e798] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=e799]:
+          - link "Website Terms" [ref=e800] [cursor=pointer]:
+            - /url: /tos
+        - listitem [ref=e801]:
+          - link "Accessibility" [ref=e802] [cursor=pointer]:
+            - /url: /accessibility

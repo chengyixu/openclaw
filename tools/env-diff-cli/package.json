@@ -1,0 +1,18 @@
+{
+  "name": "env-diff-cli",
+  "version": "1.0.2",
+  "description": "Compare .env files across environments - find missing variables before deployment",
+  "bin": {
+    "env-diff": "cli.js"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "diff",
+    "cli",
+    "devops",
+    "deployment"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT"
+}

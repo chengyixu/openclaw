@@ -1,0 +1,42 @@
+{
+  "name": "@chengyixu/scaffold",
+  "version": "1.0.0",
+  "description": "Quickly scaffold new projects from built-in or custom GitHub templates with variable substitution and post-scaffold hooks",
+  "main": "dist/index.js",
+  "bin": {
+    "scaffold": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "scaffold",
+    "project-generator",
+    "template",
+    "cli",
+    "boilerplate",
+    "starter",
+    "create-project",
+    "generator"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/dev-scaffold-cli"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "tar": "^7.4.3"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}

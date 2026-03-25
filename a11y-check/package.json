@@ -1,0 +1,16 @@
+{
+  "name": "a11y-check-cli",
+  "version": "1.0.0",
+  "description": "Accessibility checker for HTML files — finds missing alt, aria-label, role attributes with line numbers",
+  "bin": {
+    "a11y-check": "./bin/cli.js"
+  },
+  "main": "./bin/cli.js",
+  "keywords": ["accessibility", "a11y", "html", "wcag", "cli", "lint", "aria", "alt-text"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2"
+  }
+}

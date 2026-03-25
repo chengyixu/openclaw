@@ -1,0 +1,17 @@
+{
+  "name": "svg-optimize-cli",
+  "version": "1.0.0",
+  "description": "Batch optimize SVG files — strips comments, metadata, and unnecessary attributes for smaller file sizes",
+  "bin": {
+    "svg-optimize": "./bin/cli.js"
+  },
+  "main": "./bin/cli.js",
+  "keywords": ["svg", "optimize", "svgo", "batch", "cli", "minify", "compress", "frontend", "images"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "glob": "^10.3.0"
+  }
+}

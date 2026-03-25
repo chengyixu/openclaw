@@ -1,0 +1,39 @@
+PITCH: Building Offline-First Web Apps with Service Workers and IndexedDB
+
+Hi Smashing Magazine Editorial Team,
+
+I'd like to submit a technical deep-dive on building production-ready offline-first web applications.
+
+--- ARTICLE SUMMARY ---
+
+Title: Building Offline-First Web Apps with Service Workers and IndexedDB
+
+Word count: ~2,600 words
+
+The article covers:
+- Cache strategies (Cache First, Stale While Revalidate, Network First) and when to use each
+- IndexedDB with the `idb` library for structured local storage and pending mutation queues
+- Background Sync for deferring writes until connectivity returns, including retry logic
+- Conflict resolution strategies: Last Write Wins vs. three-way field-level merging
+- Full Workbox + Vite setup via vite-plugin-pwa
+- Service worker update lifecycle with user-prompted skip-waiting
+- Sync status UI using postMessage between SW and app
+- Testing with fake-indexeddb
+- Common pitfalls: unbounded cache growth, waitUntil contract, schema migrations, Safari fallbacks
+
+The piece includes 5+ complete, copy-pasteable code examples covering every major component.
+
+--- WHY THIS FITS SMASHING ---
+
+Smashing's audience builds real products. Offline-first is increasingly expected — but most tutorials stop at "add a manifest.json." This article goes all the way: structured local state, write queues that survive page reloads, and conflict resolution that handles multi-device scenarios. Practical, production-focused, zero hand-waving.
+
+--- ABOUT ME ---
+
+I'm a software engineer specializing in progressive web apps and frontend architecture. I've published developer tools on npm and written about performance, tooling, and web platform APIs.
+
+GitHub: https://github.com/chengyixu
+
+The full draft is ready to share on request.
+
+Best,
+Wilson Xu

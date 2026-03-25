@@ -1,0 +1,39 @@
+{
+  "name": "@chengyixu/pkgsize-cli",
+  "version": "1.0.0",
+  "description": "Check npm package install and bundle sizes before adding dependencies",
+  "main": "dist/index.js",
+  "bin": {
+    "pkgsize": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "npm",
+    "package",
+    "size",
+    "bundle",
+    "bundlephobia",
+    "dependencies",
+    "cli",
+    "analyze"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

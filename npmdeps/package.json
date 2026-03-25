@@ -1,0 +1,41 @@
+{
+  "name": "@chengyixu/npmdeps-dev",
+  "version": "3.0.0",
+  "description": "Analyze npm package dependencies before installing — dep tree, sizes, licenses, security, popularity, alternatives",
+  "main": "dist/index.js",
+  "bin": {
+    "npmdeps": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "npm",
+    "dependencies",
+    "analyze",
+    "audit",
+    "security",
+    "license",
+    "size",
+    "cli",
+    "compare",
+    "alternatives"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/npmdeps-cli"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

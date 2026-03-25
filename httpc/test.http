@@ -1,0 +1,17 @@
+@baseUrl = https://httpbin.org
+
+### Get IP
+GET {{baseUrl}}/ip
+
+### Get Headers
+GET {{baseUrl}}/headers
+Accept: application/json
+
+### Post JSON
+POST {{baseUrl}}/post
+Content-Type: application/json
+
+{
+  "name": "httpc",
+  "version": "1.0.0"
+}

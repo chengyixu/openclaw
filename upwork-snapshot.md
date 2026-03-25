@@ -1,0 +1,15 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e8]:
+    - generic [ref=e12]:
+      - heading "Become a writer at SitePoint" [level=1] [ref=e18]
+      - button "Next" [ref=e20] [cursor=pointer]
+    - generic "Form controls" [ref=e24]:
+      - generic [ref=e25]:
+        - button [disabled] [ref=e26]
+        - button [ref=e28] [cursor=pointer]
+      - link "NoteForms Made with NoteForms" [ref=e30] [cursor=pointer]:
+        - /url: https://noteforms.com?utm_source=form&utm_content=powered_by_btn
+        - img "NoteForms" [ref=e31]
+        - generic [ref=e32]: Made with NoteForms
+  - region "Notifications (F8)":
+    - list

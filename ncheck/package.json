@@ -1,0 +1,48 @@
+{
+  "name": "@chengyixu/ncheck-cli",
+  "version": "1.0.0",
+  "description": "Check Node.js project health in one command — outdated deps, security vulns, missing scripts, license issues, engine compatibility, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "ncheck": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "node dist/index.js --help"
+  },
+  "keywords": [
+    "nodejs",
+    "health-check",
+    "cli",
+    "audit",
+    "security",
+    "dependencies",
+    "lint",
+    "typescript",
+    "project-health",
+    "devops"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/ncheck-cli"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0",
+    "@types/semver": "^7.5.0"
+  },
+  "dependencies": {
+    "semver": "^7.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

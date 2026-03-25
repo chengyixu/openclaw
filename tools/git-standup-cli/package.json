@@ -1,0 +1,19 @@
+{
+  "name": "git-standup-cli",
+  "version": "1.0.1",
+  "description": "Generate daily standup reports from your git commit history",
+  "bin": {
+    "git-standup": "./cli.js",
+    "standup": "./cli.js"
+  },
+  "keywords": [
+    "git",
+    "standup",
+    "productivity",
+    "cli",
+    "commits",
+    "report"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT"
+}

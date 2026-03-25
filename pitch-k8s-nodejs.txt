@@ -1,0 +1,51 @@
+PITCH: Kubernetes for Node.js Developers: Deployments, Health Checks, and Zero-Downtime Updates
+
+---
+
+SUBJECT LINE: Article Pitch — "Kubernetes for Node.js Developers: Deployments, Health Checks, and Zero-Downtime Updates"
+
+---
+
+Hi Smashing Magazine Editorial Team,
+
+I'd like to pitch a practical, code-forward article aimed at Node.js developers who are moving their applications to Kubernetes and hitting the configuration pitfalls that documentation glosses over.
+
+TITLE: Kubernetes for Node.js Developers: Deployments, Health Checks, and Zero-Downtime Updates
+
+WORD COUNT: ~2,700 words
+
+TARGET AUDIENCE: Node.js developers with basic Docker knowledge who are adopting Kubernetes for the first time, or engineers who have a running cluster but haven't hardened it for production.
+
+THE PROBLEM THIS SOLVES:
+Most Kubernetes tutorials show you how to create a Deployment but skip the details that actually matter in production: properly separated readiness and liveness probes, the startupProbe pattern that prevents crash loops on slow-starting apps, the preStop sleep that prevents dropped requests during rolling updates, and why maxUnavailable: 0 is the only safe setting for zero-downtime deploys. Teams learn these lessons the hard way — during their first production incident.
+
+WHAT THE ARTICLE COVERS:
+1. Deployments vs. StatefulSets — a clear decision framework for Node.js developers (not just a definition)
+2. Readiness, liveness, and startup probes — with a complete Node.js/Express health endpoint implementation and a probe config that avoids the three most common production mistakes
+3. Rolling updates and zero-downtime deploys — the maxUnavailable: 0 + maxSurge: 1 pattern, the preStop sleep hack, graceful SIGTERM handling in Node.js, and kubectl rollout undo
+4. Horizontal Pod Autoscaler — HPA v2 YAML with CPU and memory targets, tuning guidance, and common pitfalls
+5. ConfigMaps and Secrets — environment variable injection vs. volume mounts, why stringData is easier than data, and a note on real-world secret management (External Secrets Operator)
+6. Practical kubectl commands — the 12 commands Node.js devs use every day, including debugging CrashLoopBackOff
+
+CODE EXAMPLES INCLUDED: 7 YAML/JS snippets covering the full lifecycle — Deployment spec, probe-enhanced Deployment, health endpoint JS code, graceful shutdown handler, HPA manifest, ConfigMap + Secret injection, and a production-ready all-in-one manifest.
+
+WHY SMASHING MAGAZINE:
+Smashing consistently publishes deep-dive technical tutorials with real code, not just conceptual overviews. This article fits that format — it's written to be dropped into, followed step by step, and result in a working production setup.
+
+ABOUT ME:
+I'm a full-stack engineer specializing in Node.js and distributed systems. I maintain several open-source npm tools (websnap-reader, ghbounty, devpitch) and write about backend infrastructure and developer tooling.
+
+The article is fully written and ready to submit. I'm happy to share the draft on request.
+
+Thank you for your time.
+
+Best,
+Wilson Xu
+GitHub: chengyixu
+npm: npmjs.com/~chengyixu
+
+---
+
+SUBMISSION NOTE:
+Submit via Smashing Magazine contact form at https://www.smashingmagazine.com/contact/
+Or curl: curl -X POST https://www.smashingmagazine.com/contact/ with Netlify Forms format

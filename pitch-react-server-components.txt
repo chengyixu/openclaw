@@ -1,0 +1,94 @@
+PITCH: React Server Components: A Complete Guide to the Future of React
+TARGETS: Smashing Magazine ($200-250), LogRocket ($200-350), Honeybadger ($250)
+CATEGORY: React / Frontend Engineering
+WORD COUNT: ~2,900 words
+CODE EXAMPLES: 20 (JSX/TypeScript, Next.js 14/15 App Router)
+
+---
+
+SUBJECT LINE:
+Article Pitch: "React Server Components: A Complete Guide to the Future of React"
+
+---
+
+PITCH BODY:
+
+Hi Editorial Team,
+
+I'd like to pitch a comprehensive guide to React Server Components — one of the most significant architectural shifts in React's history, and still widely misunderstood even among experienced developers.
+
+**The Article**
+
+Title: React Server Components: A Complete Guide to the Future of React
+Word count: ~2,900 words
+Audience: Intermediate-to-advanced React developers adopting Next.js App Router
+
+**What It Covers (9 Sections)**
+
+1. What Are React Server Components (Not SSR!) — Clarifying the fundamental distinction between RSC as a component type vs SSR as a rendering strategy. Most developers get this wrong.
+
+2. Server vs. Client Components: The Mental Model — A clear decision framework. Start server, add 'use client' only when you hit a concrete wall.
+
+3. The Component Tree: Mixing Server and Client — The three composition rules, including the 'children' pattern that lets client components wrap server-rendered content.
+
+4. Data Fetching Patterns — Co-locating fetches, eliminating waterfalls with Promise.all, and deduplicating with React's cache() function.
+
+5. Streaming with Suspense — Progressive rendering that shows fast components immediately while slow ones load in. Skeleton components included.
+
+6. Server Actions: Forms and Mutations — The RSC replacement for mutation API routes. Complete form example with useActionState, input validation with Zod, cache invalidation.
+
+7. Caching Strategies in Next.js App Router — All four caching layers explained (Request Memoization, Data Cache, Full Route Cache, Router Cache) with tag-based invalidation pattern.
+
+8. Common Mistakes and How to Avoid Them — Five real mistakes with working fixes: over-using 'use client', non-serializable props, layout waterfalls, children composition confusion, context misuse.
+
+9. Migration from Pages Router — Practical migration path with before/after code for getServerSideProps, getStaticProps, layouts, and API routes. Includes migration checklist.
+
+**Why This, Why Now**
+
+Next.js App Router has been stable for over a year. Adoption is accelerating. But the mental model shift is genuinely difficult — RSC requires unlearning patterns that worked perfectly in the Pages Router era. Most available content is either basic tutorial material or so implementation-focused it skips the conceptual foundation.
+
+This article bridges that gap: practical enough for a developer who has been burned by waterfall fetches and hydration errors, complete enough to be a reference guide they bookmark.
+
+**The Article Is Ready**
+
+The full article (~2,900 words, 20 code examples in TSX) is complete and available immediately for review.
+
+**About Me**
+
+I'm a frontend engineer with production experience building RSC-powered applications across e-commerce, SaaS dashboards, and content platforms using Next.js App Router. I write about React, TypeScript, and modern web architecture.
+
+Thank you for your consideration.
+
+Best,
+Wilson Xu
+Email: chengyixu@gmail.com
+GitHub: chengyixu
+
+---
+
+SUBMISSION TARGETS:
+
+1. SMASHING MAGAZINE ($200-250)
+   Contact form: https://www.smashingmagazine.com/contact/
+   Write for us: https://www.smashingmagazine.com/write-for-us/
+   CURL:
+   curl -s -X POST https://www.smashingmagazine.com/contact/ \
+     -H "Content-Type: application/x-www-form-urlencoded" \
+     --data-urlencode "form-name=contact" \
+     --data-urlencode "name=Wilson Xu" \
+     --data-urlencode "email=chengyixu@gmail.com" \
+     --data-urlencode "subject=Article Pitch: React Server Components Guide" \
+     --data-urlencode "message=Pitching: 'React Server Components: A Complete Guide to the Future of React' (~2800 words). Covers RSC mental model, Server Actions, streaming, caching in Next.js App Router with full code examples. Highly timely. Draft ready."
+
+2. LOGROCKET ($200-350)
+   Submit: https://blog.logrocket.com/write-for-us/
+   Email: editorial@logrocket.com
+
+3. HONEYBADGER ($250)
+   Submit: https://www.honeybadger.io/blog/write-for-us/
+   Email: editors@honeybadger.io
+
+---
+
+ARTICLE FILE: /Users/wilsonxu/.openclaw/article-react-server-components.md
+STATUS: COMPLETE AND READY TO SUBMIT

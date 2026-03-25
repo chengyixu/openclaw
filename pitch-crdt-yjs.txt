@@ -1,0 +1,12 @@
+Subject: Article Pitch: Building Real-Time Collaborative Features with CRDTs and Yjs
+
+Hi Smashing Magazine editorial team,
+
+Real-time collaboration is one of the most requested features in modern web development, yet most tutorials treat it as magic — dropping in a Firebase listener and calling it done. The underlying technology that makes Notion, Figma, and Linear work without conflicts is a branch of distributed systems research called CRDTs (Conflict-free Replicated Data Types), and in 2026 it is finally accessible enough that every frontend developer should understand it. I have written a 2,500-word technical deep-dive that takes readers from the math behind CRDTs to a fully working collaborative text editor with live cursors and offline persistence.
+
+The article, "Building Real-Time Collaborative Features with CRDTs and Yjs," covers: why Operational Transformation (the Google Docs approach) is so hard to implement correctly and why CRDTs solve this more elegantly; a plain-English explanation of G-Counters, LWW-Registers, and OR-Sets with working JavaScript code; a step-by-step guide to building a collaborative rich text editor using Yjs and Tiptap; implementing the Awareness protocol for live cursor presence and online user indicators; persisting document state with Y-IndexedDB for offline-first support; and production considerations including scaling the WebSocket server with Hocuspocus and testing strategies for collaborative behavior. All five-plus code blocks are real, runnable code — not pseudocode. Readers will leave with a working implementation they can deploy.
+
+I am Wilson Xu, a software engineer with experience building distributed systems and developer tooling. I have published technical articles covering TypeScript, real-time systems, and modern web infrastructure, and I maintain several open-source npm tools used by thousands of developers. This topic sits at the intersection of distributed systems theory and practical frontend development — exactly the kind of deep-but-accessible content Smashing Magazine does best. The full draft is ready to share on request.
+
+Best,
+Wilson Xu

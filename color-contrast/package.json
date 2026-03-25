@@ -1,0 +1,16 @@
+{
+  "name": "color-contrast-cli",
+  "version": "1.0.0",
+  "description": "Check WCAG color contrast ratios from the CLI — input hex colors, get contrast ratio and AA/AAA grade",
+  "bin": {
+    "color-contrast": "./bin/cli.js"
+  },
+  "main": "./bin/cli.js",
+  "keywords": ["color", "contrast", "wcag", "accessibility", "a11y", "cli", "hex", "ratio", "aa", "aaa"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2"
+  }
+}

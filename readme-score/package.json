@@ -1,0 +1,51 @@
+{
+  "name": "readme-score-cli",
+  "version": "1.0.0",
+  "description": "Score any README.md for completeness and quality. Checks title, badges, install instructions, usage examples, API docs, contributing guide, license, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "readme-score": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "readme",
+    "score",
+    "quality",
+    "lint",
+    "documentation",
+    "markdown",
+    "cli",
+    "developer-tools",
+    "best-practices",
+    "readme-quality"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/readme-score-cli.git"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "cli-progress": "^3.12.0",
+    "marked": "^9.1.6"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.5",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

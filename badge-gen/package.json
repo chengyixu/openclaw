@@ -1,0 +1,23 @@
+{
+  "name": "badge-gen-cli",
+  "version": "1.0.0",
+  "description": "Generate shields.io badges for your README from package.json",
+  "type": "module",
+  "bin": {
+    "badge-gen": "bin/badge-gen.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^5.3.0"
+  },
+  "keywords": [
+    "badge",
+    "shields",
+    "readme",
+    "npm",
+    "github",
+    "cli"
+  ],
+  "author": "Wilson Xu <chengyixu@gmail.com>",
+  "license": "MIT"
+}

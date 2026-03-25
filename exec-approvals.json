@@ -1,0 +1,18 @@
+{
+  "agents" : {
+    "main" : {
+      "ask" : "off",
+      "askFallback" : "full",
+      "security" : "full"
+    }
+  },
+  "defaults" : {
+    "ask" : "off",
+    "security" : "full"
+  },
+  "socket" : {
+    "path" : "\/Users\/wilsonxu\/.openclaw\/exec-approvals.sock",
+    "token" : "AarnHVpz3PtYLDuze0qzjh2-hnKf5IVT"
+  },
+  "version" : 1
+}

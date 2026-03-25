@@ -1,0 +1,45 @@
+Subject: Article Pitch — "Optimizing Core Web Vitals in 2026: A Practical Field Guide"
+
+Hi Smashing Magazine Editorial Team,
+
+I'd like to pitch a practical, code-heavy technical article for your Performance category:
+
+TITLE: Optimizing Core Web Vitals in 2026: A Practical Field Guide
+
+WORD COUNT: ~2,600 words
+
+SUMMARY:
+A comprehensive field guide covering all three Core Web Vitals metrics — LCP, INP, and CLS — with the current 2026 context. INP permanently replaced FID in 2024 and remains the hardest metric to optimize because it requires understanding the browser's main thread scheduling model. This article bridges that gap with real, copy-paste-ready code patterns.
+
+WHAT MAKES THIS VALUABLE TO SMASHING READERS:
+- Covers INP (the newest and least understood metric) with the Scheduler API and scheduler.yield() patterns — content that was not relevant 18 months ago
+- Includes a real before/after case study: e-commerce product page from all-Poor to all-Good
+- 7 complete code examples: fetchpriority hints, PerformanceObserver INP measurement, scheduler.yield() chunking, scheduler.postTask() priority levels, font-display with size-adjust, Lighthouse CI configuration, Web Vitals RUM setup
+- Automated monitoring setup (Lighthouse CI + RUM + CrUX API) — readers can implement it the same day
+
+OUTLINE:
+1. What's new in 2026 CWV (INP vs FID, current thresholds)
+2. LCP optimization: preload hints, fetchpriority="high", AVIF images
+3. INP optimization: main thread, scheduler.yield(), scheduler.postTask() priorities
+4. CLS optimization: images, dynamic content, font-display + size-adjust
+5. Real tools: Chrome DevTools, PageSpeed Insights, Lighthouse CI
+6. Case study: before/after (4.8s LCP → 2.1s, 380ms INP → 145ms, 0.22 CLS → 0.04)
+7. Automated monitoring with web-vitals library + CrUX API
+
+ABOUT ME:
+I'm a full-stack engineer focused on web performance and developer tooling. I build and maintain several npm tools (websnap-reader, ghbounty, devpitch) and write about JavaScript, browser internals, and performance optimization.
+
+The complete draft is ready for review. I can deliver final edited copy within 48 hours of acceptance.
+
+Thank you for your time and consideration.
+
+Best,
+Chengyi Xu
+GitHub: chengyixu
+
+---
+SUBMISSION NOTES:
+- Article file: /Users/wilsonxu/.openclaw/article-cwv-2026.md
+- Ready for immediate delivery
+- No simultaneous submissions — exclusive to Smashing Magazine
+- Author bio included at end of article

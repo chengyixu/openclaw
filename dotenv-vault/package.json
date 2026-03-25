@@ -1,0 +1,37 @@
+{
+  "name": "@chengyixu/dotenv-vault-cli",
+  "version": "1.0.0",
+  "description": "Encrypted .env file management for teams. Encrypt, decrypt, diff, audit, and share .env files safely.",
+  "main": "dist/index.js",
+  "bin": {
+    "dotenv-vault": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "dotenv",
+    "vault",
+    "encrypt",
+    "decrypt",
+    "env",
+    "environment",
+    "secrets",
+    "security",
+    "teams",
+    "cli"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "files": [
+    "dist/**/*"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}

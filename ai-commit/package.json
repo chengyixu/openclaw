@@ -1,0 +1,36 @@
+{
+  "name": "@chengyixu/ai-commit-cli",
+  "version": "1.0.0",
+  "description": "Generate meaningful git commit messages using Claude AI from your staged diff",
+  "keywords": [
+    "git",
+    "commit",
+    "ai",
+    "claude",
+    "anthropic",
+    "cli",
+    "developer-tools"
+  ],
+  "bin": {
+    "ai-commit": "./bin/cli.js"
+  },
+  "main": "./bin/cli.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/ai-commit-cli"
+  },
+  "homepage": "https://github.com/chengyixu/ai-commit-cli#readme"
+}

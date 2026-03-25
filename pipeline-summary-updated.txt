@@ -1,0 +1,66 @@
+=== REVENUE PIPELINE AUDIT — 2026-03-22 (UPDATED by revenue-tracker) ===
+
+PIPELINE UPDATE
+---------------
+Active bounty pipeline:  $5,410 across 43 active proposals
+Conservative 30-day:     $200 (AsyncAPI PR #2054 merged)
+Realistic 30-day:        $669 (AsyncAPI + 1 Expensify win + 1 article + 1 Gumroad sale)
+npm weekly downloads:    108 (changelog-gen-cli dominates at 82/week)
+Total articles written:  247
+Gumroad products total:  6 (5 original + 1 new bundle created today)
+
+NEW GUMROAD PRODUCT CREATED 2026-03-22
+----------------------------------------
+Name:  Developer CLI Tools Bundle - 15+ npm Tools
+Price: $19
+ID:    edayh
+URL:   https://chengyi3.gumroad.com/l/edayh
+STATUS: Product shell created. Description needs to be added via Gumroad editor.
+        Navigate to: https://gumroad.com/products/edayh/edit
+
+ACTIVE BOUNTY PROPOSALS ($5,410 total)
+---------------------------------------
+Expensify (20 proposals @ $250 each = $5,000 potential):
+  - #85951, #85889, #85883, #85882, #85858, #85846, #85836, #85819 (8 proposals)
+  - #85904, #85817, #85805, #85799, #85779, #85778, #85769 + 5 more (12 proposals)
+  NOTE: Most will be LOST. Realistic win: 1-2 = $250-500
+
+AsyncAPI PR #2054 — $200 bounty — CI all passing, REVIEW_REQUIRED
+  URL: https://github.com/asyncapi/cli/pull/2054
+  STATUS: Best near-term earner ($200 when merged)
+
+Cal.com proposals: $450 total
+  - #5756 Proton Calendar: $200
+  - #16378 Guest rescheduling availability: $200
+  - #1985 BigBlueButton: $50
+
+Galaxy Community Writers (Node.js article): $60
+
+NPM TOOLS (20+ published)
+--------------------------
+Total weekly downloads: 108
+Top: changelog-gen-cli (82/week)
+Key packages: websnap-reader, ghbounty, devpitch, pricemon, repo-readme-gen,
+              yaml-validate-cli, cron-parser-cli, env-diff-cli, sql-fmt-cli,
+              mockapi-runner, http-assert-cli, deadlink-checker-cli,
+              css-audit-cli, changelog-gen-cli, json-schema-gen-cli,
+              api-diff-cli, @chengyixu/jwt-decode-cli
+
+ARTICLES
+--------
+247 written, 83 submissions logged
+Smashing pitches confirmed (HTTP 200): 7
+Draft.dev application: SUBMITTED 2026-03-20 (awaiting monthly review)
+Honeybadger: APPLIED 2026-03-22 ($500/article)
+Dev.to: 52+ published (free, for backlinks/authority)
+Hashnode: 3 published
+
+KEY NEXT ACTIONS
+-----------------
+1. AsyncAPI PR #2054 — ping again if no review in 48h (highest probability near-term $200)
+2. Complete Gumroad product edayh — add description + publish it
+3. Expensify — target NEW issues within 30 minutes of creation
+4. Check Honeybadger/Draft.dev email for responses
+5. Push npm tools visibility (HN, Reddit/r/node, Dev.to posts)
+
+Generated: 2026-03-22

@@ -1,0 +1,39 @@
+{
+  "name": "@chengyixu/hashfile-cli",
+  "version": "1.0.0",
+  "description": "Compute and verify file hashes from the terminal. Supports md5, sha1, sha256, sha512 with verify, compare, and directory hashing.",
+  "main": "dist/index.js",
+  "bin": {
+    "hashfile": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "hash",
+    "checksum",
+    "md5",
+    "sha256",
+    "sha512",
+    "sha1",
+    "verify",
+    "cli",
+    "file-hash",
+    "integrity"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/hashfile-cli"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.4.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "ghrepo-health",
+  "version": "1.0.0",
+  "description": "Check GitHub repository health: activity, issues, license, contributor stats",
+  "bin": {
+    "repo-health": "cli.js"
+  },
+  "keywords": [
+    "github",
+    "repository",
+    "health",
+    "cli",
+    "open-source",
+    "metrics"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/ghrepo-health.git"
+  }
+}

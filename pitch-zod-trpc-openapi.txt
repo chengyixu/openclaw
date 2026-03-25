@@ -1,0 +1,71 @@
+TO: Smashing Magazine Editorial Team
+SUBJECT: Article Pitch — "Type-Safe APIs with Zod, tRPC, and OpenAPI in 2026"
+
+Hi Smashing Magazine team,
+
+I'd like to pitch a technical deep-dive on building fully type-safe APIs using Zod, tRPC, and OpenAPI — a topic that's become central to modern TypeScript backend development in 2026.
+
+---
+
+ARTICLE TITLE:
+Type-Safe APIs with Zod, tRPC, and OpenAPI in 2026
+
+WORD COUNT: ~2,700 words
+
+---
+
+SUMMARY:
+
+Most TypeScript bugs live at the API boundary — where runtime data meets compile-time types. This article shows how to close that gap entirely using a combination of Zod (schema validation), tRPC (end-to-end type inference), and OpenAPI (interoperability with non-TypeScript consumers).
+
+The article covers:
+- Zod schema design patterns: composition, discriminated unions, transform pipelines, and coercion
+- tRPC router setup with typed middleware, context narrowing, and input/output validation
+- OpenAPI spec generation directly from Zod schemas using @asteasolutions/zod-to-openapi
+- Runtime validation patterns at every system boundary (HTTP, DB responses, env vars, external APIs)
+- Structured error handling: from ZodError to client-friendly field-level messages
+
+---
+
+WHO THIS IS FOR:
+
+Intermediate-to-senior TypeScript developers building backend APIs, full-stack developers using Next.js or Remix, and teams looking to eliminate an entire class of runtime bugs. The patterns apply whether you're building a new greenfield service or hardening an existing one.
+
+---
+
+WHAT MAKES THIS ARTICLE DIFFERENT:
+
+Most Zod/tRPC tutorials stop at "here's how it works." This article explains why each pattern matters — the specific failure mode it prevents — and shows production-grade code, not toy examples. The OpenAPI integration section in particular is underserved in existing content: there are very few resources that show how to generate a living OpenAPI spec from your existing Zod schemas without maintaining it by hand.
+
+---
+
+CODE EXAMPLES INCLUDED (5):
+
+1. Zod schema composition with discriminated unions and coercion
+2. Full tRPC router with public/protected procedures and pagination
+3. OpenAPI document generation from Zod schemas using the registry pattern
+4. Runtime validation at all system boundaries (webhooks, env vars, external APIs)
+5. End-to-end error handling from ZodError through tRPC errorFormatter to React form fields
+
+All examples use current library versions: Zod 3.x, tRPC 11.x, TypeScript 5.4+.
+
+---
+
+ARTICLE STATUS:
+
+The article is complete and ready for editorial review. I can provide it immediately upon interest.
+
+---
+
+ABOUT THE AUTHOR:
+
+Experienced TypeScript developer with a focus on API design, developer tooling, and type system patterns. Published on Dev.to and other platforms covering Node.js, TypeScript, and full-stack development.
+
+---
+
+I believe this fits well with Smashing Magazine's technical audience and complements your existing TypeScript and backend coverage. Happy to adjust scope, depth, or focus based on your editorial needs.
+
+Thank you for your consideration.
+
+Best regards,
+Wilson Xu

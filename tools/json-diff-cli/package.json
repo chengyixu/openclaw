@@ -1,0 +1,22 @@
+{
+  "name": "@chengyixu/json-diff-cli",
+  "version": "1.0.1",
+  "description": "Show a clear diff between two JSON files — added, removed, and changed keys highlighted. Zero dependencies.",
+  "main": "index.js",
+  "bin": {
+    "json-diff-cli": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": ["json", "diff", "compare", "cli", "devtools"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/json-diff-cli"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

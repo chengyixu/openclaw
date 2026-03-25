@@ -1,0 +1,39 @@
+{
+  "name": "envcheck-cli",
+  "version": "1.0.0",
+  "description": "Security audit tool for .env files - detect exposed secrets before they leak",
+  "main": "index.js",
+  "bin": {
+    "envcheck": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": [
+    "env",
+    "security",
+    "secrets",
+    "audit",
+    "dotenv",
+    "cli",
+    "api-keys",
+    "devops",
+    "infosec",
+    "secrets-detection",
+    "gitignore",
+    "ci"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/envcheck-cli"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

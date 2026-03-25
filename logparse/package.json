@@ -1,0 +1,41 @@
+{
+  "name": "logparse-cli",
+  "version": "1.0.0",
+  "description": "Parse, filter, and analyze log files from the terminal. Supports Apache, Nginx, JSON, and syslog formats with auto-detection, regex search, statistics, and colorized output.",
+  "main": "dist/index.js",
+  "bin": {
+    "logparse": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "log",
+    "parser",
+    "cli",
+    "apache",
+    "nginx",
+    "syslog",
+    "json",
+    "filter",
+    "analyze",
+    "tail",
+    "grep",
+    "statistics"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/logparse-cli"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}

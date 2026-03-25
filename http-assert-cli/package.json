@@ -1,0 +1,30 @@
+{
+  "name": "http-assert-cli",
+  "version": "1.0.0",
+  "description": "Lightweight HTTP endpoint testing from the terminal. Assert status codes, JSON fields, and headers.",
+  "main": "index.js",
+  "bin": {
+    "http-assert": "index.js"
+  },
+  "keywords": [
+    "http",
+    "testing",
+    "api",
+    "cli",
+    "curl-alternative",
+    "assert",
+    "endpoint",
+    "rest",
+    "json",
+    "health-check"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/http-assert-cli.git"
+  }
+}

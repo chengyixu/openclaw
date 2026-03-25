@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "exa": {
+      "baseUrl": "https://mcp.exa.ai/mcp"
+    },
+    "douyin": {
+      "baseUrl": "http://localhost:18070/mcp"
+    },
+    "linkedin": {
+      "baseUrl": "http://localhost:3000/mcp"
+    },
+    "bosszp": {
+      "baseUrl": "http://localhost:8000/mcp"
+    }
+  },
+  "imports": []
+}

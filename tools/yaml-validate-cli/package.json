@@ -1,0 +1,22 @@
+{
+  "name": "yaml-validate-cli",
+  "version": "1.0.1",
+  "description": "Validate YAML files from the command line with detailed error reporting",
+  "main": "index.js",
+  "bin": {
+    "yaml-validate": "cli.js"
+  },
+  "scripts": {
+    "test": "node cli.js --help"
+  },
+  "keywords": [
+    "yaml",
+    "validate",
+    "cli",
+    "lint",
+    "devops"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "dependencies": {}
+}

@@ -1,0 +1,42 @@
+{
+  "name": "@chengyixu/license-checker-tool",
+  "version": "1.0.0",
+  "description": "Audit npm dependency licenses for compliance. Scan, filter, group, and enforce license policies in your projects.",
+  "main": "dist/index.js",
+  "bin": {
+    "license-checker": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "license",
+    "checker",
+    "audit",
+    "compliance",
+    "npm",
+    "dependencies",
+    "cli",
+    "license-checker",
+    "oss",
+    "open-source"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/license-checker-tool"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

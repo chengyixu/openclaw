@@ -1,0 +1,40 @@
+{
+  "name": "@chengyixu/procmon-cli",
+  "version": "1.0.0",
+  "description": "Monitor running processes and resource usage from the command line",
+  "main": "dist/index.js",
+  "bin": {
+    "procmon": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "process",
+    "monitor",
+    "cpu",
+    "memory",
+    "port",
+    "kill",
+    "cli",
+    "devtools",
+    "sysadmin"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/procmon-cli"
+  }
+}

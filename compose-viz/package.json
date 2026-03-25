@@ -1,0 +1,47 @@
+{
+  "name": "@chengyixu/compose-viz-cli",
+  "version": "1.0.0",
+  "description": "Visualize Docker Compose files in the terminal with ASCII trees, colored tables, diffs, and Mermaid export",
+  "main": "dist/index.js",
+  "bin": {
+    "compose-viz": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "docker",
+    "docker-compose",
+    "compose",
+    "visualize",
+    "ascii",
+    "tree",
+    "mermaid",
+    "diff",
+    "cli",
+    "terminal"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/compose-viz-cli.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

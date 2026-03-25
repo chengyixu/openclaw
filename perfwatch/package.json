@@ -1,0 +1,39 @@
+{
+  "name": "perfwatch-cli",
+  "version": "1.0.2",
+  "description": "Monitor web performance from your terminal — Lighthouse audits, Core Web Vitals tracking, trend analysis, and CI/CD integration",
+  "type": "module",
+  "bin": {
+    "perfwatch": "bin/perfwatch.js"
+  },
+  "keywords": [
+    "lighthouse",
+    "performance",
+    "web-vitals",
+    "core-web-vitals",
+    "cli",
+    "monitoring",
+    "audit",
+    "lcp",
+    "cls",
+    "fcp",
+    "ttfb",
+    "speed"
+  ],
+  "author": "Wilson Xu <chengyixu@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/perfwatch.git"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "chrome-launcher": "^1.1.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "lighthouse": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

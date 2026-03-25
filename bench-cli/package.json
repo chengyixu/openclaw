@@ -1,0 +1,37 @@
+{
+  "name": "@chengyixu/bench-cli",
+  "version": "1.0.0",
+  "description": "Simple HTTP benchmarking tool \u2014 run N requests and report p50/p95/p99 latency stats",
+  "keywords": [
+    "benchmark",
+    "http",
+    "performance",
+    "latency",
+    "p99",
+    "load-test",
+    "cli",
+    "developer-tools"
+  ],
+  "bin": {
+    "bench": "./bin/cli.js"
+  },
+  "main": "./bin/cli.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/bench-cli"
+  },
+  "homepage": "https://github.com/chengyixu/bench-cli#readme"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "watchlog-cli",
+  "version": "1.0.0",
+  "description": "Tail log files with syntax highlighting, grep filtering, and log-level filtering",
+  "main": "bin/cli.js",
+  "bin": {
+    "watchlog": "bin/cli.js",
+    "watchlog-cli": "bin/cli.js"
+  },
+  "keywords": [
+    "log",
+    "tail",
+    "watch",
+    "highlight",
+    "filter",
+    "grep",
+    "cli",
+    "devtools",
+    "debugging"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/watchlog-cli"
+  },
+  "homepage": "https://github.com/chengyixu/watchlog-cli#readme",
+  "files": [
+    "bin"
+  ]
+}

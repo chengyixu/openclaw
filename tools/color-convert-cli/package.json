@@ -1,0 +1,18 @@
+{
+  "name": "color-convert-cli",
+  "version": "1.0.0",
+  "description": "Convert colors between hex, rgb, hsl, and named CSS colors",
+  "main": "index.js",
+  "bin": {
+    "color-convert-cli": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": ["color", "convert", "hex", "rgb", "hsl", "css", "cli"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

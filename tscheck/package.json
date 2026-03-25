@@ -1,0 +1,43 @@
+{
+  "name": "@chengyixu/tscheck-cli",
+  "version": "1.0.0",
+  "description": "Quick TypeScript project health checker — check strict mode, unused exports, any usage, import cycles, type coverage, missing return types, and get an overall health grade.",
+  "main": "dist/index.js",
+  "bin": {
+    "tscheck": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "typescript",
+    "linter",
+    "health",
+    "checker",
+    "cli",
+    "type-coverage",
+    "unused-exports",
+    "import-cycles",
+    "tsconfig"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^5.4.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/tscheck-cli"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "bundle-size-cli",
+  "version": "1.0.1",
+  "description": "Analyze JavaScript bundle sizes with gzip/brotli compression stats and size budgets",
+  "main": "cli.js",
+  "bin": {
+    "bundle-size": "cli.js",
+    "bsize": "cli.js"
+  },
+  "keywords": [
+    "bundle",
+    "size",
+    "cli",
+    "webpack",
+    "vite",
+    "javascript",
+    "performance",
+    "gzip"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "pricemon",
+  "version": "1.0.0",
+  "description": "Monitor prices on any website and get alerts on changes. Uses Chrome CDP for JS-rendered pages.",
+  "main": "dist/index.js",
+  "bin": {
+    "pricemon": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "price",
+    "monitor",
+    "tracker",
+    "alert",
+    "cdp",
+    "chrome",
+    "scraper",
+    "cli"
+  ],
+  "author": "wilsonxu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "chrome-launcher": "^1.1.2",
+    "chrome-remote-interface": "^0.33.2",
+    "commander": "^12.1.0",
+    "node-notifier": "^10.0.1",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/chrome-remote-interface": "^0.31.14",
+    "@types/node": "^20.14.0",
+    "@types/node-notifier": "^8.0.5",
+    "typescript": "^5.5.0"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

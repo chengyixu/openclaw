@@ -1,0 +1,44 @@
+diff --git a/src/utils/generate/registry.ts b/src/utils/generate/registry.ts
+index abc1234..def5678 100644
+--- a/src/utils/generate/registry.ts
++++ b/src/utils/generate/registry.ts
+@@ -1,3 +1,5 @@
++const REGISTRY_TIMEOUT_MS = 5000;
++
+ export function registryURLParser(input?: string) {
+   if (!input) { return; }
+   const isURL = /^https?:/;
+@@ -8,12 +10,27 @@ export function registryURLParser(input?: string) {
+
+ export async function registryValidation(registryUrl?: string, registryAuth?: string, registryToken?: string) {
+   if (!registryUrl) { return; }
++
++  const controller = new AbortController();
++  const timeoutId = setTimeout(() => controller.abort(), REGISTRY_TIMEOUT_MS);
++
+   try {
+-    const response = await fetch(registryUrl as string);
++    const response = await fetch(registryUrl, {
++      method: 'HEAD',
++      signal: controller.signal,
++    });
++
+     if (response.status === 401 && !registryAuth && !registryToken) {
+       throw new Error('You Need to pass either registryAuth in username:password encoded in Base64 or need to pass registryToken');
+     }
+-  } catch {
+-    throw new Error(`Can't fetch registryURL: ${registryUrl}`);
++  } catch (err: unknown) {
++    if (err instanceof Error && err.name === 'AbortError') {
++      throw new Error(
++        `Registry URL '${registryUrl}' is unreachable (timed out after ${REGISTRY_TIMEOUT_MS / 1000}s). Please verify the URL is correct and the registry is accessible.`
++      );
++    }
++    if (err instanceof Error && err.message.includes('registryAuth')) {
++      throw err;
++    }
++    throw new Error(`Can't reach registry at '${registryUrl}'. Please check the URL and your network connection.`);
++  } finally {
++    clearTimeout(timeoutId);
+   }
+ }

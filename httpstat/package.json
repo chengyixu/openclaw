@@ -1,0 +1,42 @@
+{
+  "name": "@chengyixu/httpstat-cli",
+  "version": "1.0.0",
+  "description": "Visualize HTTP request timing like curl but prettier - waterfall charts, timing breakdowns, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "httpstat": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "http",
+    "curl",
+    "timing",
+    "performance",
+    "network",
+    "cli",
+    "waterfall",
+    "dns",
+    "tls",
+    "latency",
+    "benchmark"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/httpstat-cli"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}

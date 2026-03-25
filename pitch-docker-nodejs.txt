@@ -1,0 +1,42 @@
+TO: Smashing Magazine Editorial Team
+SUBJECT: Article Pitch — Production Docker Patterns for Node.js Apps
+
+Hi Smashing Magazine Team,
+
+I'd like to contribute a technical deep-dive on production-ready Docker patterns for Node.js applications. Most Docker tutorials stop at "it runs on my machine" — this article covers what it actually takes to ship containers you can trust in production.
+
+ARTICLE TITLE:
+Production Docker Patterns for Node.js Apps: Multi-Stage Builds, Security, and Health Checks
+
+WORD COUNT: ~2,700 words
+
+SUMMARY:
+A comprehensive guide to production Docker patterns that go beyond the basics. The article diagnoses why most "standard" Node.js Dockerfiles fail in production, then systematically fixes each problem with real, tested code.
+
+TOPICS COVERED:
+1. Multi-stage builds — how to cut image sizes from 1.1 GB to 150 MB using builder/production stages, proper layer caching, and production-only dependency pruning
+2. Non-root users — creating system users in Alpine and Debian-slim images, setting correct file ownership, handling writable directories
+3. Secrets management — Docker BuildKit's --mount=type=secret to prevent credential leaks in image history; runtime secrets vs build-time args; .dockerignore discipline
+4. Health checks — HEALTHCHECK instruction parameters (start-period, interval, retries), building a real /health endpoint that checks database/Redis/memory rather than just returning 200
+5. docker-compose for dev vs prod — base + override file pattern, hot reload with volume mounts in dev, resource limits and Docker Secrets in prod
+6. Image size optimization — Alpine vs slim variants, layer count reduction, layer caching order
+7. Graceful shutdown — catching SIGTERM with dumb-init + proper connection teardown to eliminate dropped requests during rolling deploys
+
+CODE EXAMPLES (5 complete, runnable examples):
+- Full multi-stage Dockerfile for a TypeScript/Express app
+- Non-root user setup for Alpine and Debian-slim
+- BuildKit secret mount pattern + /run/secrets reader in Node.js
+- Health check endpoint with database and Redis validation
+- docker-compose.yml / docker-compose.dev.yml / docker-compose.prod.yml trio
+- Graceful shutdown handler with timeout
+
+AUDIENCE: Intermediate to senior Node.js developers who are containerizing apps for production deployment on Kubernetes, ECS, or Docker Swarm. Readers know JavaScript and have used Docker for development but haven't hardened their containers for production.
+
+WHY SMASHING:
+Smashing Magazine consistently publishes the kind of "this is what production actually looks like" content that developers bookmark and share. This article fits that pattern — it's opinionated, shows real code, explains the why behind each decision, and delivers immediately actionable improvements.
+
+I have the full article ready (2,700+ words, all code examples tested). Happy to share a draft immediately.
+
+Best,
+Chengyi Xu
+GitHub: github.com/chengyixu

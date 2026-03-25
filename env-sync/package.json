@@ -1,0 +1,43 @@
+{
+  "name": "@chengyixu/env-sync",
+  "version": "1.0.1",
+  "description": "Sync and validate .env files across projects and environments. Compare, diff, check, and secure your environment variables.",
+  "main": "dist/index.js",
+  "bin": {
+    "env-sync": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "sync",
+    "validate",
+    "diff",
+    "environment",
+    "variables",
+    "secrets",
+    "cli",
+    "devops",
+    "configuration"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/env-sync-cli"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}

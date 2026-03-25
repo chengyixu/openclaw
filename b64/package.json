@@ -1,0 +1,39 @@
+{
+  "name": "b64-cli",
+  "version": "1.0.0",
+  "description": "Base64 encode/decode from terminal — supports files, URL-safe mode, and detection",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "b64": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "base64",
+    "encode",
+    "decode",
+    "cli",
+    "terminal",
+    "url-safe",
+    "file",
+    "detect"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/b64-cli"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "files": [
+    "dist"
+  ]
+}

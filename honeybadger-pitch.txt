@@ -1,0 +1,29 @@
+To: write-for-us+92ef90c@honeybadger.io
+From: chengyixu@gmail.com
+Subject: Author Application - Node.js & DevOps Technical Articles
+
+Hi Josh and team,
+
+I came across your write-for-us page and would love to contribute to Honeybadger's developer blog. I'm Wilson Xu, a software engineer with 6+ years of experience in Node.js, DevOps, and backend development.
+
+A bit about me:
+- Published 50+ technical articles on topics like distributed tracing, Docker, PostgreSQL, and Kubernetes
+- Work daily with Node.js, TypeScript, and cloud infrastructure
+- GitHub: https://github.com/chengyixu
+- Writing samples: https://dev.to/chengyixu
+
+I'd like to pitch two articles:
+
+1. **PostgreSQL Performance Tuning: 15 Techniques for Production**
+   Covering EXPLAIN ANALYZE, index strategies (B-tree vs GIN vs BRIN), connection pooling with PgBouncer, partitioning, vacuum tuning, and query plan caching. Targeted at developers running PostgreSQL in production who need to move beyond "add an index."
+
+2. **Docker Multi-Stage Builds: Optimize Your Container Images**
+   A practical guide to reducing Docker image sizes by 80%+ using multi-stage builds, layer caching strategies, distroless base images, and BuildKit secrets. Includes real before/after examples with Node.js apps.
+
+I write in a clear, direct style aimed at helping developers understand how things actually work under the hood — which aligns with Honeybadger's approach.
+
+Happy to share full outlines or drafts. Looking forward to the possibility of working together!
+
+Best,
+Wilson Xu
+chengyixu@gmail.com

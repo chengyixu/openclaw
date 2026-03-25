@@ -1,0 +1,52 @@
+{
+  "name": "@chengyixu/tsconfig-init-cli",
+  "version": "1.0.0",
+  "description": "Generate optimized tsconfig.json files for any project type with presets, validation, and smart detection",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "tsconfig-init": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "tsconfig",
+    "typescript",
+    "config",
+    "generator",
+    "cli",
+    "preset",
+    "react",
+    "node",
+    "next",
+    "library",
+    "monorepo",
+    "deno",
+    "bun",
+    "validator"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "inquirer": "^9.2.23",
+    "diff": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/diff": "^5.2.1",
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/tsconfig-init-cli"
+  }
+}

@@ -1,0 +1,11 @@
+import { PackageSummary, CompareResult, VulnReport, SizeReport, LicenseReport, Alternative, BatchResult } from './analyzer';
+import { SecurityReport } from './security';
+export type OutputFormat = 'table' | 'json' | 'markdown';
+export declare function formatPackageInfo(pkg: PackageSummary, format: OutputFormat): string;
+export declare function formatCompare(result: CompareResult, format: OutputFormat): string;
+export declare function formatAudit(report: VulnReport, format: OutputFormat): string;
+export declare function formatSecurityReport(report: SecurityReport, format: OutputFormat): string;
+export declare function formatSize(report: SizeReport, format: OutputFormat): string;
+export declare function formatLicenses(report: LicenseReport, format: OutputFormat): string;
+export declare function formatAlternatives(name: string, alts: Alternative[], format: OutputFormat): string;
+export declare function formatBatch(results: BatchResult[], format: OutputFormat): string;

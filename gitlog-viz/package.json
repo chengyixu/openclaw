@@ -1,0 +1,39 @@
+{
+  "name": "@chengyixu/gitlog-viz-cli",
+  "version": "1.0.0",
+  "description": "Beautiful git log visualization in the terminal — colored graphs, stats, heatmaps, timelines, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "gitlog-viz": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git",
+    "log",
+    "visualization",
+    "terminal",
+    "cli",
+    "graph",
+    "stats",
+    "heatmap",
+    "timeline",
+    "branches"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.37",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.4",
+    "commander": "^12.1.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

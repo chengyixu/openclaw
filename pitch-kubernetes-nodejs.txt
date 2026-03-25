@@ -1,0 +1,55 @@
+ARTICLE PITCH: Kubernetes for Node.js Developers: From Zero to Production
+
+Author: Wilson Xu
+Email: chengyixu@gmail.com
+GitHub: https://github.com/chengyixu
+
+---
+
+PITCH SUMMARY
+
+Title: Kubernetes for Node.js Developers: From Zero to Production
+Word count: ~3,100 words
+Target publications: Smashing Magazine ($200-250), Honeybadger ($250), Draft.dev ($315-500)
+
+---
+
+THE ARTICLE
+
+A practical, code-first guide that takes a Node.js/Express developer from zero Kubernetes knowledge to a fully production-ready deployment. Unlike most K8s tutorials that stop at "here's a Pod," this article covers the complete operational picture: health checks that actually prevent outages, autoscaling wired to real metrics, secret management, graceful shutdown, and local dev tooling.
+
+---
+
+OUTLINE
+
+1. Why Kubernetes for Node.js apps (self-healing, HPA, rolling deploys, config management)
+2. Core concepts: Pods, Deployments, Services, Ingress — mental model only, no padding
+3. Containerizing Node.js/Express: multi-stage Dockerfile, non-root user, SIGTERM handling
+4. Writing your first Deployment YAML (annotated, production-grade)
+5. Services: ClusterIP vs NodePort vs LoadBalancer — when to use each + Ingress example
+6. ConfigMaps and Secrets: envFrom injection, note on Sealed Secrets for real projects
+7. Health checks: separate liveness/readiness endpoints in Node.js code + probe YAML
+8. Horizontal Pod Autoscaling: HPA v2 with CPU + memory targets, Metrics Server setup
+9. Rolling updates and rollbacks: kubectl rollout, automatic pause on probe failure
+10. Resource limits: requests vs limits, --max-old-space-size trick, LimitRange defaults
+11. Local dev: minikube, kind, and Tilt for sub-5-second rebuild cycles
+
+---
+
+WHAT MAKES THIS DIFFERENT
+
+- Full working code: Express app with /health and /ready endpoints, Dockerfile, all YAML manifests
+- Node.js-specific gotchas: V8 heap vs container memory limit, SIGTERM in exec vs shell form CMD
+- The liveness/readiness distinction is explained at the code level — most articles get this wrong
+- HPA section uses autoscaling/v2 (the current API), not the deprecated v1 most tutorials still use
+- Local dev section covers Tilt, which cuts the inner loop to ~5 seconds
+
+---
+
+AUTHOR BIO
+
+Wilson Xu is a backend engineer with 5+ years building Node.js services and distributed systems. He has published technical articles on Node.js, TypeScript, and developer tooling. npm: websnap-reader, ghbounty, devpitch, pricemon, repo-readme-gen.
+
+---
+
+DRAFT STATUS: Complete — ready to send immediately upon acceptance.

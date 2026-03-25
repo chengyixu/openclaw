@@ -1,0 +1,19 @@
+{
+  "name": "http-assert-cli",
+  "version": "1.0.1",
+  "description": "Test HTTP endpoints with assertions from the command line",
+  "bin": {
+    "http-assert": "cli.js"
+  },
+  "keywords": [
+    "http",
+    "test",
+    "assert",
+    "api",
+    "cli",
+    "monitoring",
+    "curl"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT"
+}

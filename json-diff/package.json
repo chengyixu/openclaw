@@ -1,0 +1,48 @@
+{
+  "name": "@chengyixu/json-diff",
+  "version": "1.1.0",
+  "description": "Compare JSON files with beautiful structural diffs — color-coded output, JSON Patch (RFC 6902), unified diff, JSONL support, and streaming parser",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "jsondiff": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "json",
+    "diff",
+    "compare",
+    "cli",
+    "structural-diff",
+    "json-compare",
+    "json-patch",
+    "rfc6902",
+    "unified-diff",
+    "jsonl",
+    "developer-tools",
+    "devtools",
+    "configuration",
+    "config-diff",
+    "streaming"
+  ],
+  "author": "Wilson Xu <chengyixu@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/jsondiff-cli.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@chengyixu/yaml-lint-cli",
+  "version": "1.0.1",
+  "description": "Lint and validate YAML files from the command line. Zero dependencies.",
+  "main": "index.js",
+  "bin": {
+    "yaml-lint-cli": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --help"
+  },
+  "keywords": ["yaml", "lint", "validate", "cli", "devtools"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/yaml-lint-cli"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

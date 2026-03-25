@@ -1,0 +1,41 @@
+{
+  "name": "@chengyixu/gitpr-cli",
+  "version": "1.0.0",
+  "description": "Streamline GitHub PR workflow from the terminal. Create, list, review, checkout, merge PRs with ease.",
+  "main": "dist/index.js",
+  "bin": {
+    "gitpr": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "github",
+    "pull-request",
+    "pr",
+    "cli",
+    "git",
+    "workflow",
+    "gh",
+    "merge",
+    "review",
+    "code-review"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/gitpr-cli"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "@chengyixu/api-mock-dev",
+  "version": "2.0.0",
+  "description": "Record real API responses and replay them as a mock server. Proxy, save, edit, diff, and generate TypeScript types from API recordings.",
+  "main": "dist/index.js",
+  "bin": {
+    "api-mock": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "api",
+    "mock",
+    "record",
+    "replay",
+    "proxy",
+    "testing",
+    "cli",
+    "typescript",
+    "mock-server",
+    "api-testing"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/api-mock-cli"
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

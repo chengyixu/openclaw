@@ -1,0 +1,36 @@
+{
+  "name": "ghprofile-stats",
+  "version": "1.2.0",
+  "description": "GitHub profile and repository statistics analyzer - beautiful CLI dashboard for any GitHub user",
+  "main": "dist/index.js",
+  "bin": {
+    "ghstats": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "github",
+    "stats",
+    "profile",
+    "cli",
+    "analytics",
+    "repository",
+    "dashboard",
+    "developer",
+    "portfolio"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

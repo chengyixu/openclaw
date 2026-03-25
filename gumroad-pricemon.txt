@@ -1,0 +1,9 @@
+TITLE: pricemon - Monitor Any Website Price Change from the Command Line
+PRICE: $9
+DESCRIPTION:
+pricemon is a CLI price monitoring tool that watches any URL for price changes and notifies you when the value drops. Instead of repeatedly checking Amazon, Newegg, or any e-commerce site manually, you define a CSS selector and a target price, and pricemon handles the rest — running on a schedule and alerting you via desktop notification or webhook.
+
+Features include multi-URL monitoring with a single config file, CSS selector-based price extraction, configurable check intervals (hourly, daily, custom cron), webhook support for Slack and Discord notifications, price history logging with JSON output, and headless browser support for JavaScript-rendered pages. Works with any website, not just major retailers.
+
+Developers, deal hunters, and procurement teams use pricemon to automate price tracking for hardware components, SaaS tools, API credits, and more. Set it up once with a cron job and never overpay again.
+TAGS: cli, npm, developer-tools, productivity, price-tracking, automation, web-scraping

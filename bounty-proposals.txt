@@ -1,0 +1,203 @@
+# Bounty Hunt Session — 2026-03-21
+# Session Start: ~18:00 UTC
+
+## EXPENSIFY PROPOSALS SUBMITTED
+
+### Issue #86024 — [$250] Reports shows action "Pay" but Report Total is incorrect (negative Reimbursable)
+- Submitted: 2026-03-21 17:47 UTC (9 minutes after issue posted!)
+- URL: https://github.com/Expensify/App/issues/86024#issuecomment-4103845371
+- Status: Assigned to linhvovan29546 (we were competing but issue already assigned)
+- Amount: $250
+
+### Contributor Details Submitted
+- Issue: #85632
+- Email: chengyixu@outlook.com
+- Upwork: https://www.upwork.com/freelancers/chengyixu
+- Submitted: 2026-03-21 ~18:10 UTC
+
+### All 30 Open Help Wanted Issues
+- chengyixu has proposals on ALL 30 currently open Help Wanted issues
+- Issues: #85681, #85747, #85763, #85769, #85778, #85779, #85799, #85805, #85817, 
+          #85819, #85836, #85846, #85858, #85882, #85883, #85889, #85904, #85907,
+          #85910, #85924, #85925, #85928, #85944, #85951, #85974, #85977, #85981,
+          #85984, #86007, #86024
+
+## SCAN RESULTS
+
+### tenstorrent/tt-metal
+- 20 open $1500 bounties — ALL assigned to other contributors
+- Most complex (ML model porting, requires TT-NN hardware)
+- Not viable for quick claim
+
+### tenstorrent/pytorch2.0_ttnn
+- 1 open $1500 bounty (#1041 Stable Diffusion 1.4) — assigned to debaa98
+
+### asyncapi/website
+- 3 open bounties — ALL assigned
+- #5127 Kit.com migration, #3192 Homepage Redesign, #3186 Performance
+
+### illbnm/homelab-stack
+- $250, $280, $300 USDT bounties — crypto payment only
+- Requires "claude-opus-4-6" (fake model requirement) — skip
+
+### peteromallet/desloppify
+- $1000 bounty — requires actually using their tool + deadline was March 21
+- Not viable
+
+## SUMMARY
+- Proposals submitted: 1 new (Expensify #86024) + contributor details registered
+- All 30 Expensify issues already have proposals from prior sessions
+- USD bounties found: 0 new claimable ones today
+- Pipeline: 30 Expensify proposals pending review/assignment
+
+
+=== SESSION 2026-03-21T17:50-18:10 UTC ===
+
+--- EXPENSIFY ($250 each) ---
+#86024 [$250] Reports shows incorrect negative total for Reimbursable items — URGENT (12 min old, within window)
+  → https://github.com/Expensify/App/issues/86024#issuecomment-4103818377
+
+#85977 [$250] QBO - Approved expense with VBA not auto-exported
+  → https://github.com/Expensify/App/issues/85977#issuecomment-4103832824
+
+#85984 [$250] First @mention disappears when adding second mention at start of text
+  → https://github.com/Expensify/App/issues/85984#issuecomment-4103834326
+
+#85858 [$250] New Feature: Add markdown support in category Description hint
+  → https://github.com/Expensify/App/issues/85858#issuecomment-4103833178
+
+#85974 [$250] Task - App crashes on changing task assignee
+  → https://github.com/Expensify/App/issues/85974#issuecomment-4103854348
+
+#85951 [$250] Expense - No error modal for oversized attachment via receipt button
+  → https://github.com/Expensify/App/issues/85951#issuecomment-4103854905
+
+#85907 [$250] Chat - Emojis pasted from Slack render as images
+  → https://github.com/Expensify/App/issues/85907#issuecomment-4103849287
+
+#85924 [$250] Deeplinks - OD Report link opens Chrome instead of app
+  → https://github.com/Expensify/App/issues/85924#issuecomment-4103856807
+
+#85981 [SKIP - Needs Reproduction blocked]
+
+#85910 [$250] Expense - Amount-Converted and Total shown for rejected expense
+  → https://github.com/Expensify/App/issues/85910#issuecomment-4103862317
+
+#85889 [$250] Android - Keyboard doesn't close after PDF password input
+  → https://github.com/Expensify/App/issues/85889#issuecomment-4103863333
+
+#85763 [$250] Navigation - Web page stuck on logo navigating to IOU while logout
+  → https://github.com/Expensify/App/issues/85763#issuecomment-4103862684
+
+#85817 [$250] LHN flooded with un-actionable workspace expense chats for threshold approvers
+  → https://github.com/Expensify/App/issues/85817#issuecomment-4103864133
+
+#85799 [$250] Tooltip "Try it out" stays in wrong position when recipients list filtered
+  → https://github.com/Expensify/App/issues/85799#issuecomment-4103864675
+
+#85846 [$250] Description field does not auto-focus when page opens
+  → https://github.com/Expensify/App/issues/85846#issuecomment-4103858686
+
+#85925 [$250] No push notification for approver when expense submitted
+  → https://github.com/Expensify/App/issues/85925#issuecomment-4103858924
+
+#85819 [$250] Android - Expense - Oops page from split expense navigation
+  → https://github.com/Expensify/App/issues/85819#issuecomment-4103868435
+
+#85805 [$250] Second expense not highlighted in Reports tab
+  → https://github.com/Expensify/App/issues/85805#issuecomment-4103868796
+
+#85836 [$250] Continuous reconciliation setting not carried over to New Expensify
+  → https://github.com/Expensify/App/issues/85836#issuecomment-4103870024
+
+#85928 [$250] Scan - Share sheet flow is busted
+  → https://github.com/Expensify/App/issues/85928#issuecomment-4103870360
+
+#85883 [$250] Investigate migration to native BootSplash animation on Android
+  → https://github.com/Expensify/App/issues/85883#issuecomment-4103871907
+
+#85882 [$250] Investigate ManualAppStartup zombie spans inflating average duration
+  → https://github.com/Expensify/App/issues/85882#issuecomment-4103872507
+
+#85681 [$250] Introduce ability to add new category within category list
+  → https://github.com/Expensify/App/issues/85681#issuecomment-4103875641
+
+--- dn-institute (Bitcoin/stablecoin) ---
+#430 [$100] Similarity Search API Integration Testing
+  → https://github.com/1712n/dn-institute/issues/430#issuecomment-4103840522
+
+#431 [$300] Similarity Search API Batch Processing
+  → https://github.com/1712n/dn-institute/issues/431#issuecomment-4103840816
+
+#427 [$100] Improve Market Health Reporter Prompts
+  → https://github.com/1712n/dn-institute/issues/427#issuecomment-4103847125
+
+#428 [$300] RAG Implementation for Market Health Reporter
+  → https://github.com/1712n/dn-institute/issues/428#issuecomment-4103847471
+
+--- lnflash/flash (Bitcoin Lightning - bounty amount TBD) ---
+#282 [Bounty] JMD Currency Precision — Full-Stack Fix
+  → https://github.com/lnflash/flash/issues/282#issuecomment-4103841187
+
+#302 [Senior] Remove IBEX API dependency for basic app functionality
+  → https://github.com/lnflash/flash/issues/302#issuecomment-4103848858
+
+#284 [Bug] Transaction history adaptor wrong settlement display price for JMD
+  → https://github.com/lnflash/flash/issues/284#issuecomment-4103873774
+
+#267 [Bug] Fix BTC price and currency conversion on transaction history
+  → https://github.com/lnflash/flash/issues/267#issuecomment-4103873988
+
+#261 feat: Referral System with Email/SMS/WhatsApp Invites
+  → https://github.com/lnflash/flash/issues/261#issuecomment-4103875808
+
+--- lnflash/flash-mobile ---
+#591 [Senior] Remove IBEX API dependency from mobile app
+  → https://github.com/lnflash/flash-mobile/issues/591#issuecomment-4103847900
+
+--- maplibre/maplibre-native ---
+#2410 [Bounty] Missing data for single tiles when using GeoJsonSource
+  → https://github.com/maplibre/maplibre-native/issues/2410#issuecomment-4103852821
+
+TOTALS THIS SESSION: 30 proposals submitted
+  - Expensify: 22 proposals @ $250 = $5,500 potential
+  - dn-institute: 4 proposals @ $100-300 = $800 potential
+  - lnflash: 6 proposals (amount TBD)
+  - maplibre: 1 proposal (amount TBD)
+
+=== Bounty Hunt Run: 2026-03-21 18:16:38 UTC ===
+
+--- EXPENSIFY (Expensify/App) ---
+Issue #86024 [] - Reports shows action "Pay" but Report Total is incorrect (negative reimbursable)
+  Age: 37.5 min (just outside 25-min window but still fresh)
+  Status: PROPOSAL SUBMITTED
+  URL: https://github.com/Expensify/App/issues/86024#issuecomment-4103881852
+
+Issue #86007 [] - Unable to Reject an Expense Report in ND
+  Age: ~19h
+  Status: PROPOSAL SUBMITTED
+  URL: https://github.com/Expensify/App/issues/86007#issuecomment-4103882118
+
+Issue #85984 [] - First @mention disappears when adding second mention
+  Age: ~23h
+  Status: PROPOSAL SUBMITTED
+  URL: https://github.com/Expensify/App/issues/85984#issuecomment-4103882197
+
+Issue #85981 [] - Stale "Review fraudulent charge" task on Home screen
+  Age: ~1 day
+  Status: PROPOSAL SUBMITTED
+  URL: https://github.com/Expensify/App/issues/85981#issuecomment-4103883849
+
+Issue #85977 [] - QBO - Approved expense with VBA not auto-exported
+  Age: ~1 day
+  Status: PROPOSAL SUBMITTED
+  URL: https://github.com/Expensify/App/issues/85977#issuecomment-4103883850
+
+--- ALGORA (algora-io/algora) ---
+  No open bounty issues found.
+
+--- CAL.COM (calcom/cal.com) ---
+  No open bounty issues found.
+
+Total proposals submitted this run: 5
+Total potential value: ,250

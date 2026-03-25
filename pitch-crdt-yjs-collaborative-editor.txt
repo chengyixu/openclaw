@@ -1,0 +1,32 @@
+Subject: Pitch: Building a Real-Time Collaborative Editor with CRDTs and Yjs
+
+---
+
+Hi Smashing Magazine Editorial Team,
+
+I'd like to pitch a practical deep-dive tutorial on building real-time collaborative editing using CRDTs and the Yjs library — a topic that's increasingly relevant as teams expect Google Docs-style collaboration in custom web apps, but accessible resources are surprisingly scarce.
+
+The article walks readers from zero to a working collaborative rich-text editor in a single sitting. It covers the theory (what CRDTs are and why they beat Operational Transforms for most use cases), the implementation (a Node.js WebSocket server + a Quill-powered browser client bound to a Yjs document), and the production path (IndexedDB for offline support, LevelDB/PostgreSQL for persistence, Hocuspocus for scaling). Every section includes complete, runnable code. I've structured the piece so JavaScript developers without distributed-systems backgrounds can follow along and come away with both a working project and a genuine mental model of how peer-to-peer sync works.
+
+The article is approximately 2,800 words and includes 12 code examples covering server setup, client integration, presence/awareness UI, offline persistence, authentication, and a Y.Map-based whiteboard example. It finishes with a performance breakdown and a summary of key architectural takeaways. Yjs is production-deployed at Atlassian, Loom, and TipTap, so this is timely, battle-tested technology your readers can adopt today.
+
+---
+
+**About the Author**
+
+Wilson Xu is a full-stack developer with 8+ years of experience building production web applications, specializing in real-time systems, developer tooling, and TypeScript. He has shipped collaborative features at scale and contributes to the open-source tooling ecosystem (5 published npm packages). He writes about web platform topics at wilsonxu.dev and can be reached at wilson@wilsonxu.dev.
+
+---
+
+**Article details:**
+- Title: "Building a Real-Time Collaborative Editor with CRDTs and Yjs"
+- Word count: ~2,800 words
+- Code examples: 12 (JavaScript/Node.js)
+- Audience: Intermediate to advanced JavaScript developers
+- Companion repo: Available on GitHub upon acceptance
+
+Looking forward to your thoughts!
+
+Wilson Xu
+wilson@wilsonxu.dev
+https://wilsonxu.dev

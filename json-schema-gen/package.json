@@ -1,0 +1,32 @@
+{
+  "name": "json-schema-gen-cli",
+  "version": "1.0.0",
+  "description": "Generate JSON Schema Draft-07 from sample JSON data — CLI and programmatic API",
+  "main": "index.js",
+  "bin": {
+    "json-schema-gen": "./index.js"
+  },
+  "scripts": {
+    "test": "echo '{\"name\":\"Alice\",\"age\":30,\"active\":true,\"tags\":[\"dev\",\"js\"],\"address\":{\"city\":\"NYC\",\"zip\":\"10001\"}}' | node index.js"
+  },
+  "keywords": [
+    "json",
+    "schema",
+    "generator",
+    "cli",
+    "validation",
+    "json-schema",
+    "draft-07",
+    "typescript",
+    "openapi"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/json-schema-gen-cli"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}

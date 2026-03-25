@@ -1,0 +1,41 @@
+{
+  "name": "filewatch-cli",
+  "version": "1.0.0",
+  "description": "Watch files for changes and run commands automatically. Lightweight, zero-dependency file watcher with glob support, debouncing, process restart, and colorful output.",
+  "main": "dist/index.js",
+  "bin": {
+    "filewatch": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "watch",
+    "file",
+    "watcher",
+    "cli",
+    "run",
+    "command",
+    "glob",
+    "debounce",
+    "restart",
+    "developer-tools"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/filewatch-cli"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.4.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

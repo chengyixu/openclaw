@@ -1,0 +1,20 @@
+{
+  "name": "mock-api-cli",
+  "version": "1.0.1",
+  "description": "Instantly spin up a mock REST API server from a JSON config",
+  "main": "cli.js",
+  "bin": {
+    "mock-api": "./cli.js"
+  },
+  "keywords": [
+    "mock",
+    "api",
+    "rest",
+    "cli",
+    "testing",
+    "server",
+    "development"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT"
+}

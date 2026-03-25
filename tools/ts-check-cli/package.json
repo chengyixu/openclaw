@@ -1,0 +1,24 @@
+{
+  "name": "tsc-reporter",
+  "version": "1.0.1",
+  "description": "TypeScript type checker CLI with beautiful error output and CI integration",
+  "main": "cli.js",
+  "bin": {
+    "tsc-reporter": "cli.js"
+  },
+  "keywords": [
+    "typescript",
+    "type-check",
+    "cli",
+    "tsc",
+    "types",
+    "linting",
+    "typescript-errors",
+    "type-checker"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}

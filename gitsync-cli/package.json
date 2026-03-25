@@ -1,0 +1,28 @@
+{
+  "name": "gitsync-cli",
+  "version": "1.0.0",
+  "description": "Sync multiple git repositories with one command - pull, fetch, and status across all your repos",
+  "main": "bin/cli.js",
+  "bin": {
+    "gitsync-cli": "bin/cli.js"
+  },
+  "keywords": [
+    "git",
+    "sync",
+    "multiple",
+    "repos",
+    "pull",
+    "fetch",
+    "cli",
+    "developer"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

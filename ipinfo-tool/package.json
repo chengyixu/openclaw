@@ -1,0 +1,49 @@
+{
+  "name": "ipinfo-lookup-cli",
+  "version": "1.0.0",
+  "description": "IP address lookup and network info CLI — public IP, geolocation, DNS records, WHOIS, and ping with latency stats.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ipinfo": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ip",
+    "ipinfo",
+    "ip-lookup",
+    "geolocation",
+    "dns",
+    "whois",
+    "ping",
+    "network",
+    "cli",
+    "ip-address",
+    "isp",
+    "traceroute",
+    "nslookup"
+  ],
+  "author": "Chengyi Xu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/ipinfo-lookup-cli"
+  }
+}

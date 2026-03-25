@@ -1,0 +1,45 @@
+{
+  "name": "@chengyixu/envcheck-cli",
+  "version": "1.0.0",
+  "description": "Validate .env files against .env.example — find missing, extra, and empty variables instantly",
+  "main": "dist/index.js",
+  "bin": {
+    "envcheck": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "environment",
+    "validation",
+    "cli",
+    "env-check",
+    "env-validate",
+    "ci",
+    "cd",
+    "devops",
+    "configuration"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/envcheck-cli"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

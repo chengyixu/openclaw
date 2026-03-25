@@ -1,0 +1,55 @@
+TO: Smashing Magazine Editorial Team
+SUBJECT: Article Pitch — "WebAssembly for JavaScript Developers: A Practical 2026 Guide"
+
+Hi Smashing Magazine team,
+
+I'd like to pitch a practical, code-heavy guide to WebAssembly aimed at working JavaScript developers who have heard about Wasm but haven't integrated it into their stack yet.
+
+---
+
+ARTICLE TITLE: WebAssembly for JavaScript Developers: A Practical 2026 Guide
+
+WORD COUNT: ~2,700 words (draft complete)
+
+---
+
+WHAT THE ARTICLE COVERS:
+
+1. What WebAssembly actually is (mental model for JS devs — "a very fast foreign function library")
+2. Toolchain setup: Rust + wasm-pack, Emscripten for C/C++, WABT for inspection
+3. Five hands-on code examples:
+   - Fibonacci in Rust compiled to Wasm (entry-level)
+   - C → Wasm for real-time image grayscale (RGBA pixel manipulation, memory management)
+   - SHA-256 cryptography via Rust's sha2 crate (batch hashing pattern)
+   - WASI CLI tool in Rust, run from Node.js with capability-scoped filesystem access
+   - High-performance JSON traversal with serde_json
+4. Performance benchmark table: SHA-256, JPEG decode, grayscale, JSON parsing, AES — with real speedup numbers (3x–7x across use cases)
+5. Where Wasm is NOT faster (DOM, small computations, network I/O)
+6. The WebAssembly Component Model / WIT interfaces (2026 state)
+7. Architecture patterns: lazy-loaded workers, streaming instantiation, SharedArrayBuffer for parallel processing
+8. Production deployment checklist: MIME types, Brotli compression, binary size optimization, JS fallback
+
+---
+
+WHY THIS FITS SMASHING MAGAZINE:
+
+- Target audience is intermediate-to-senior JS developers — Smashing's core readership
+- Every concept is grounded in working code — no hand-waving
+- Covers the 2026 state of the ecosystem (WASI Preview 2, Component Model, current benchmark numbers)
+- Practical "when to use / when NOT to use" guidance — not just hype
+- No competing content on Smashing covers the Component Model + WASI together with code examples
+
+---
+
+ABOUT ME:
+
+Wilson Xu — software engineer with a focus on performance engineering and developer tooling. I maintain several open-source npm packages (websnap-reader, ghbounty, devpitch) and write regularly about JavaScript and Rust.
+
+GitHub: github.com/chengyixu
+
+---
+
+The full draft is ready to share on request. I'm happy to revise based on your editorial direction or adjust the technical depth for your readership.
+
+Thanks for your time,
+Wilson Xu

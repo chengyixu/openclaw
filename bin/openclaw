@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+exec "/Users/wilsonxu/.openclaw/tools/node/bin/node" "/Users/wilsonxu/.openclaw/lib/node_modules/openclaw/dist/entry.js" "$@"

@@ -1,0 +1,17 @@
+{
+  "name": "css-unused-cli",
+  "version": "1.0.0",
+  "description": "Find unused CSS classes across HTML/JSX project files — dead code detector for stylesheets",
+  "bin": {
+    "css-unused": "./bin/cli.js"
+  },
+  "main": "./bin/cli.js",
+  "keywords": ["css", "unused", "dead-code", "html", "jsx", "cli", "purge", "tailwind", "frontend"],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "glob": "^10.3.0"
+  }
+}

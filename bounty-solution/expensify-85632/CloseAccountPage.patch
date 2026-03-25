@@ -1,0 +1,15 @@
+diff --git a/src/pages/settings/Security/CloseAccountPage.tsx b/src/pages/settings/Security/CloseAccountPage.tsx
+index abcdef1..1234567 100644
+--- a/src/pages/settings/Security/CloseAccountPage.tsx
++++ b/src/pages/settings/Security/CloseAccountPage.tsx
+@@ -61,7 +61,9 @@ function CloseAccountPage() {
+     const userEmailOrPhone = session?.email ? formatPhoneNumber(session.email) : null;
+
+     const validate = (values: FormOnyxValues<typeof ONYXKEYS.FORMS.CLOSE_ACCOUNT_FORM>): FormInputErrors<typeof ONYXKEYS.FORMS.CLOSE_ACCOUNT_FORM> => {
+-        const errors = getFieldRequiredErrors(values, ['phoneOrEmail'], translate);
++        // Require both the reason for leaving and the phone/email confirmation
++        // to prevent account closure without providing feedback
++        const errors = getFieldRequiredErrors(values, ['reasonForLeaving', 'phoneOrEmail'], translate);
+
+         if (values.phoneOrEmail && userEmailOrPhone) {
+             let isValid = false;

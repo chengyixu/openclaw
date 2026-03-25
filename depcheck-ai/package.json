@@ -1,0 +1,66 @@
+{
+  "name": "@chengyixu/depcheck-ai",
+  "version": "1.0.1",
+  "description": "Smart dependency auditing for Node.js -- find outdated, vulnerable, and deprecated npm packages with risk scoring, upgrade suggestions, and CI/CD integration",
+  "main": "dist/index.js",
+  "bin": {
+    "depcheck-ai": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "dependency",
+    "audit",
+    "security",
+    "vulnerability",
+    "npm-audit",
+    "outdated",
+    "upgrade",
+    "deprecated",
+    "package-checker",
+    "depcheck",
+    "cve",
+    "supply-chain-security",
+    "risk-scoring",
+    "ci-cd",
+    "semver",
+    "node-security",
+    "dependency-management"
+  ],
+  "author": "Chengyi Xu <chengyixu@outlook.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengyixu/depcheck-ai.git"
+  },
+  "homepage": "https://github.com/chengyixu/depcheck-ai#readme",
+  "bugs": {
+    "url": "https://github.com/chengyixu/depcheck-ai/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0",
+    "@types/semver": "^7.5.0"
+  },
+  "dependencies": {
+    "semver": "^7.6.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "commander": "^12.0.0",
+    "cli-table3": "^0.6.3"
+  }
+}

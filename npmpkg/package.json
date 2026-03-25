@@ -1,0 +1,45 @@
+{
+  "name": "@chengyixu/npmpkg-cli",
+  "version": "1.0.1",
+  "description": "Quickly inspect any npm package from the terminal — info, compare, search, versions, deps, bundle size, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "npmpkg": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "npm",
+    "package",
+    "inspect",
+    "cli",
+    "registry",
+    "compare",
+    "search",
+    "bundlephobia",
+    "dependencies",
+    "versions"
+  ],
+  "author": "chengyixu",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "type": "module"
+}

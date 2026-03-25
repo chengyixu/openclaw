@@ -1,0 +1,19 @@
+{
+  "name": "cron-parser-cli",
+  "version": "1.0.0",
+  "description": "Parse and explain cron expressions from the command line",
+  "main": "index.js",
+  "bin": {
+    "cron-parse": "cli.js"
+  },
+  "keywords": [
+    "cron",
+    "scheduler",
+    "cli",
+    "devops",
+    "automation"
+  ],
+  "author": "Wilson Xu",
+  "license": "MIT",
+  "dependencies": {}
+}
