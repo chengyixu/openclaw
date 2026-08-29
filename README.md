@@ -43,3 +43,8 @@ Each tool lives in its own directory with a `package.json` and entry point. Most
 ## License
 
 MIT
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
